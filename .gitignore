@@ -1,0 +1,30 @@
+# Materiali privati e sorgenti originali del cliente
+/curriculum-vitae-architetto_revluglio2026.docx
+/portfolio.indd
+/portfolio_Arch. ADRIANA NAPOLITANO.pdf
+/source-private/
+
+# Variabili e credenziali locali
+.env
+.env.*
+!.env.example
+
+# Dipendenze e output di build
+/node_modules/
+/.next/
+/out/
+/dist/
+/coverage/
+/.netlify/
+
+# Artefatti di test e file temporanei
+/.playwright-mcp/
+/playwright-report/
+/test-results/
+*.log
+
+# File di sistema e editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
