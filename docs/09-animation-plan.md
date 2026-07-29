@@ -1,0 +1,90 @@
+# Piano delle animazioni
+
+## Obiettivo
+
+Rendere memorabile il rapporto tra disegno, materia e trasformazione, senza rallentare la comprensione o compromettere accessibilità e prestazioni.
+
+## Principi
+
+- L’animazione deve spiegare gerarchia, continuità o trasformazione.
+- Il contenuto resta leggibile anche senza JavaScript.
+- Una sola libreria JavaScript per il motion.
+- Durate, distanze e sovrapposizioni restano controllate.
+- Mobile e dispositivi meno potenti ricevono una versione semplificata.
+- `prefers-reduced-motion` viene rispettato in tutto il sito.
+
+## Tecnologia proposta
+
+- CSS per hover, focus, transizioni semplici e stati.
+- Motion per React per scroll, SVG, layout e transizioni più articolate.
+- Nessun GSAP nella prima versione.
+- Nessun Three.js.
+
+Questa soluzione riduce dipendenze e copre il linguaggio visivo richiesto.
+
+## Sistema di motion
+
+| Tipo | Uso | Durata indicativa | Riduzione movimento |
+|---|---|---:|---|
+| Micro-interazione | Pulsanti, link, controlli | 120-220 ms | Cambio colore o stato immediato |
+| Reveal contenuto | Titoli, testi, immagini | 400-700 ms | Contenuto già visibile |
+| Transizione sezione | Cambio ritmo | 500-800 ms | Nessuno spostamento |
+| Disegno linea | Wordmark e segni tecnici | 700-1400 ms | Linea completa |
+| Parallax leggero | Immagini atmosferiche | legato allo scroll | Disattivato |
+| Transizione pagina | Continuità tra viste | 250-450 ms | Cambio immediato |
+
+## Animazioni previste
+
+### Wordmark
+
+Un segno originale viene tracciato una sola volta nell’apertura iniziale o in un punto editoriale. Non replica la firma legale.
+
+### Linee tecniche
+
+Linee e coordinate introducono sezioni o collegano dati del progetto. Devono restare leggere e non sembrare un’interfaccia tecnica fittizia.
+
+### Reveal progressivo
+
+Titoli, paragrafi e immagini entrano secondo l’ordine di lettura. Lo sfalsamento è breve per non costringere l’utente ad attendere.
+
+### Maschere sulle immagini
+
+Le immagini possono rivelarsi come fogli, aperture o porzioni di tavola. La maschera non nasconde il contenuto per un tempo significativo.
+
+### Planimetrie che si compongono
+
+Usate soltanto per uno o due momenti importanti, partendo da SVG ottimizzati. Devono derivare dagli elaborati reali.
+
+### Hover dei progetti
+
+Cambio delicato di scala, didascalia o linea. La stessa informazione resta disponibile su touch e tastiera.
+
+### Transizioni tra pagine
+
+Brevi dissolvenze o maschere coerenti. Non devono interferire con back/forward, focus, scroll restoration o lettori di schermo.
+
+## Animazioni escluse
+
+- Cursore personalizzato.
+- Scroll hijacking.
+- Testi continuamente in movimento.
+- Caricamenti artificiali.
+- Effetti 3D decorativi.
+- Più animazioni concorrenti nella stessa schermata.
+- Parallax forte su mobile.
+
+## Budget tecnico
+
+- Caricamento differito delle funzioni non essenziali.
+- SVG semplificati.
+- Nessun video pesante nella prima schermata.
+- Animazioni basate su transform e opacity quando possibile.
+- Controllo di main thread, frame rate e consumo sui dispositivi reali.
+
+## Verifica
+
+- Navigazione completa con movimento ridotto.
+- Test su smartphone di fascia media.
+- Nessun contenuto bloccato se l’animazione fallisce.
+- Focus non spostato o perso durante le transizioni.
+- Nessun layout shift prodotto da reveal o immagini.

@@ -1,0 +1,108 @@
+# Decision log e glossario
+
+## Decisioni
+
+| ID | Decisione | Alternative | Motivo | Impatto | Stato |
+|---|---|---|---|---|---|
+| ADR-001 | Brand personale “Adriana Napolitano” | Studio immaginario, nome collettivo | Il sito rappresenta una professionista reale | Maggiore trasparenza e identità personale | Approvata |
+| ADR-002 | Descrittore “Architettura e restauro” | Inserire “riuso”, descrittore generalista | Più diretto e comprensibile | Posizionamento chiaro | Approvata |
+| ADR-003 | Payoff “Nuovi usi per luoghi che hanno già una storia.” | Payoff tecnico o istituzionale | Collega memoria e trasformazione | Guida tono e motion | Approvata |
+| ADR-004 | Milano primaria, Italia secondaria | Solo Milano, tutta Italia senza priorità | SEO locale con disponibilità nazionale | Contenuti e metadata territoriali | Approvata |
+| ADR-005 | Tre servizi principali | Elenco ampio | Riduce confusione e sostiene la conversione | Sitemap e CTA più semplici | Approvata |
+| ADR-006 | Tre case study completi e uno breve | Tutti uguali, meno progetti | Profondità senza ripetizione | Maggiore lavoro editoriale sui primi tre | Approvata |
+| ADR-007 | Dichiarare progetti accademici/non realizzati | Omettere lo stato | Evita attribuzioni scorrette | Crediti in ogni case study | Obbligatoria |
+| ADR-008 | Direzione editoriale + materica | Solo beige minimal, solo tecnologica | Elegante, vicina e riconoscibile | Design system ibrido | Approvata |
+| ADR-009 | Wordmark originale, non firma legale | Pubblicare firma, logo tipografico neutro | Sicurezza e identità | Richiede progettazione specifica | Approvata |
+| ADR-010 | Next.js + TypeScript + CSS custom | HTML/JS, React/Vite | SEO, contenuti, crescita e valore portfolio | Setup più strutturato | Approvata |
+| ADR-011 | Nessun Tailwind | Tailwind | Preferenza e controllo del design | CSS Modules e token | Approvata |
+| ADR-012 | Nessun CMS nella prima versione | Headless CMS | Pochi contenuti e budget nullo | Aggiornamenti tramite repository | Approvata |
+| ADR-013 | CSS + Motion | GSAP, Three.js, sole CSS | Buon equilibrio tra qualità e semplicità | Una dipendenza motion | Approvata |
+| ADR-014 | Netlify Free come prima scelta | GitHub Pages, Cloudflare, Vercel | Deploy, HTTPS, possibile form e costo iniziale | Verifica limiti al lancio | Approvata |
+| ADR-015 | Analytics predisposto ma non attivo | GA4 immediato, nessun piano eventi | Evita cookie e account prematuri | Event layer indipendente | Approvata |
+| ADR-016 | Lead magnet senza newsletter automatica | Newsletter, booking | Valore con minore complessità | Consensi ridotti | Approvata |
+| ADR-017 | Italiano completo, inglese successivo | Bilingue immediato | Qualità e carico sostenibile | Architettura pronta ma niente pagine vuote | Approvata |
+| ADR-018 | Immagini AI solo atmosferiche | Nessuna AI, AI nei case study | Placeholder controllati senza falsare i lavori | Dichiarazione e sostituzione futura | Approvata |
+| ADR-019 | Repository pubblico senza sorgenti privati | Pubblicare tutto, repository privato | Portfolio verificabile e privacy | `.gitignore`, asset pubblici ottimizzati | Approvata |
+| ADR-020 | Account produzione e dominio controllati da Adriana | Tutto intestato a Vincenzo | Corretta proprietà del sito reale | Handover più solido | Approvata |
+
+## Decisioni da prendere durante lo sviluppo
+
+- Font definitivi e licenze.
+- Strategia finale export statico o runtime Next su Netlify.
+- Servizio reale del modulo.
+- Strumento analytics.
+- Dominio.
+- Testo legale verificato.
+- Crediti definitivi dei progetti.
+- Eventuale acquisto o produzione di fotografie autentiche.
+
+## Glossario
+
+**ADR**
+Registro di una decisione architetturale: scelta, alternative, motivo e conseguenze.
+
+**Build**
+Processo che trasforma i file di sviluppo nella versione pubblicabile.
+
+**Call to action (CTA)**
+Invito chiaro a compiere un’azione, per esempio richiedere una valutazione.
+
+**Canonical**
+Indicazione ai motori dell’URL principale di una pagina.
+
+**CMS**
+Sistema che permette di gestire contenuti tramite interfaccia.
+
+**Conversione**
+Azione utile completata dall’utente. Non coincide necessariamente con un cliente acquisito.
+
+**CRO**
+Miglioramento del percorso per aumentare la probabilità di azioni utili.
+
+**Core Web Vitals**
+Metriche relative a caricamento, stabilità visiva e reattività.
+
+**Design system**
+Regole, token e componenti riutilizzabili che mantengono coerenza.
+
+**Export statico**
+Produzione di file HTML, CSS e JavaScript distribuibili senza server applicativo.
+
+**Funnel**
+Sequenza di passaggi dalla scoperta alla conversione.
+
+**Honeypot**
+Campo invisibile agli utenti reali usato come protezione di base dallo spam.
+
+**Intento di ricerca**
+Obiettivo che l’utente vuole raggiungere con una query.
+
+**Lead magnet**
+Contenuto utile offerto in cambio di dati e consenso appropriato.
+
+**Metadata**
+Informazioni per motori e condivisioni social, come title e descrizione.
+
+**Motion**
+Sistema di animazioni e transizioni dell’interfaccia.
+
+**PII**
+Dati che possono identificare direttamente o indirettamente una persona.
+
+**Responsive**
+Capacità del layout di adattarsi a dimensioni e modalità di interazione diverse.
+
+**SEO**
+Ottimizzazione tecnica e contenutistica per la ricerca organica.
+
+**SERP**
+Pagina dei risultati di un motore di ricerca.
+
+**Time trap**
+Controllo anti-spam basato sul tempo anormalmente breve di compilazione.
+
+**User flow**
+Percorso seguito dall’utente per raggiungere un obiettivo.
+
+**WCAG**
+Linee guida internazionali per l’accessibilità dei contenuti web.

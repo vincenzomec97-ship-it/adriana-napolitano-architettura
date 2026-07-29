@@ -1,0 +1,124 @@
+# Strategia dei contenuti
+
+## Principio editoriale
+
+Il sito non deve limitarsi a parlare di Adriana. Ogni pagina deve aiutare il potenziale cliente a capire:
+
+- se il proprio progetto è pertinente;
+- quali problemi verranno affrontati;
+- come si svolge il primo passaggio;
+- quali informazioni preparare;
+- quali competenze e sensibilità può verificare.
+
+## Gerarchia dei contenuti
+
+1. **Chiarezza:** cosa fa, per chi e dove.
+2. **Pertinenza:** servizi e tipologie di immobili.
+3. **Prova:** progetti, metodo, formazione ed esperienze.
+4. **Riduzione del rischio:** FAQ, trasparenza e passaggi.
+5. **Azione:** contatto, prima valutazione o guida.
+
+## Struttura della Home
+
+1. Hero con posizionamento e CTA.
+2. Breve manifesto.
+3. Tre servizi.
+4. Progetto principale.
+5. Altri progetti.
+6. Metodo sintetico.
+7. Profilo di Adriana.
+8. Lead magnet.
+9. FAQ essenziali.
+10. Invito finale alla consulenza.
+
+## Case study
+
+### 1. Palazzo Ducale di Castelpoto
+
+**Stato:** tesi di laurea, progetto accademico non realizzato.
+**Ruolo:** progetto individuale di Adriana, da verificare nei crediti finali.
+**Contesto:** edificio storico e rapporto con il territorio di Castelpoto.
+**Problema:** recuperare e rifunzionalizzare un bene complesso senza cancellarne la memoria.
+**Vincoli:** stratificazione, conservazione, accessibilità, nuovi usi e relazione urbana.
+**Approccio:** lettura storica, analisi, rilievo, definizione delle priorità e proposta di rifunzionalizzazione.
+**Soluzione:** raccontare con precisione la proposta presente negli elaborati, senza aggiungere interventi inventati.
+**Materiali:** tavole, piante, sezioni, diagrammi, render e dettagli disponibili.
+**Risultato comunicabile:** qualità del processo progettuale e capacità di integrare restauro e nuovi usi; non un risultato costruito.
+**CTA:** Hai un immobile con una storia? Raccontami il contesto.
+
+### 2. Chiesa del Carmine ad Airola
+
+**Stato:** progetto accademico di gruppo, non realizzato.
+**Crediti:** Adriana Napolitano e Umberto Criscuolo, da confermare prima della pubblicazione.
+**Contesto:** architettura religiosa e patrimonio locale.
+**Problema:** comprendere vulnerabilità, caratteri e possibilità dell’edificio.
+**Vincoli:** valore storico, conservazione, lettura delle fasi e compatibilità degli interventi.
+**Approccio:** analisi, rappresentazione e proposta progettuale coordinata.
+**Soluzione:** descrizione fedele degli elaborati selezionati.
+**Materiali:** piante, sezioni, prospetti, schemi e viste.
+**Risultato comunicabile:** capacità di ricerca, rappresentazione e lavoro in gruppo.
+**CTA:** Scopri il metodo di analisi.
+
+### 3. Ex ospedale Leonardo Bianchi, Napoli
+
+**Stato:** progetto accademico di gruppo, non realizzato.
+**Crediti:** Chiara Castellano, Umberto Criscuolo e Adriana Napolitano, da confermare.
+**Contesto:** complesso di grande scala e patrimonio dismesso.
+**Problema:** dare nuova funzione a un sistema articolato di edifici e spazi aperti.
+**Vincoli:** scala, accessi, relazioni tra corpi, memoria e fattibilità concettuale.
+**Approccio:** analisi del complesso, strategie di connessione e programma di riuso.
+**Soluzione:** racconto fedele della proposta documentata.
+**Materiali:** masterplan, diagrammi, sezioni, render e dettagli.
+**Risultato comunicabile:** capacità di ragionare su sistemi complessi e collaborare.
+**CTA:** Parliamo di riqualificazione e trasformazione.
+
+### 4. Viale Palmiro Togliatti, Roma
+
+**Stato:** progetto accademico complementare, non realizzato.
+**Crediti:** Adriana Napolitano e Umberto Criscuolo, da confermare.
+**Funzione nel sito:** mostrare una scala urbana diversa senza diluire il posizionamento principale.
+**Formato:** scheda più breve con contesto, obiettivo, strategia, contributo e galleria.
+**CTA:** Esplora tutti i progetti.
+
+## Regole per immagini e crediti
+
+- Nessun ritaglio deve nascondere informazioni indispensabili dell’elaborato.
+- Ogni progetto riporta anno, tipo, stato, luogo, ruolo e team.
+- Le immagini AI sono solo atmosferiche e dichiarate nei metadati interni.
+- Le immagini AI non compaiono dentro i case study come prova di progetto.
+- Il ritratto di Adriana viene ottimizzato e usato con consenso.
+- Dati personali, numeri di matricola, firme e indirizzi vengono rimossi.
+
+## Lead magnet
+
+**Titolo:** 10 cose da verificare prima di ristrutturare un immobile storico
+**Formato previsto:** pagina o PDF accessibile e leggero.
+**Scopo:** aiutare l’utente e raccogliere un contatto consapevole.
+**Campi:** nome, e-mail, consenso privacy.
+**Contenuto:** documenti disponibili, stato dell’immobile, vincoli, rilievo, obiettivi, priorità, budget, tempi, figure coinvolte e domande per il professionista.
+
+## Piano editoriale iniziale
+
+| Titolo di lavoro | Intento | Collegamento commerciale |
+|---|---|---|
+| Da dove iniziare prima di ristrutturare una casa storica | Informativo iniziale | Analisi preliminare |
+| Immobile vincolato: quali domande fare prima del progetto | Informativo/valutativo | Restauro |
+| Ristrutturazione: come definire priorità e budget | Informativo | Consulenza e progettazione |
+| Conservare o sostituire? Un metodo per valutare gli elementi esistenti | Educativo | Restauro e valorizzazione |
+| Errori da evitare quando si acquista un immobile da recuperare | Informativo ad alta intenzione | Guida e consulenza |
+| Come scegliere l’architetto per una dimora storica | Valutativo | Studio e Metodo |
+| Materiali contemporanei negli edifici storici: criteri di compatibilità | Educativo | Restauro |
+| Quanto conta il rilievo nel progetto di ristrutturazione | Informativo tecnico | Metodo |
+| Tempi di una ristrutturazione: cosa può influenzarli | Informativo | FAQ e consulenza |
+| Progettare nuovi usi senza cancellare la storia di un luogo | Ispirazionale | Case study Castelpoto |
+
+## Processo di produzione
+
+1. Brief e intento.
+2. Scaletta e fonti affidabili.
+3. Prima bozza.
+4. Revisione tecnica di Adriana.
+5. Revisione chiarezza, SEO e accessibilità.
+6. Immagini e testi alternativi.
+7. Pubblicazione e collegamenti interni.
+8. Aggiornamento quando norme o pratiche cambiano.

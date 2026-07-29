@@ -1,0 +1,147 @@
+# Architettura tecnica
+
+## Alternative valutate
+
+| Alternativa | Difficoltà | Prestazioni e SEO | Manutenzione e crescita | Deploy | Valore portfolio |
+|---|---|---|---|---|---|
+| HTML, CSS e JavaScript | Bassa | Ottime se ben costruito | Semplice, ma più manuale per contenuti e pagine ripetute | Molto semplice | Dimostra solide basi |
+| React con Vite | Media | Buone, ma richiede attenzione per metadata e contenuto statico | Buona componentizzazione | Semplice | Dimostra React e frontend |
+| Next.js con TypeScript | Medio-alta | Ottime possibilità per pagine statiche, metadata e routing | Forte base per crescita e internazionalizzazione | Semplice su host compatibili; export statico portabile | Dimostra progetto completo e architettura moderna |
+
+## Scelta approvata
+
+**Next.js con TypeScript, App Router, CSS Modules e variabili CSS.**
+
+### Motivi
+
+- Pagine statiche adatte a SEO e performance.
+- Routing chiaro per progetti e articoli.
+- Metadata gestibili per pagina.
+- Componenti riutilizzabili.
+- Struttura pronta per l’inglese.
+- Esperienza rilevante per il portfolio.
+- Nessun bisogno di Tailwind.
+
+## Modalità di rendering
+
+Prima versione orientata alla generazione statica e, se compatibile con tutte le funzionalità, all’export statico.
+
+### Conseguenze
+
+- Le pagine dinamiche di progetti e articoli devono essere generate in build.
+- Le immagini devono essere pre-ottimizzate o usare una strategia compatibile con l’hosting.
+- Il modulo non può dipendere da una Server Action se si usa un export completamente statico.
+- Funzioni basate sulla richiesta del visitatore non saranno disponibili nell’export.
+
+La scelta finale tra export statico puro e runtime Next supportato da Netlify sarà verificata con un prototipo minimo prima dello sviluppo completo.
+
+## Gestione contenuti
+
+- File Markdown o dati strutturati versionati nel repository.
+- Front matter per titolo, slug, metadata, stato, ruolo, team e immagini.
+- Nessun CMS nella prima versione.
+- Struttura separata per progetti, articoli, servizi e contenuti globali.
+- Guida editoriale per modifiche future.
+
+## Struttura indicativa
+
+```text
+app/
+components/
+content/
+  projects/
+  journal/
+  services/
+lib/
+public/
+  images/
+  documents/
+styles/
+tests/
+docs/
+```
+
+La struttura reale verrà approvata dopo il setup tecnico.
+
+## Internazionalizzazione
+
+- Italiano unico contenuto pubblicato nella prima versione.
+- Contenuti preparati per non essere scritti direttamente nei componenti.
+- Spazio per futura struttura `/en`.
+- Nessun selettore lingua finché la traduzione non esiste.
+- `hreflang` aggiunto soltanto con pagine equivalenti complete.
+
+## Form
+
+Campi approvati:
+
+- nome;
+- e-mail;
+- telefono facoltativo;
+- tipo di progetto o richiesta;
+- località;
+- fase del progetto;
+- budget indicativo facoltativo;
+- tempistica;
+- messaggio;
+- consenso privacy obbligatorio.
+
+### Requisiti
+
+- validazione client e servizio;
+- messaggi chiari;
+- loading, errore e successo;
+- honeypot e time trap;
+- invio reale soltanto dopo scelta e configurazione del servizio;
+- endpoint tramite variabile di ambiente quando necessario.
+
+## Ambiente e sicurezza
+
+- `.env.example` senza segreti.
+- `.env` ignorato.
+- Nessuna credenziale nel client.
+- Dipendenze minime e controllate.
+- Aggiornamenti di sicurezza documentati.
+- Validazione e sanitizzazione lato servizio.
+- Policy di sicurezza da valutare in base all’hosting.
+
+## Hosting
+
+### Raccomandato — Netlify Free
+
+- Deploy da Git.
+- HTTPS e dominio personalizzato.
+- Supporto a siti statici e Next.js.
+- Possibilità di gestire form.
+- Budget iniziale nullo, entro i limiti del piano.
+
+### Alternativa — GitHub Pages
+
+- Hosting statico gratuito.
+- Dominio e HTTPS.
+- Form necessariamente esterno.
+- Compatibile soltanto con output statico.
+
+### Alternativa futura — Cloudflare Pages
+
+- Distribuzione statica e funzioni opzionali.
+- Maggiore configurazione iniziale.
+
+Vercel Hobby non è raccomandato per il sito professionale reale se le condizioni del piano gratuito non consentono l’uso commerciale.
+
+## Decisione sulla pubblicazione
+
+- Repository pubblico nel profilo GitHub di Vincenzo, dopo esclusione dei sorgenti privati.
+- Account di produzione e futuro dominio intestati o controllati da Adriana.
+- Vincenzo mantiene il codice e documenta aggiornamenti e passaggio di consegne.
+
+## Controlli prima del setup
+
+- Versioni correnti di Node, Next.js, React, Motion e strumenti.
+- Compatibilità Netlify/Next.
+- Strategia immagini.
+- Strategia form.
+- Licenze dei font.
+- Build e deploy di prova.
+
+Nessun pacchetto verrà installato prima dell’approvazione dello sviluppo.

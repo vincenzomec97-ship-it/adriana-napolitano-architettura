@@ -1,0 +1,131 @@
+# Piano di pubblicazione
+
+## Modalità raccomandata — Netlify Free
+
+### Vantaggi
+
+- Collegamento con repository GitHub.
+- Deploy automatico.
+- HTTPS.
+- Dominio personalizzato futuro.
+- Anteprime delle modifiche.
+- Supporto a Next.js e siti statici.
+- Possibile gestione dei form.
+
+### Limiti
+
+- Piano soggetto a limiti e condizioni da ricontrollare al momento del lancio.
+- Funzioni e build consumano quote.
+- Proprietà e accessi dell’account devono essere organizzati.
+- Un export statico e un sito Next con runtime hanno comportamenti diversi.
+
+### Uso consigliato
+
+Account di produzione controllato da Adriana, con Vincenzo invitato come collaboratore se il piano lo consente.
+
+## Alternativa — GitHub Pages
+
+### Vantaggi
+
+- Gratuito.
+- Integrato con il repository.
+- HTTPS e dominio personalizzato.
+- Ottimo per un export completamente statico.
+
+### Limiti
+
+- Nessun backend nativo.
+- Modulo tramite servizio esterno.
+- Configurazione dei path da verificare.
+- Meno adatto se il progetto usa funzioni Next specifiche.
+
+## Alternativa futura — Cloudflare Pages
+
+Adatta a distribuzione statica e funzioni leggere, ma introduce una piattaforma aggiuntiva e una configurazione meno familiare. Verrà considerata soltanto se offre un vantaggio concreto.
+
+## Fasi di lancio
+
+### 1. Preparazione repository
+
+- Repository pubblico solo dopo pulizia completa.
+- Licenza e nota sul progetto.
+- README.
+- `.gitignore`.
+- `.env.example`.
+- Materiali privati esclusi.
+- Branch di release e cronologia chiara.
+
+### 2. Configurazione build
+
+- Comando installazione.
+- Comando build.
+- Directory di output.
+- Versione Node.
+- Variabili di ambiente.
+- Strategia form.
+- Deploy di anteprima.
+
+### 3. Controllo pre-produzione
+
+- Checklist completa.
+- Contenuti e crediti approvati da Adriana.
+- Test legali indicati come da verificare.
+- Form collegato e provato.
+- Metadata e immagine social.
+- Sitemap e robots.
+- Performance e accessibilità.
+
+### 4. Pubblicazione iniziale gratuita
+
+- Sottodominio Netlify temporaneo.
+- HTTPS.
+- Canonical coerente con URL temporaneo o strategia noindex durante revisione.
+- Nessun invio a motori finché il sito non è approvato.
+
+### 5. Dominio futuro
+
+- Acquisto da account controllato da Adriana.
+- DNS.
+- Dominio primario e redirect.
+- HTTPS.
+- E-mail professionale coerente.
+- Aggiornamento canonical, Open Graph, sitemap e analytics.
+
+### 6. Motori di ricerca
+
+- Verifica proprietà.
+- Invio sitemap.
+- Controllo indicizzazione.
+- Controllo dati strutturati.
+- Monitoraggio errori.
+
+## Piano di rollback
+
+- Ogni release viene identificata da commit e tag.
+- In caso di errore si ripubblica il deploy precedente dall’hosting.
+- Il codice si recupera con un nuovo branch dal commit stabile.
+- Non si usa `git reset --hard` come procedura ordinaria.
+- Correzioni urgenti vengono documentate e reintegrate nel branch principale.
+
+## Manutenzione
+
+### Mensile
+
+- Verifica form.
+- Controllo link e richieste.
+- Aggiornamento contenuti se necessario.
+
+### Trimestrale
+
+- Dipendenze e sicurezza.
+- Search Console.
+- Performance.
+- Backup e accessi.
+
+### Annuale
+
+- Dati professionali.
+- Privacy e cookie.
+- Dominio.
+- Posizionamento e servizi.
+- Case study e risultati reali.

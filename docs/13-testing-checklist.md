@@ -1,0 +1,168 @@
+# Checklist di test
+
+## Ambiente
+
+- [ ] Versioni di Node e dipendenze registrate.
+- [ ] Installazione pulita completata.
+- [ ] Server di sviluppo funzionante.
+- [ ] Build di produzione completata.
+- [ ] Output o runtime compatibile con l’hosting scelto.
+- [ ] Nessuna credenziale nel repository.
+- [ ] `.env.example` completo e privo di segreti.
+
+## Viewport
+
+- [ ] 320 px.
+- [ ] 375 px.
+- [ ] 430 px.
+- [ ] 768 px.
+- [ ] 1024 px.
+- [ ] 1440 px.
+- [ ] Schermi molto larghi senza righe o immagini fuori controllo.
+- [ ] Orientamento verticale e orizzontale.
+
+## Browser
+
+- [ ] Chrome/Chromium recente.
+- [ ] Firefox recente.
+- [ ] Safari/WebKit compatibile.
+- [ ] Edge recente.
+- [ ] Browser mobile disponibile.
+
+## Navigazione
+
+- [ ] Logo porta alla Home.
+- [ ] Menu desktop completo.
+- [ ] Menu mobile completo.
+- [ ] Stato pagina corrente.
+- [ ] Escape e gestione focus.
+- [ ] Back e forward.
+- [ ] Breadcrumb.
+- [ ] Tutte le CTA.
+- [ ] Link interni.
+- [ ] Link esterni.
+- [ ] Telefono, e-mail e LinkedIn.
+- [ ] Nessun link vuoto o `#` lasciato per errore.
+
+## Pagine
+
+- [ ] Home.
+- [ ] Studio.
+- [ ] Servizi.
+- [ ] Progetti.
+- [ ] Tre case study completi.
+- [ ] Progetto complementare.
+- [ ] Metodo.
+- [ ] Journal.
+- [ ] Dettaglio articolo.
+- [ ] FAQ.
+- [ ] Contatti.
+- [ ] Privacy.
+- [ ] Cookie.
+- [ ] 404.
+
+## Contenuti
+
+- [ ] Ortografia italiana.
+- [ ] Tono in prima persona.
+- [ ] Dati professionali corretti.
+- [ ] Stato accademico visibile.
+- [ ] Ruoli e crediti confermati.
+- [ ] Nessun risultato inventato.
+- [ ] Nessun dato sensibile.
+- [ ] Immagini AI non confuse con progetti.
+- [ ] Testi legali marcati per revisione.
+
+## Form
+
+- [ ] Invio valido.
+- [ ] Campi obbligatori.
+- [ ] E-mail non valida.
+- [ ] Messaggio troppo breve o troppo lungo.
+- [ ] Consenso mancante.
+- [ ] Errori leggibili e collegati.
+- [ ] Loading.
+- [ ] Doppio invio impedito.
+- [ ] Successo.
+- [ ] Errore di rete.
+- [ ] Errore del servizio.
+- [ ] Honeypot.
+- [ ] Time trap.
+- [ ] Navigazione e compilazione da tastiera.
+- [ ] Nessun dato personale negli eventi analytics.
+
+## Accessibilità
+
+- [ ] Skip link.
+- [ ] Landmark.
+- [ ] Heading.
+- [ ] Focus visibile.
+- [ ] Ordine focus.
+- [ ] Contrasto.
+- [ ] Zoom 200%.
+- [ ] Reflow.
+- [ ] Screen reader sui flussi principali.
+- [ ] Alt text e immagini decorative.
+- [ ] Didascalie delle tavole.
+- [ ] Stato del form annunciato.
+- [ ] Movimento ridotto.
+- [ ] Touch target.
+
+## Animazioni
+
+- [ ] Nessun contenuto bloccato.
+- [ ] Nessun layout shift.
+- [ ] Nessun effetto eccessivo su mobile.
+- [ ] Modalità reduced motion.
+- [ ] Hover equivalente a focus/touch.
+- [ ] Transizioni pagina con back/forward.
+- [ ] Performance su dispositivo medio.
+
+## SEO
+
+- [ ] Title unico.
+- [ ] Meta description unica.
+- [ ] Un H1 per pagina.
+- [ ] Canonical.
+- [ ] URL leggibili.
+- [ ] Open Graph.
+- [ ] Immagine social.
+- [ ] Dati strutturati validi.
+- [ ] Sitemap.
+- [ ] Robots.
+- [ ] 404 con stato corretto.
+- [ ] Collegamenti interni.
+- [ ] Alt text.
+- [ ] Nessuna pagina inglese incompleta indicizzata.
+
+## Performance
+
+- [ ] Immagini responsive.
+- [ ] Compressione.
+- [ ] Dimensioni dichiarate.
+- [ ] Lazy loading.
+- [ ] Font ottimizzati.
+- [ ] JavaScript non necessario rimosso.
+- [ ] Nessun errore console.
+- [ ] Nessuna richiesta fallita.
+- [ ] Lighthouse registrato per pagine campione.
+- [ ] Core Web Vitals documentati in ambiente reale quando disponibile.
+
+## Analytics e consenso
+
+- [ ] Nessuno script prima della scelta approvata.
+- [ ] Eventi una sola volta.
+- [ ] Consenso accettato.
+- [ ] Consenso rifiutato.
+- [ ] Revoca del consenso.
+- [ ] Ambiente di test escluso.
+- [ ] Nessun PII.
+
+## Report finale
+
+- [ ] Controlli superati.
+- [ ] Problemi corretti.
+- [ ] Problemi aperti.
+- [ ] Materiali mancanti.
+- [ ] Metriche con data e strumento.
+- [ ] Suggerimenti futuri.
