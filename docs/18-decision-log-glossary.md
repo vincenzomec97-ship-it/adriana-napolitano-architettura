@@ -25,6 +25,9 @@
 | ADR-019 | Repository pubblico senza sorgenti privati | Pubblicare tutto, repository privato | Portfolio verificabile e privacy | `.gitignore`, asset pubblici ottimizzati | Approvata |
 | ADR-020 | Account produzione e dominio controllati da Adriana | Tutto intestato a Vincenzo | Corretta proprietà del sito reale | Handover più solido | Approvata |
 | ADR-021 | Override correttivi per PostCSS e Sharp; ESLint 9 mantenuto temporaneamente | `audit fix --force`, ESLint 10, ignorare l’audit | Le dipendenze di produzione possono essere corrette senza downgrade; i plugin Next non dichiarano ancora compatibilità con ESLint 10 | Produzione a zero vulnerabilità note nell’audit del 30 luglio 2026; limite dev documentato e da ricontrollare | Approvata tecnicamente |
+| ADR-022 | Newsreader + Figtree tramite `next/font` | Font di sistema, pacchetto font, licenza premium | Unisce editoria, patrimonio e leggibilità senza una nuova dipendenza | Font incorporati nella build, identità più riconoscibile | Approvata tecnicamente |
+| ADR-023 | Tema automatico con fondo freddo, blu notte e lilla | Solo chiaro, beige caldo, dark fisso | Rispetta la palette del CV evitando il beige prevedibile | Token chiaro/scuro e contrasti verificati | Approvata tecnicamente |
+| ADR-024 | Asset pubblici derivati e registrati, sorgenti originali esclusi | Pubblicare PDF/DOCX, usare soltanto placeholder | Protegge dati personali e mantiene provenienza e crediti | 16 WebP, registro JSON e crediti da confermare | Approvata tecnicamente |
 
 ## Decisioni da prendere durante lo sviluppo
 

@@ -44,30 +44,38 @@
 
 La direzione B resterà presente soltanto nei micro-dettagli tecnici, nelle linee e nei dati di progetto.
 
+## Lettura e intensità
+
+- `DESIGN_VARIANCE: 7`
+- `MOTION_INTENSITY: 6`
+- `VISUAL_DENSITY: 3`
+
+La composizione può essere asimmetrica, ma deve collassare in una colonna ordinata sotto i 768 px. Il movimento è presente soltanto quando comunica gerarchia, racconto, feedback o cambio di stato.
+
 ## Palette iniziale
 
 | Token | Valore indicativo | Uso |
 |---|---|---|
 | Navy 900 | `#0F1923` | Testi forti, header, fondi scuri |
-| Ivory 050 | `#F8F5EF` | Fondo principale |
+| Mist 050 | `#F4F3F6` | Fondo principale freddo |
 | Lilac 300 | `#E2C2F2` | Accento di brand |
-| Lilac 100 | `#F0E0F8` | Superfici leggere |
-| Charcoal 800 | `#252525` | Testo principale su chiaro |
-| Stone 500 | `#77736E` | Testo secondario, da verificare |
-| White | `#FFFFFF` | Testi e superfici |
+| Surface 100 | `#E9E6EC` | Superfici leggere |
+| Graphite 600 | `#4D5259` | Testo secondario e campione |
+| White | `#FFFFFF` | Testo sul campione grafite |
 | Error | da definire | Stati di errore accessibili |
 | Success | da definire | Stati di conferma accessibili |
 
-I valori definitivi saranno testati per contrasto. Il rosa non verrà usato come testo piccolo se non supera i requisiti.
+Le combinazioni principali sono state verificate il 30 luglio 2026 e superano il contrasto AAA. Il lilla non viene usato come testo piccolo senza la variante scura `#713487`.
 
 ## Tipografia
 
-### Strategia
+### Scelta
 
-- Serif editoriale per titoli, citazioni e numeri di progetto.
-- Sans professionale per corpo, menu, moduli e informazioni.
-- Font self-hosted o di provenienza affidabile, con licenza verificata.
-- Sottoinsiemi e pesi ridotti per le performance.
+- **Newsreader:** titoli, payoff, citazioni e wordmark tipografico iniziale.
+- **Figtree:** corpo, menu, moduli, dati e informazioni.
+- Entrambi sono caricati con `next/font` e incorporati nella build.
+- Newsreader è giustificato dal carattere editoriale e dalla specializzazione sul patrimonio. Non viene usato come semplice segnale di lusso.
+- Il wordmark SVG definitivo sarà originale e distinto dalla firma legale.
 
 ### Scala indicativa
 
@@ -99,6 +107,13 @@ Sistema basato su multipli coerenti:
 - Container leggibile per testo, più ampio per progetti.
 - Lunghezza delle righe di testo generalmente tra 55 e 75 caratteri.
 - Breakpoint definiti dal contenuto, non da dispositivi specifici.
+
+## Forma e tema
+
+- Sistema principalmente a spigoli netti, senza card arrotondate generiche.
+- Gerarchia costruita con spazio, linee e immagini.
+- Tema automatico chiaro/scuro tramite variabili CSS.
+- Una sola famiglia cromatica per pagina: fondo, superfici e immagini non producono cambi di tema arbitrari tra sezioni.
 
 ## Componenti
 
