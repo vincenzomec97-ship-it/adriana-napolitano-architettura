@@ -19,9 +19,11 @@
 
 # Artefatti di test e file temporanei
 /.playwright-mcp/
+/.playwright-cli/
 /playwright-report/
 /test-results/
 *.log
+*.tsbuildinfo
 
 # File di sistema e editor
 .DS_Store

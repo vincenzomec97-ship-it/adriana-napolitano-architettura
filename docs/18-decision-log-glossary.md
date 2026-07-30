@@ -24,6 +24,7 @@
 | ADR-018 | Immagini AI solo atmosferiche | Nessuna AI, AI nei case study | Placeholder controllati senza falsare i lavori | Dichiarazione e sostituzione futura | Approvata |
 | ADR-019 | Repository pubblico senza sorgenti privati | Pubblicare tutto, repository privato | Portfolio verificabile e privacy | `.gitignore`, asset pubblici ottimizzati | Approvata |
 | ADR-020 | Account produzione e dominio controllati da Adriana | Tutto intestato a Vincenzo | Corretta proprietà del sito reale | Handover più solido | Approvata |
+| ADR-021 | Override correttivi per PostCSS e Sharp; ESLint 9 mantenuto temporaneamente | `audit fix --force`, ESLint 10, ignorare l’audit | Le dipendenze di produzione possono essere corrette senza downgrade; i plugin Next non dichiarano ancora compatibilità con ESLint 10 | Produzione a zero vulnerabilità note nell’audit del 30 luglio 2026; limite dev documentato e da ricontrollare | Approvata tecnicamente |
 
 ## Decisioni da prendere durante lo sviluppo
 

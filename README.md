@@ -1,0 +1,96 @@
+# Adriana Napolitano — Architettura e restauro
+
+Sito professionale di Adriana Napolitano e progetto portfolio di Vincenzo
+Meccariello.
+
+Il sito è destinato a diventare una presenza professionale reale. I case study
+iniziali derivano da progetti accademici e saranno identificati chiaramente
+come non realizzati, con ruoli e crediti.
+
+## Stato
+
+Setup tecnico iniziale. Le pagine definitive non sono ancora state sviluppate.
+
+## Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- CSS Modules e CSS custom
+- Generazione statica
+
+Tailwind, CMS, analytics e servizi esterni non sono presenti nella prima base.
+
+## Requisiti
+
+- Node.js 20.9 o successivo, precedente a Node 25
+- npm
+
+Per il deploy è indicato Node.js 22.
+
+## Installazione
+
+```bash
+npm install
+```
+
+## Sviluppo
+
+```bash
+npm run dev
+```
+
+Aprire `http://localhost:3000`.
+
+## Controlli
+
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```
+
+Per eseguire tutti i controlli:
+
+```bash
+npm run check
+```
+
+La build statica viene generata nella cartella `out/`.
+
+## Variabili di ambiente
+
+Copiare `.env.example` in `.env.local` e compilare soltanto le variabili
+necessarie. Non inserire chiavi, password o credenziali nel repository.
+
+## Materiali privati
+
+CV, portfolio PDF, file InDesign, firma legale e sorgenti originali del cliente
+non fanno parte del repository pubblico. Verranno pubblicati soltanto asset
+selezionati, autorizzati e ottimizzati.
+
+## Documentazione
+
+La strategia completa è disponibile nella cartella [`docs`](./docs).
+
+## Hosting previsto
+
+Prima scelta: Netlify. La prima versione è configurata per produrre un export
+statico pubblicabile dalla cartella `out/`.
+
+L’eventuale variabile Netlify necessaria a disabilitare il runtime Next per un
+export statico verrà impostata nella dashboard e non nel repository, secondo la
+documentazione della piattaforma.
+
+## Stato sicurezza dipendenze
+
+Verifica del 30 luglio 2026:
+
+- `npm audit --omit=dev`: 0 vulnerabilità nelle dipendenze di produzione;
+- PostCSS e Sharp sono fissati tramite `overrides` alle release correttive;
+- l’audit completo segnala vulnerabilità nella catena di sviluppo di ESLint 9.
+
+ESLint 10 non viene forzato perché alcuni plugin ufficiali usati dalla
+configurazione Next.js non lo dichiarano ancora compatibile. Il rischio resta
+limitato agli strumenti locali di sviluppo e dovrà essere ricontrollato prima
+del lancio.
