@@ -1,0 +1,47 @@
+.main {
+  display: grid;
+  align-items: center;
+  min-height: clamp(34rem, 72dvh, 48rem);
+  width: min(100%, var(--container-wide));
+  margin-inline: auto;
+  padding: clamp(4rem, 10vw, 9rem) var(--gutter);
+}
+
+.copy {
+  max-width: 50rem;
+}
+
+.status {
+  margin: 0 0 1.25rem;
+  color: var(--color-accent-strong);
+  font-size: 0.75rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.copy h1 {
+  max-width: 12ch;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-4);
+  font-weight: 430;
+  line-height: 0.95;
+}
+
+.description {
+  max-width: 48ch;
+  margin: 2rem 0 0;
+  color: var(--color-muted);
+  font-size: var(--step-1);
+  line-height: 1.4;
+}
+
+.note {
+  max-width: 55ch;
+  margin: 3rem 0 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-size: var(--step--1);
+}

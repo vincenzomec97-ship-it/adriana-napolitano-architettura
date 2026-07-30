@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { Figtree, Newsreader } from "next/font/google";
 import type { ReactNode } from "react";
 
+import { SiteFooter } from "@/components/layout/SiteFooter";
+import { SiteHeader } from "@/components/layout/SiteHeader";
+
 import "./globals.css";
 
 export const dynamic = "error";
@@ -39,7 +42,9 @@ export default function RootLayout({ children }: RootLayoutProps) {
         <a className="skip-link" href="#main-content">
           Vai al contenuto
         </a>
+        <SiteHeader />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );

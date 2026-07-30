@@ -28,6 +28,10 @@
 | ADR-022 | Newsreader + Figtree tramite `next/font` | Font di sistema, pacchetto font, licenza premium | Unisce editoria, patrimonio e leggibilità senza una nuova dipendenza | Font incorporati nella build, identità più riconoscibile | Approvata tecnicamente |
 | ADR-023 | Tema automatico con fondo freddo, blu notte e lilla | Solo chiaro, beige caldo, dark fisso | Rispetta la palette del CV evitando il beige prevedibile | Token chiaro/scuro e contrasti verificati | Approvata tecnicamente |
 | ADR-024 | Asset pubblici derivati e registrati, sorgenti originali esclusi | Pubblicare PDF/DOCX, usare soltanto placeholder | Protegge dati personali e mantiene provenienza e crediti | 16 WebP, registro JSON e crediti da confermare | Approvata tecnicamente |
+| ADR-025 | Contenuti globali separati in `content/site/it.ts` | Testi dentro i componenti, sistema i18n completo | Facilita manutenzione e futura traduzione senza pubblicare pagine inglesi incomplete | Header, footer e recapiti usano un’unica fonte tipizzata | Approvata tecnicamente |
+| ADR-026 | Navigazione breve con cinque voci e CTA unica “Parliamone” | Mega menu, FAQ nel menu principale, più CTA di contatto | Riduce il carico cognitivo e mantiene chiaro il percorso di conversione | FAQ e pagine legali restano nel footer; menu mobile a pannello | Approvata tecnicamente |
+| ADR-027 | Ritratto centrato modificato con AI, originale conservato | Solo ritaglio CSS, sostituzione completa del ritratto | Elimina le braccia dall’inquadratura e migliora la centralità mantenendo la fonte disponibile | Nuovo WebP da 1023 x 1537 px e provenienza registrata | Approvata dall’utente |
+| ADR-028 | Prefetch disattivato nei link globali dell’export statico | Prefetch automatico, navigazione HTML tradizionale | Il browser test ha rilevato richieste RSC 404 su un server statico generico; le pagine sono leggere e la navigazione resta client-side | Console pulita e meno richieste speculative; possibile latenza minima al primo click | Approvata tecnicamente |
 
 ## Decisioni da prendere durante lo sviluppo
 

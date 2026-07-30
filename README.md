@@ -9,7 +9,8 @@ come non realizzati, con ruoli e crediti.
 
 ## Stato
 
-Setup tecnico iniziale. Le pagine definitive non sono ancora state sviluppate.
+Setup tecnico, fondamenta visive e struttura globale completati. Le pagine
+definitive vengono sviluppate e approvate in blocchi successivi.
 
 ## Stack
 

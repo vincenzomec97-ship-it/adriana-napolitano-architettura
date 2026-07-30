@@ -18,7 +18,7 @@ Il registro tecnico completo è disponibile in `content/assets.json`.
 
 | Gruppo | Quantità | Formato | Provenienza | Uso |
 |---|---:|---|---|---|
-| Ritratto | 1 | WebP | Curriculum fornito da Adriana | Studio e presentazione personale |
+| Ritratto | 2 | WebP | Curriculum fornito da Adriana; una variante con inquadratura modificata tramite AI | La variante centrata viene usata nel sito; l’originale resta conservato |
 | Immagini atmosferiche | 2 | WebP | Generazione AI del 29 luglio 2026 | Hero e sezioni materiche temporanee |
 | Castelpoto | 3 | WebP | Portfolio PDF, pagine 9, 11 e 15 | Case study principale |
 | Chiesa del Carmine | 3 | WebP | Portfolio PDF, pagine 17, 18 e 20 | Case study |
@@ -31,6 +31,7 @@ Il registro tecnico completo è disponibile in `content/assets.json`.
 - I nomi dei componenti del gruppo devono essere confermati da Adriana.
 - Le immagini AI non possono comparire come prova di un incarico o di un edificio realizzato.
 - La provenienza AI viene conservata nel registro anche se non compare in ogni didascalia pubblica.
+- Il ritratto centrato mantiene l’identità della fonte, ma viene registrato come modifica assistita da AI.
 - Gli elaborati complessi avranno una spiegazione HTML e non dipenderanno soltanto dal testo incorporato nell’immagine.
 - Ogni immagine mantiene larghezza, altezza, alt text e credito.
 
@@ -49,9 +50,10 @@ Il registro tecnico completo è disponibile in `content/assets.json`.
 - Tutti gli asset pubblici sono stati convertiti in WebP.
 - I metadati EXIF risultano rimossi.
 - Le tavole sono state renderizzate a 1800 x 1800 px.
-- Il ritratto è stato ridotto a 1200 x 1220 px.
+- Il ritratto originale misura 1200 x 1220 px.
+- La variante centrata misura 1023 x 1537 px e non mostra le braccia.
 - Le due immagini AI mantengono la risoluzione utile originale.
-- Peso complessivo attuale: circa 3,2 MB per 16 immagini.
+- Peso complessivo attuale: circa 3,3 MB per 17 immagini.
 
 ## Crediti da confermare
 

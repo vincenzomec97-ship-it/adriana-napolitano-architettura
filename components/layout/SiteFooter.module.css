@@ -1,0 +1,145 @@
+.footer {
+  border-top: 1px solid var(--color-line);
+  background: var(--color-surface);
+}
+
+.inner {
+  width: min(100%, var(--container-wide));
+  margin-inline: auto;
+  padding: clamp(3.5rem, 8vw, 8rem) var(--gutter) 1.5rem;
+}
+
+.invitation {
+  display: grid;
+  justify-items: start;
+  padding-bottom: clamp(3rem, 7vw, 6rem);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.invitation > p {
+  max-width: 36ch;
+  margin: 0 0 1rem;
+  color: var(--color-accent-strong);
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.invitation h2 {
+  max-width: 13ch;
+  margin: 0 0 2rem;
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  font-weight: 450;
+  line-height: 1;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.75rem 1.2rem;
+  border: 1px solid var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-canvas);
+  font-size: var(--step--1);
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out),
+    transform var(--duration-fast) var(--ease-out);
+}
+
+.cta:hover {
+  background: transparent;
+  color: var(--color-ink);
+}
+
+.cta:active {
+  transform: translateY(1px);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: minmax(16rem, 2fr) repeat(2, minmax(10rem, 1fr));
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  gap: clamp(2rem, 6vw, 7rem);
+}
+
+.details > div,
+.details nav {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+
+.details p {
+  margin: 0;
+}
+
+.details a {
+  color: var(--color-muted);
+  text-decoration: none;
+}
+
+.details a:hover {
+  color: var(--color-ink);
+  text-decoration: underline;
+}
+
+.identity {
+  max-width: 28rem;
+  color: var(--color-muted);
+}
+
+.identity .wordmark {
+  padding-bottom: 0.08em;
+  color: var(--color-accent-strong);
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.label {
+  margin-bottom: 0.55rem !important;
+  color: var(--color-ink);
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.legal {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-line);
+  color: var(--color-muted);
+  font-size: var(--step--1);
+  gap: 1rem;
+}
+
+.legal p {
+  margin: 0;
+}
+
+.legal a {
+  color: inherit;
+}
+
+@media (max-width: 47.999rem) {
+  .details {
+    grid-template-columns: 1fr;
+  }
+
+  .legal {
+    flex-direction: column;
+  }
+}

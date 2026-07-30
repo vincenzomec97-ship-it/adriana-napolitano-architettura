@@ -102,10 +102,10 @@ export default function Home() {
           </figure>
           <figure className={styles.portraitImage}>
             <Image
-              src="/images/profile/adriana-napolitano-portrait.webp"
+              src="/images/profile/adriana-napolitano-portrait-centered.webp"
               alt="Ritratto professionale di Adriana Napolitano"
-              width={1200}
-              height={1220}
+              width={1023}
+              height={1537}
               sizes="(max-width: 767px) 78vw, 25vw"
             />
             <figcaption>Adriana Napolitano</figcaption>
@@ -147,12 +147,12 @@ export default function Home() {
         </div>
       </section>
 
-      <footer className={styles.previewNote}>
+      <aside className={styles.previewNote}>
         <p>
           Questa tavola serve a verificare la direzione visiva. Non è ancora la
           Home definitiva.
         </p>
-      </footer>
+      </aside>
     </main>
   );
 }

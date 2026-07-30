@@ -15,6 +15,22 @@
       "alt": "Ritratto professionale di Adriana Napolitano",
       "width": 1200,
       "height": 1220,
+      "status": "retained-not-used"
+    },
+    {
+      "id": "profile-adriana-centered",
+      "path": "/images/profile/adriana-napolitano-portrait-centered.webp",
+      "kind": "portrait",
+      "source": {
+        "type": "ai-assisted-edit",
+        "file": "adriana-napolitano-portrait.webp",
+        "tool": "OpenAI image generation",
+        "date": "2026-07-30"
+      },
+      "credit": "Ritratto fornito e autorizzato da Adriana Napolitano, inquadratura modificata con AI",
+      "alt": "Ritratto professionale di Adriana Napolitano",
+      "width": 1023,
+      "height": 1537,
       "status": "approved-for-project"
     },
     {
