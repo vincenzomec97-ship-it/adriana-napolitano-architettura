@@ -9,6 +9,7 @@
   --color-accent: #e2c2f2;
   --color-accent-strong: #713487;
   --color-focus: #713487;
+  --color-error: #8f2535;
 
   --font-body: var(--font-figtree), Arial, Helvetica, sans-serif;
   --font-display: var(--font-newsreader), Georgia, serif;
@@ -52,6 +53,7 @@
     --color-accent: #e2c2f2;
     --color-accent-strong: #e2c2f2;
     --color-focus: #e2c2f2;
+    --color-error: #ff9aaa;
   }
 }
 

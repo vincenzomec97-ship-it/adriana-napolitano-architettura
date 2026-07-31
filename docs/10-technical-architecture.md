@@ -95,6 +95,23 @@ Campi approvati:
 - invio reale soltanto dopo scelta e configurazione del servizio;
 - endpoint tramite variabile di ambiente quando necessario.
 
+### Implementazione corrente
+
+Il componente client `components/contact/ContactForm.tsx` gestisce:
+
+- validazione accessibile prima dell’invio;
+- messaggi associati ai campi e focus sul primo errore;
+- conteggio del messaggio, loading e prevenzione del doppio invio;
+- honeypot escluso da tastiera e tecnologie assistive;
+- time trap minimo di tre secondi;
+- conferma dimostrativa quando l’endpoint non è configurato;
+- invio JSON HTTPS quando esiste `NEXT_PUBLIC_CONTACT_FORM_ENDPOINT`;
+- eventi tecnici senza nome, e-mail, telefono, località, budget o messaggio.
+
+La validazione client migliora l’esperienza ma non sostituisce validazione,
+sanitizzazione, rate limiting e protezioni lato servizio. Queste diventano
+obbligatorie quando viene scelto l’endpoint reale.
+
 ## Ambiente e sicurezza
 
 - `.env.example` senza segreti.

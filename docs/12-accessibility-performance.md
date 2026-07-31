@@ -43,6 +43,16 @@ L’accessibilità completa non può essere garantita da un singolo punteggio au
 - Consenso privacy separato e comprensibile.
 - Prevenzione spam che non obblighi l’utente a risolvere prove inaccessibili.
 
+### Verifica del modulo Contatti
+
+- Tutti i controlli visibili hanno label persistenti.
+- L’ordine da tastiera segue l’ordine visivo e salta l’honeypot.
+- Il primo campo non valido riceve focus dopo l’invio.
+- Gli errori sono associati tramite `aria-describedby` e `aria-invalid`.
+- La conferma usa uno stato annunciabile e distingue simulazione e invio reale.
+- I colori di errore misurano 7,65:1 in tema chiaro e 8,83:1 in tema scuro.
+- Con movimento ridotto non risultano animazioni attive.
+
 ## Contrasto e colore
 
 - Testo normale con contrasto adeguato.

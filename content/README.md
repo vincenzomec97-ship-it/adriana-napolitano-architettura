@@ -11,6 +11,7 @@ Questa cartella contiene i contenuti versionati del sito:
 - `case-studies/` per i dettagli verificabili dei singoli progetti.
 - `journal/` per indice, articoli e fonti editoriali.
 - `faq/` per domande, risposte e collegamenti contestuali.
+- `contact/` per il percorso di contatto, le opzioni e i messaggi del modulo.
 
 I contenuti saranno separati dai componenti per facilitare aggiornamenti e
 futura traduzione inglese. La prima versione pubblica usa soltanto i file

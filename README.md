@@ -9,8 +9,10 @@ come non realizzati, con ruoli e crediti.
 
 ## Stato
 
-Setup tecnico, fondamenta visive e struttura globale completati. Le pagine
-definitive vengono sviluppate e approvate in blocchi successivi.
+Setup tecnico, fondamenta visive, struttura globale e principali pagine
+editoriali completati. Il modulo di contatto è disponibile in modalità
+dimostrativa; le fasi successive completeranno pagine legali, SEO tecnica,
+animazioni avanzate e controlli finali.
 
 ## Stack
 
@@ -63,6 +65,17 @@ La build statica viene generata nella cartella `out/`.
 
 Copiare `.env.example` in `.env.local` e compilare soltanto le variabili
 necessarie. Non inserire chiavi, password o credenziali nel repository.
+
+### Modulo di contatto
+
+Senza `NEXT_PUBLIC_CONTACT_FORM_ENDPOINT` il modulo simula caricamento e
+conferma, ma non trasmette né salva i dati inseriti. La simulazione genera
+`form_demo_complete`, che non deve essere conteggiato come conversione.
+
+Per l’invio reale occorre configurare un endpoint HTTPS compatibile con JSON,
+validazione e sanitizzazione lato servizio. Prima del lancio devono essere
+verificati informativa privacy, conservazione dei dati, antispam e risposta
+reale dell’endpoint.
 
 ## Materiali privati
 

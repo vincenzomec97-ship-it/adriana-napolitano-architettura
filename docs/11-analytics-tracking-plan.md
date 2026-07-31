@@ -30,6 +30,8 @@ Il sito sarà predisposto per il tracciamento, ma nessun sistema analytics verr�
 | `phone_click` | Seleziona il telefono | Contatti/Footer | Lead | Facilitare contatto | Analytics scelto | Test mobile |
 | `email_click` | Seleziona l’e-mail | Contatti/Footer | Lead | Facilitare contatto | Analytics scelto | Test link |
 | `form_open` | Inizia la richiesta | Contatti/CTA | Intento alto | Misurare avvio | Analytics scelto | Nessun dato personale |
+| `form_validation_error` | Tenta un invio con campi non validi | Contatti | Attrito | Migliorare chiarezza del modulo | Analytics scelto | Solo nome evento e pagina |
+| `form_demo_complete` | Completa la simulazione locale | Contatti | Test | Verificare il flusso senza generare una conversione | Debug locale | Mai configurare come conversione |
 | `form_submit_success` | Invio confermato dal servizio | Contatti | Conversione | Contare lead tecnici | Analytics scelto | Risposta reale del servizio |
 | `form_submit_error` | Invio fallito | Contatti | Attrito | Individuare problemi | Analytics scelto | Tipo generico di errore |
 | `guide_request` | Richiede la checklist | Journal/Home | Lead | Interesse informativo | Analytics scelto | Consenso e risposta |
@@ -65,6 +67,9 @@ Non inviare:
 
 - `form_submit_success` per richiesta consulenza.
 - richiesta di collaborazione qualificata, distinta tramite flusso.
+
+`form_demo_complete` non è una conversione e deve rimanere escluso dai report
+commerciali.
 
 ### Secondarie
 

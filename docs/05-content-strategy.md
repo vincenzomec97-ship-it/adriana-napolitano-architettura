@@ -219,6 +219,20 @@ Le risposte non promettono gratuità, tempi di risposta, costi o prestazioni non
 ancora definiti. I collegamenti contestuali portano a Metodo, Servizi, Progetti
 e Contatti. I contenuti sono versionati in `content/journal/` e `content/faq/`.
 
+## Implementazione della pagina Contatti
+
+La pagina riduce l’ansia del primo contatto spiegando che non serve possedere
+un progetto già definito. Prima del modulo presenta tre elementi utili: luogo,
+necessità e materiali disponibili.
+
+Il modulo raccoglie soltanto dati pertinenti alla prima valutazione. Telefono e
+budget sono facoltativi; il budget viene presentato come indicazione di scala e
+non come base per un preventivo automatico. La pagina chiarisce cosa accade
+dopo l’invio e mantiene e-mail, telefono, LinkedIn e FAQ come alternative.
+
+In assenza di un servizio approvato, il flusso è dichiarato dimostrativo e non
+trasmette dati. I contenuti sono versionati in `content/contact/`.
+
 ## Lead magnet
 
 **Titolo:** 10 cose da verificare prima di ristrutturare un immobile storico

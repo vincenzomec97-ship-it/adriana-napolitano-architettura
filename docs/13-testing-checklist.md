@@ -56,7 +56,7 @@
 - [x] Journal.
 - [x] Dettaglio articolo.
 - [x] FAQ.
-- [ ] Contatti.
+- [x] Contatti.
 - [ ] Privacy.
 - [ ] Cookie.
 - [ ] 404.
@@ -75,21 +75,21 @@
 
 ## Form
 
-- [ ] Invio valido.
-- [ ] Campi obbligatori.
-- [ ] E-mail non valida.
-- [ ] Messaggio troppo breve o troppo lungo.
-- [ ] Consenso mancante.
-- [ ] Errori leggibili e collegati.
-- [ ] Loading.
-- [ ] Doppio invio impedito.
-- [ ] Successo.
-- [ ] Errore di rete.
-- [ ] Errore del servizio.
-- [ ] Honeypot.
-- [ ] Time trap.
-- [ ] Navigazione e compilazione da tastiera.
-- [ ] Nessun dato personale negli eventi analytics.
+- [x] Invio valido in modalità dimostrativa.
+- [x] Campi obbligatori.
+- [x] E-mail non valida.
+- [x] Messaggio troppo breve o troppo lungo.
+- [x] Consenso mancante.
+- [x] Errori leggibili e collegati.
+- [x] Loading.
+- [x] Doppio invio impedito.
+- [x] Successo dimostrativo distinto dalla conversione reale.
+- [x] Errore di rete.
+- [x] Errore del servizio.
+- [x] Honeypot.
+- [x] Time trap.
+- [x] Navigazione e compilazione da tastiera.
+- [x] Nessun dato personale negli eventi analytics.
 
 ## Accessibilità
 
@@ -104,7 +104,7 @@
 - [ ] Screen reader sui flussi principali.
 - [ ] Alt text e immagini decorative.
 - [ ] Didascalie delle tavole.
-- [ ] Stato del form annunciato.
+- [x] Stato del form annunciato.
 - [ ] Movimento ridotto.
 - [ ] Touch target.
 

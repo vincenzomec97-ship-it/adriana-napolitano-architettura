@@ -62,8 +62,9 @@ La composizione può essere asimmetrica, ma deve collassare in una colonna ordin
 | Surface 100 | `#E9E6EC` | Superfici leggere |
 | Graphite 600 | `#4D5259` | Testo secondario e campione |
 | White | `#FFFFFF` | Testo sul campione grafite |
-| Error | da definire | Stati di errore accessibili |
-| Success | da definire | Stati di conferma accessibili |
+| Error light | `#8F2535` | Errori su fondo chiaro, contrasto 7,65:1 |
+| Error dark | `#FF9AAA` | Errori su fondo scuro, contrasto 8,83:1 |
+| Success | superficie neutra + accento di brand | Conferma senza introdurre un colore estraneo |
 
 Le combinazioni principali sono state verificate il 30 luglio 2026 e superano il contrasto AAA. Il lilla non viene usato come testo piccolo senza la variante scura `#713487`.
 
@@ -145,6 +146,9 @@ Sistema basato su multipli coerenti:
 - Errore associato semanticamente.
 - Stato loading, successo e fallimento.
 - Nessun placeholder usato al posto della label.
+- Griglia a due colonne su desktop e una colonna su mobile.
+- Campi facoltativi dichiarati esplicitamente.
+- Focus sul primo errore e stato finale annunciato.
 
 ### Altri componenti
 
