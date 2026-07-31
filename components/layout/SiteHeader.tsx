@@ -114,12 +114,12 @@ export function SiteHeader() {
           className={styles.brand}
           href="/"
           prefetch={false}
-          aria-label="Adriana Napolitano, Home"
         >
           <span className={styles.wordmark}>{siteContent.brand.name}</span>
           <span className={styles.descriptor}>
             {siteContent.brand.descriptor}
           </span>
+          <span className={styles.visuallyHidden}>Home</span>
         </Link>
 
         <nav className={styles.desktopNav} aria-label="Navigazione principale">

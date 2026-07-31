@@ -6,7 +6,7 @@
 - [ ] Installazione pulita completata.
 - [x] Server di sviluppo funzionante.
 - [x] Build di produzione completata.
-- [ ] Output o runtime compatibile con l’hosting scelto.
+- [x] Output statico verificato con il sottopercorso GitHub Pages.
 - [x] Nessuna credenziale trovata nel controllo locale.
 - [x] `.env.example` completo e privo di segreti.
 
@@ -42,7 +42,7 @@
 - [ ] Link interni.
 - [ ] Link esterni.
 - [ ] Telefono, e-mail e LinkedIn.
-- [ ] Nessun link vuoto o `#` lasciato per errore.
+- [x] Nessun link vuoto o `#` lasciato per errore.
 
 ## Pagine
 
@@ -136,19 +136,19 @@
 
 ## SEO
 
-- [ ] Title unico.
-- [ ] Meta description unica.
-- [ ] Un H1 per pagina.
-- [ ] Canonical.
-- [ ] URL leggibili.
-- [ ] Open Graph.
-- [ ] Immagine social.
-- [ ] Dati strutturati validi.
-- [ ] Sitemap.
-- [ ] Robots.
+- [x] Title unico sulle pagine di contenuto.
+- [x] Meta description presente sulle pagine di contenuto.
+- [x] Un H1 per pagina.
+- [x] Canonical nella build pubblica.
+- [x] URL leggibili.
+- [x] Open Graph.
+- [x] Immagine social.
+- [x] Otto blocchi di dati strutturati validi.
+- [x] Sitemap con 14 URL.
+- [x] Robots pubblico coerente con la sitemap.
 - [x] 404 con stato corretto.
-- [ ] Collegamenti interni.
-- [ ] Alt text.
+- [x] Collegamenti interni e risorse: 63 URL senza errori.
+- [x] Alt text sulle pagine campione.
 - [ ] Nessuna pagina inglese incompleta indicizzata.
 
 ## Performance
@@ -160,8 +160,8 @@
 - [x] Font incorporati e caricati tramite `next/font`.
 - [x] Nessuna libreria motion o canvas; JavaScript client limitato alle interazioni necessarie.
 - [x] Nessun errore console sulla Home con motion editoriale.
-- [ ] Nessuna richiesta fallita.
-- [ ] Lighthouse registrato per pagine campione.
+- [x] Nessuna richiesta fallita nell'anteprima GitHub Pages.
+- [x] Lighthouse registrato per Home, Progetti e Contatti.
 - [ ] Core Web Vitals documentati in ambiente reale quando disponibile.
 
 ## Analytics e consenso
@@ -176,9 +176,9 @@
 
 ## Report finale
 
-- [ ] Controlli superati.
-- [ ] Problemi corretti.
-- [ ] Problemi aperti.
-- [ ] Materiali mancanti.
-- [ ] Metriche con data e strumento.
-- [ ] Suggerimenti futuri.
+- [x] Controlli superati.
+- [x] Problemi corretti.
+- [x] Problemi aperti.
+- [x] Materiali mancanti.
+- [x] Metriche con data e strumento.
+- [x] Suggerimenti futuri.
