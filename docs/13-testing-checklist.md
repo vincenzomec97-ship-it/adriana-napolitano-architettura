@@ -53,9 +53,9 @@
 - [x] Tre case study completi.
 - [x] Progetto complementare.
 - [x] Metodo.
-- [ ] Journal.
-- [ ] Dettaglio articolo.
-- [ ] FAQ.
+- [x] Journal.
+- [x] Dettaglio articolo.
+- [x] FAQ.
 - [ ] Contatti.
 - [ ] Privacy.
 - [ ] Cookie.

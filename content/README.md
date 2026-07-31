@@ -2,7 +2,6 @@
 
 Questa cartella contiene i contenuti versionati del sito:
 
-- `journal/` per gli articoli.
 - `site/` per identità, navigazione, contatti e contenuti globali separati per lingua.
 - `home/` per testi, collegamenti e immagini della Home separati per lingua.
 - `studio/` per profilo, formazione, collaborazioni e competenze.
@@ -10,6 +9,8 @@ Questa cartella contiene i contenuti versionati del sito:
 - `servizi/` per bisogni, attività, risultati e limiti dei servizi.
 - `progetti/` per l'indice trasparente dei progetti accademici.
 - `case-studies/` per i dettagli verificabili dei singoli progetti.
+- `journal/` per indice, articoli e fonti editoriali.
+- `faq/` per domande, risposte e collegamenti contestuali.
 
 I contenuti saranno separati dai componenti per facilitare aggiornamenti e
 futura traduzione inglese. La prima versione pubblica usa soltanto i file

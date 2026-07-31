@@ -83,8 +83,10 @@ Ogni pagina avrà:
 | Servizi | Restauro e ristrutturazione \| Servizi di architettura | Restauro, valorizzazione, ristrutturazione e consulenza preliminare per immobili esistenti, dimore importanti e luoghi storici. |
 | Progetti | Progetti di architettura e restauro \| Adriana Napolitano | Progetti accademici di restauro, riuso e trasformazione dell’esistente, presentati con stato, contributo e crediti trasparenti. |
 | Metodo | Metodo di progettazione \| Adriana Napolitano | Le fasi per comprendere un immobile, definire priorità e costruire un percorso progettuale chiaro. |
-| Journal | Journal — Restauro, ristrutturazione e materiali | Guide e approfondimenti per affrontare con maggiore consapevolezza il recupero di un immobile. |
-| Contatti | Richiedi una prima consulenza — Adriana Napolitano | Racconta il tuo immobile, la località, le esigenze e le tempistiche per ricevere una prima valutazione. |
+| Journal | Journal \| Restauro, ristrutturazione e materiali | Guide e approfondimenti per affrontare con maggiore consapevolezza il recupero di un immobile. |
+| Primo articolo | Ristrutturare una casa storica: da dove iniziare | Sette verifiche preliminari su documenti, tutela, stato dell’immobile, priorità, competenze, budget e primo confronto. |
+| FAQ | FAQ \| Restauro, ristrutturazione e primo contatto | Risposte su servizi, territorio, primo contatto, costi, tempi e natura accademica dei progetti pubblicati. |
+| Contatti | Richiedi una prima consulenza \| Adriana Napolitano | Racconta il tuo immobile, la località, le esigenze e le tempistiche per ricevere una prima valutazione. |
 
 I title verranno verificati per lunghezza e corrispondenza con la pagina durante la fase contenuti.
 
@@ -106,6 +108,20 @@ ambito, evitando intenti di ricerca legati a opere realmente costruite.
 - Ogni progetto collega il servizio e il metodo.
 - Ogni articolo collega una pagina commerciale e un contenuto correlato.
 - FAQ collega direttamente servizio o contatto.
+
+### Cluster editoriale implementato
+
+Il primo articolo intercetta un intento informativo iniziale: l’utente non sta
+ancora chiedendo un preventivo, ma vuole capire quali verifiche precedono una
+ristrutturazione di una casa storica. La pagina conduce verso il Metodo e una
+richiesta di contatto senza forzare keyword o promesse.
+
+L’URL è descrittivo e stabile:
+`/journal/da-dove-iniziare-ristrutturare-casa-storica/`.
+
+La FAQ copre obiezioni ad alta rilevanza per la conversione e collega le pagine
+commerciali. I dati strutturati `Article` e `FAQPage` restano rinviati al blocco
+SEO tecnico, quando saranno verificati contenuto finale e linee guida vigenti.
 - Home distribuisce autorevolezza alle pagine principali.
 - Breadcrumb aiuta orientamento e struttura.
 

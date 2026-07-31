@@ -194,6 +194,31 @@ economici, sociali, terapeutici o prestazionali non verificati.
 - Il ritratto di Adriana viene ottimizzato e usato con consenso.
 - Dati personali, numeri di matricola, firme e indirizzi vengono rimossi.
 
+## Implementazione di Journal, primo articolo e FAQ
+
+Il Journal nasce come una piccola area editoriale utile, non come un archivio
+artificiosamente pieno. La prima pubblicazione completa risponde alla domanda
+“Da dove iniziare prima di ristrutturare una casa storica”; gli argomenti
+successivi sono presentati come “In preparazione” e non generano pagine vuote o
+collegamenti ingannevoli.
+
+L’articolo accompagna il lettore attraverso sette verifiche preliminari,
+collega Metodo e Contatti e distingue sempre orientamento generale da
+valutazione del singolo immobile. Le informazioni su tutela e pratiche fanno
+riferimento a fonti istituzionali consultate il 31 luglio 2026. Prima della
+pubblicazione reale il testo dovrà essere revisionato da Adriana e aggiornato
+quando cambiano norme, uffici o procedimenti.
+
+La pagina FAQ raccoglie dodici risposte in tre gruppi:
+
+- primo contatto;
+- servizi e territorio;
+- costi, tempi e natura dei progetti pubblicati.
+
+Le risposte non promettono gratuità, tempi di risposta, costi o prestazioni non
+ancora definiti. I collegamenti contestuali portano a Metodo, Servizi, Progetti
+e Contatti. I contenuti sono versionati in `content/journal/` e `content/faq/`.
+
 ## Lead magnet
 
 **Titolo:** 10 cose da verificare prima di ristrutturare un immobile storico

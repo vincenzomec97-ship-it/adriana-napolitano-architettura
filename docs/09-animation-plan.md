@@ -74,6 +74,17 @@ principalmente informative.
 La priorità è rendere leggibili tavole e processo, non trasformare i progetti
 accademici in una presentazione spettacolare priva di contesto.
 
+## Applicazione su Journal e FAQ
+
+- Journal e articolo usano soltanto ingressi iniziali coordinati tra testo e
+  immagine.
+- La lettura lunga resta statica: indice, paragrafi e fonti non dipendono dallo
+  scroll per diventare visibili.
+- Le FAQ impiegano il controllo HTML nativo `details` e un feedback visivo
+  immediato di apertura e chiusura.
+- Con `prefers-reduced-motion: reduce` non viene eseguita alcuna animazione.
+- Nessuna libreria aggiuntiva viene introdotta in questo blocco.
+
 ## Sistema di motion
 
 | Tipo | Uso | Durata indicativa | Riduzione movimento |
