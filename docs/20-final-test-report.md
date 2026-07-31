@@ -66,6 +66,39 @@ essere misurato nuovamente sull'URL pubblico. La pagina Progetti è migliorata d
 - immagini AI atmosferiche da sostituire se saranno disponibili fotografie
   autorizzate definitive.
 
+## Verifica dopo la pubblicazione
+
+URL: `https://vincenzomec97-ship-it.github.io/adriana-napolitano-architettura/`
+
+- workflow GitHub Pages completato con installazione, lint, TypeScript, build e deploy;
+- Home, Studio, immagini e sitemap rispondono in HTTPS con stato 200;
+- canonical e `index, follow` coerenti con l'URL pubblico;
+- console pubblica senza errori o avvisi;
+- cache HTML GitHub Pages rilevata con `max-age=600`.
+
+### Lighthouse sul sito pubblico
+
+| Pagina | Performance | Accessibilità | Best Practices | SEO | LCP | CLS | TBT |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Home | 89 | 100 | 100 | 100 | 3,35 s | 0 | 20 ms |
+| Progetti | 92 | 100 | 100 | 100 | 3,29 s | 0 | 20 ms |
+
+Le misure live migliorano sensibilmente rispetto al server locale. L'LCP resta
+appena oltre la soglia “good” e sarà ricontrollato dopo eventuale dominio e
+hosting definitivo; la Home mantiene intenzionalmente una breve apertura
+editoriale approvata dall'utente.
+
+## Integrazione nel portfolio
+
+- progetto inserito in prima posizione tra i lavori principali;
+- card collegata a sito, repository e case study;
+- pagina pubblica:
+  `https://vincenzomec97-ship-it.github.io/VinMec-portfolio/projects/adriana-architettura/`;
+- case study verificato a 390 e 1440 px senza overflow o immagini mancanti;
+- Lighthouse case study live: 87 performance, 100 accessibilità, 100 Best
+  Practices e 100 SEO, con TBT pari a 0 ms;
+- pull request portfolio unita: `VinMec-portfolio#4`.
+
 ## Materiali verificabili per il portfolio
 
 - 21 route statiche;

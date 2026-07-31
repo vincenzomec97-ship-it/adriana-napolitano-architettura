@@ -128,3 +128,10 @@ Il case study mantiene la struttura del portfolio di Vincenzo. Palette e compone
 - Live site: `https://vincenzomec97-ship-it.github.io/adriana-napolitano-architettura/`.
 - Repository pubblico: `https://github.com/vincenzomec97-ship-it/adriana-napolitano-architettura`.
 - Portfolio di Vincenzo: `https://vincenzomec97-ship-it.github.io/VinMec-portfolio/`
+
+## Stato finale
+
+Il progetto è pubblicato come primo lavoro principale. La card preserva lo stile
+del portfolio e collega demo, repository e case study dedicato. Sono state
+aggiunte schermate desktop e mobile; nessun altro progetto è stato rimosso o
+ridisegnato.
