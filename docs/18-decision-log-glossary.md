@@ -43,6 +43,10 @@
 | ADR-036 | Indice Progetti completo senza filtri con quattro lavori | Filtri per categoria, carosello, solo tre progetti | Quattro elementi sono già leggibili e un filtro non ridurrebbe il carico cognitivo | Archivio editoriale più semplice; filtri rinviati alla crescita dei contenuti | Approvata tecnicamente |
 | ADR-037 | Stato, contributo e crediti visibili su ogni progetto | Nota unica a fondo pagina, attribuzioni implicite | Evita di confondere elaborati accademici e incarichi professionali | Trasparenza ripetuta nel punto in cui l'utente valuta ogni lavoro | Obbligatoria |
 
+| ADR-038 | Quattro URL progetto statici con tre case study completi e una scheda breve | Pagina unica, modali, quattro dettagli identici | Gli URL dedicati sostengono narrazione, SEO e condivisione; Togliatti resta complementare | Quattro pagine generate dallo stesso modello tipizzato con contenuti specifici | Approvata tecnicamente |
+| ADR-039 | Contenuti dei progetti derivati dal PDF e formulati soltanto entro quanto documentato | Testi promozionali inventati, sole immagini | Protegge credibilità e distingue capacità dimostrata da risultati costruiti | Contesto, programma e strategie verificabili; nessuna metrica o prestazione inventata | Obbligatoria |
+| ADR-040 | Galleria editoriale statica senza carosello | Slider, lightbox immediata, animazioni immersive | Le tavole richiedono spazio, ordine e accesso diretto anche da tastiera e touch | Meno JavaScript, migliore leggibilità e caricamento progressivo | Approvata tecnicamente |
+
 ## Decisioni da prendere durante lo sviluppo
 
 - Font definitivi e licenze.

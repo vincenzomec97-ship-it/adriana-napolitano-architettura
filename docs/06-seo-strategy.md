@@ -88,6 +88,18 @@ Ogni pagina avrà:
 
 I title verranno verificati per lunghezza e corrispondenza con la pagina durante la fase contenuti.
 
+### Metadata dei progetti pubblicati
+
+| Pagina | Title |
+|---|---|
+| Palazzo Ducale di Castelpoto | Palazzo Ducale di Castelpoto \| Progetto di restauro |
+| Chiesa del Carmine | Chiesa del Carmine ad Airola \| Progetto di restauro |
+| Ex ospedale Leonardo Bianchi | Ex ospedale Leonardo Bianchi \| Progetto di riqualificazione |
+| Viale Palmiro Togliatti | Viale Palmiro Togliatti \| Progetto urbano |
+
+Le descrizioni specificano sempre la natura accademica del lavoro e il relativo
+ambito, evitando intenti di ricerca legati a opere realmente costruite.
+
 ## Collegamenti interni
 
 - Ogni servizio collega almeno un progetto pertinente.

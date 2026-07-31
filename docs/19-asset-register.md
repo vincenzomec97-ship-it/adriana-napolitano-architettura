@@ -1,7 +1,7 @@
 # Registro degli asset
 
 **Data:** 30 luglio 2026
-**Stato:** preparazione iniziale completata, crediti dei progetti da confermare prima della pubblicazione
+**Stato:** asset integrati nei quattro dettagli progetto, crediti da confermare prima della pubblicazione
 
 ## Obiettivo
 

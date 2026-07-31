@@ -9,6 +9,7 @@ Questa cartella contiene i contenuti versionati del sito:
 - `metodo/` per il processo progettuale e la preparazione del primo contatto.
 - `servizi/` per bisogni, attività, risultati e limiti dei servizi.
 - `progetti/` per l'indice trasparente dei progetti accademici.
+- `case-studies/` per i dettagli verificabili dei singoli progetti.
 
 I contenuti saranno separati dai componenti per facilitare aggiornamenti e
 futura traduzione inglese. La prima versione pubblica usa soltanto i file

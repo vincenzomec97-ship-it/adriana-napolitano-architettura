@@ -92,6 +92,13 @@ export default function ProgettiPage() {
               <strong>Contributo:</strong> {featured.contribution}
             </p>
             <p className={styles.credit}>{featured.credit}</p>
+            <Link
+              className={styles.projectLink}
+              href={featured.href}
+              prefetch={false}
+            >
+              Leggi il case study
+            </Link>
           </div>
         </div>
       </section>
@@ -135,6 +142,13 @@ export default function ProgettiPage() {
                 </p>
                 <p className={styles.status}>{project.status}</p>
                 <p className={styles.credit}>{project.credit}</p>
+                <Link
+                  className={styles.projectLink}
+                  href={project.href}
+                  prefetch={false}
+                >
+                  Esplora il progetto
+                </Link>
               </div>
             </article>
           ))}

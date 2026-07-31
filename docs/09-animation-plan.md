@@ -63,6 +63,17 @@ principalmente informative.
 - Con movimento ridotto, transizioni e ingrandimenti vengono disattivati.
 - Non vengono aggiunti parallax, cursori personalizzati o librerie.
 
+## Applicazione sui case study
+
+- ingresso coordinato di titolo e immagine principale;
+- sezioni che accompagnano la lettura con spostamenti verticali discreti;
+- gallerie statiche per non interferire con la lettura degli elaborati;
+- nessun carosello, zoom obbligatorio o testo nascosto in hover;
+- movimento disattivato con `prefers-reduced-motion`.
+
+La priorità è rendere leggibili tavole e processo, non trasformare i progetti
+accademici in una presentazione spettacolare priva di contesto.
+
 ## Sistema di motion
 
 | Tipo | Uso | Durata indicativa | Riduzione movimento |

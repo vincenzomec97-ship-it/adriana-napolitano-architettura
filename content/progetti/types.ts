@@ -11,6 +11,7 @@ export type ProjectImage = Readonly<{
 }>;
 
 export type ProjectSummary = Readonly<{
+  href: `/progetti/${string}`;
   title: string;
   place: string;
   category: string;

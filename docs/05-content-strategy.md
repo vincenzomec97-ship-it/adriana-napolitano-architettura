@@ -121,7 +121,22 @@ visibile e più semplice da esplorare. I dettagli dei primi tre progetti saranno
 sviluppati nel blocco successivo. I contenuti sono versionati in
 `content/progetti/it.ts`.
 
-## Case study
+## Implementazione dei case study
+
+I primi tre progetti sono pubblicati come case study completi:
+
+- Palazzo Ducale di Castelpoto;
+- Chiesa del Carmine ad Airola;
+- ex ospedale Leonardo Bianchi.
+
+Viale Palmiro Togliatti usa una scheda più breve perché amplia la scala del
+portfolio senza competere con il posizionamento principale sul restauro.
+
+Ogni pagina comprende contesto, problema, vincoli, processo, proposta,
+strategie, elaborati, risultato comunicabile, stato e crediti. I contenuti
+derivano dal portfolio PDF e sono versionati in `content/case-studies/it.ts`.
+Le pagine non descrivono i progetti come costruiti e non attribuiscono risultati
+economici, sociali, terapeutici o prestazionali non verificati.
 
 ### 1. Palazzo Ducale di Castelpoto
 

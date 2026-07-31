@@ -50,8 +50,8 @@
 - [x] Studio.
 - [x] Servizi.
 - [x] Progetti.
-- [ ] Tre case study completi.
-- [ ] Progetto complementare.
+- [x] Tre case study completi.
+- [x] Progetto complementare.
 - [x] Metodo.
 - [ ] Journal.
 - [ ] Dettaglio articolo.

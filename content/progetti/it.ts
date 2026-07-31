@@ -21,6 +21,7 @@ export const progettiContentIt = {
       "I lavori pubblicati appartengono al percorso universitario e non sono opere costruite. Dimostrano metodo, capacità di ricerca, rappresentazione e collaborazione, non esperienza professionale già maturata come progettista incaricata.",
   },
   featured: {
+    href: "/progetti/palazzo-ducale-castelpoto",
     title: "Palazzo Ducale di Castelpoto",
     place: "Castelpoto, Benevento",
     category: "Restauro e rifunzionalizzazione",
@@ -49,6 +50,7 @@ export const progettiContentIt = {
       "Dall’architettura religiosa al patrimonio dismesso e allo spazio urbano, ogni lavoro evidenzia una domanda differente.",
     items: [
       {
+        href: "/progetti/chiesa-del-carmine-airola",
         title: "Chiesa del Carmine",
         place: "Airola, Benevento",
         category: "Restauro architettonico",
@@ -67,6 +69,7 @@ export const progettiContentIt = {
         },
       },
       {
+        href: "/progetti/ex-ospedale-leonardo-bianchi",
         title: "Ex ospedale Leonardo Bianchi",
         place: "Napoli",
         category: "Riuso e rigenerazione",
@@ -85,6 +88,7 @@ export const progettiContentIt = {
         },
       },
       {
+        href: "/progetti/viale-palmiro-togliatti",
         title: "Viale Palmiro Togliatti",
         place: "Roma",
         category: "Progettazione urbana",
