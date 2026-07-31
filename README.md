@@ -10,8 +10,8 @@ come non realizzati, con ruoli e crediti.
 ## Stato
 
 Setup tecnico, pagine editoriali, modulo dimostrativo, pagine legali, guida PDF,
-animazioni editoriali della Home e SEO tecnica completati. Le fasi successive
-completeranno analytics, controlli finali e pubblicazione.
+animazioni editoriali, SEO tecnica, analytics locale e primo audit di
+accessibilità e prestazioni completati. Restano test finali e pubblicazione.
 
 ## Stack
 
@@ -57,6 +57,10 @@ Per eseguire tutti i controlli:
 ```bash
 npm run check
 ```
+
+Arrestare prima il server di sviluppo con `Ctrl+C`. Il controllo preliminare
+blocca il comando se rileva `next dev` attivo, evitando che sviluppo e build
+scrivano contemporaneamente nella cartella generata `.next`.
 
 La build statica viene generata nella cartella `out/`.
 

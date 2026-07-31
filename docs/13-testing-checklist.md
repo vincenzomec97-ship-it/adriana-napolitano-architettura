@@ -2,22 +2,22 @@
 
 ## Ambiente
 
-- [ ] Versioni di Node e dipendenze registrate.
+- [x] Versioni di Node e dipendenze registrate.
 - [ ] Installazione pulita completata.
-- [ ] Server di sviluppo funzionante.
-- [ ] Build di produzione completata.
+- [x] Server di sviluppo funzionante.
+- [x] Build di produzione completata.
 - [ ] Output o runtime compatibile con l’hosting scelto.
-- [ ] Nessuna credenziale nel repository.
-- [ ] `.env.example` completo e privo di segreti.
+- [x] Nessuna credenziale trovata nel controllo locale.
+- [x] `.env.example` completo e privo di segreti.
 
 ## Viewport
 
-- [ ] 320 px.
-- [ ] 375 px.
-- [ ] 430 px.
-- [ ] 768 px.
-- [ ] 1024 px.
-- [ ] 1440 px.
+- [x] 320 px.
+- [x] 375 px.
+- [x] 430 px.
+- [x] 768 px.
+- [x] 1024 px.
+- [x] 1440 px.
 - [ ] Schermi molto larghi senza righe o immagini fuori controllo.
 - [ ] Orientamento verticale e orizzontale.
 
@@ -46,7 +46,7 @@
 
 ## Pagine
 
-- [ ] Home.
+- [x] Home.
 - [x] Studio.
 - [x] Servizi.
 - [x] Progetti.
@@ -107,20 +107,20 @@
 
 ## Accessibilità
 
-- [ ] Skip link.
-- [ ] Landmark.
-- [ ] Heading.
-- [ ] Focus visibile.
-- [ ] Ordine focus.
-- [ ] Contrasto.
+- [x] Skip link presente e focalizzabile.
+- [x] Landmark sulle pagine campione.
+- [x] Un H1 e gerarchia senza salti sulle pagine campione.
+- [x] Focus globale visibile.
+- [x] Ordine focus del menu e del modulo.
+- [x] Contrasto dei token principali.
 - [ ] Zoom 200%.
-- [ ] Reflow.
+- [x] Reflow senza overflow esterno fino a 320 px.
 - [ ] Screen reader sui flussi principali.
-- [ ] Alt text e immagini decorative.
+- [x] Alt text e immagini decorative sulle pagine campione.
 - [ ] Didascalie delle tavole.
 - [x] Stato del form annunciato.
-- [ ] Movimento ridotto.
-- [ ] Touch target.
+- [x] Movimento ridotto verificato nel codice; test browser dedicato rinviato.
+- [x] Touch target principali; checkbox estesa dall'etichetta cliccabile.
 
 ## Animazioni
 
@@ -154,11 +154,11 @@
 ## Performance
 
 - [ ] Immagini responsive.
-- [ ] Compressione.
-- [ ] Dimensioni dichiarate.
-- [ ] Lazy loading.
-- [ ] Font ottimizzati.
-- [ ] JavaScript non necessario rimosso.
+- [x] Compressione dei due asset di progetto più pesanti.
+- [x] Dimensioni dichiarate nei componenti immagine verificati.
+- [x] Lazy loading sotto la prima schermata verificato nel codice.
+- [x] Font incorporati e caricati tramite `next/font`.
+- [x] Nessuna libreria motion o canvas; JavaScript client limitato alle interazioni necessarie.
 - [x] Nessun errore console sulla Home con motion editoriale.
 - [ ] Nessuna richiesta fallita.
 - [ ] Lighthouse registrato per pagine campione.

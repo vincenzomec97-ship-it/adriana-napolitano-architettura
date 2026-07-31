@@ -158,3 +158,60 @@ Ogni problema avrà:
 - correzione applicata;
 - stato finale;
 - eventuale limite ancora aperto.
+
+## Audit eseguito il 31 luglio 2026
+
+Ambiente: Chromium integrato, server locale Next.js, viewport da 320 a 1440 px,
+controlli statici del codice e build di produzione. Il test riguarda la versione
+locale e non sostituisce le misure sul dominio pubblicato.
+
+### Controlli superati
+
+- tutte le pagine campione hanno un solo `main`, un solo H1 e titoli unici;
+- nessuna immagine senza attributo `alt`, nessun ID duplicato e nessun controllo
+  di modulo privo di etichetta nelle pagine verificate;
+- nessun overflow della pagina a 320, 375, 430, 768, 1024 e 1440 px;
+- menu mobile: apertura, focus sul primo collegamento, chiusura con Escape e
+  ritorno del focus al pulsante;
+- invio non valido: focus sul primo campo errato, `aria-invalid` e
+  `aria-describedby` coerenti;
+- contrasto dei token principali: da 7,12:1 a 16,09:1 nei temi chiaro e scuro;
+- focus globale visibile e supporto statico a `prefers-reduced-motion`;
+- area cliccabile del consenso privacy affidata all'intera etichetta, alta 63 px;
+- `npm audit --omit=dev`: zero vulnerabilità di produzione note.
+
+### Problemi corretti
+
+| Gravità | Problema | Correzione | Stato |
+|---|---|---|---|
+| Critica | `next dev` e `next build` contemporanei potevano corrompere i file generati e produrre 404 sulle route interne | Controllo `precheck` che blocca la build se il server di sviluppo è attivo; procedura riportata nel README | Risolto |
+| Importante | Descrittore del wordmark a 10,88 px | Dimensione portata a 12 px senza cambiare gerarchia o composizione | Risolto |
+| Importante | Le due immagini di progetto più pesanti erano servite senza ottimizzazione runtime nell'export statico | Ricompressione WebP a pari dimensioni: Castelpoto da 615,6 a 487,2 KB; Togliatti da 354,0 a 272,3 KB | Risolto |
+
+La ricompressione riduce i due file di circa 210 KB complessivi senza differenze
+visive rilevanti nel confronto a risoluzione originale.
+
+### Dati della build statica
+
+Misura locale sui file prodotti, prima della compressione HTTP dell'hosting:
+
+| Pagina | Immagini iniziali | Immagini differite | CSS referenziato | JavaScript referenziato |
+|---|---:|---:|---:|---:|
+| Home | 249,7 KB | 7 immagini | 36,0 KB | 640,7 KB |
+| Progetti | 487,2 KB | 4 immagini | 25,2 KB | 640,0 KB |
+
+Il totale JavaScript è il peso non compresso dei chunk referenziati e include il
+runtime Next.js condiviso: non equivale ai byte trasferiti con Brotli o gzip. La
+misura serve come base comparativa; i valori di rete e rendering saranno
+registrati dopo il deploy.
+
+### Limiti ancora aperti
+
+- Lighthouse e Core Web Vitals non sono dichiarati: richiedono una build servita
+  in condizioni stabili e, per i dati reali, il dominio pubblicato;
+- screen reader, Safari/WebKit, Firefox, zoom browser al 200%, dispositivo mobile
+  reale e rete rallentata restano nel blocco di test finale;
+- l'hosting dovrà essere verificato per compressione HTTP e caching;
+- l'immagine Castelpoto resta vicina a 500 KB per preservare la leggibilità della
+  tavola accademica: ulteriori riduzioni richiederebbero varianti responsive o un
+  servizio immagini, da valutare soltanto dopo le misure di produzione.
