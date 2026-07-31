@@ -48,8 +48,8 @@
 
 - [ ] Home.
 - [x] Studio.
-- [ ] Servizi.
-- [ ] Progetti.
+- [x] Servizi.
+- [x] Progetti.
 - [ ] Tre case study completi.
 - [ ] Progetto complementare.
 - [x] Metodo.

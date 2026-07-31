@@ -39,6 +39,10 @@
 | ADR-033 | Metodo in sei passaggi raggruppati in Capire, Leggere e Progettare | Elenco numerato, processo generico in quattro fasi | Riduce il carico cognitivo e collega ogni attività a una domanda e a un risultato | Percorso utile anche a chi affronta il primo progetto | Approvata tecnicamente |
 | ADR-034 | Studio biografico e Metodo procedurale con composizioni differenti | Riutilizzare la stessa struttura della Home, pagine testuali uniformi | Le pagine hanno obiettivi diversi ma condividono lo stesso design system | Maggiore riconoscibilità senza ripetizione dei layout | Approvata tecnicamente |
 
+| ADR-035 | Servizi organizzati per bisogno, attività, risultato e limite | Elenco di prestazioni, pacchetti con prezzi inventati | Aiuta il cliente a riconoscersi senza promettere un incarico prima della valutazione | Pagina commerciale chiara e compatibile con la fase professionale emergente | Approvata tecnicamente |
+| ADR-036 | Indice Progetti completo senza filtri con quattro lavori | Filtri per categoria, carosello, solo tre progetti | Quattro elementi sono già leggibili e un filtro non ridurrebbe il carico cognitivo | Archivio editoriale più semplice; filtri rinviati alla crescita dei contenuti | Approvata tecnicamente |
+| ADR-037 | Stato, contributo e crediti visibili su ogni progetto | Nota unica a fondo pagina, attribuzioni implicite | Evita di confondere elaborati accademici e incarichi professionali | Trasparenza ripetuta nel punto in cui l'utente valuta ogni lavoro | Obbligatoria |
+
 ## Decisioni da prendere durante lo sviluppo
 
 - Font definitivi e licenze.

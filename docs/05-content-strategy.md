@@ -89,6 +89,38 @@ valutazione.
 
 I contenuti sono versionati in `content/metodo/it.ts`.
 
+## Implementazione della pagina Servizi
+
+La pagina traduce i tre servizi in domande utili al potenziale cliente:
+
+- per chi può essere pertinente;
+- quali attività possono entrare nell'incarico;
+- quale risultato è ragionevole attendersi;
+- quali verifiche e competenze non possono essere promesse in anticipo.
+
+Il percorso mantiene una sola conversione principale, la prima valutazione, e
+collega ciascun servizio a un elaborato accademico dichiarato come non
+realizzato. I contenuti sono versionati in `content/servizi/it.ts`.
+
+## Implementazione dell'indice Progetti
+
+L'indice presenta quattro lavori accademici con una gerarchia diversa:
+Castelpoto è il progetto principale; Airola, Leonardo Bianchi e Viale Togliatti
+mostrano scale e problemi complementari.
+
+Ogni scheda rende visibili:
+
+- luogo e ambito;
+- stato accademico e mancata realizzazione;
+- descrizione verificabile;
+- contributo sviluppato;
+- crediti ancora da confermare.
+
+Con quattro lavori non viene introdotto un filtro: la selezione completa resta
+visibile e più semplice da esplorare. I dettagli dei primi tre progetti saranno
+sviluppati nel blocco successivo. I contenuti sono versionati in
+`content/progetti/it.ts`.
+
 ## Case study
 
 ### 1. Palazzo Ducale di Castelpoto

@@ -2,7 +2,7 @@
 
 **Progetto:** sito professionale di Adriana Napolitano
 **Tipologia:** sito reale per una professionista e progetto dimostrativo per il portfolio di Vincenzo Meccariello
-**Stato:** discovery, pianificazione, fondazioni tecniche, Home, Studio e Metodo completati; altre pagine interne da sviluppare
+**Stato:** discovery, pianificazione, fondazioni tecniche, Home, Studio, Metodo, Servizi e indice Progetti completati; case study e altre pagine interne da sviluppare
 **Data:** 31 luglio 2026
 
 ## Contesto

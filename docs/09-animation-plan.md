@@ -53,6 +53,16 @@ Le pagine interne mantengono un livello di movimento più discreto della Home:
 La scelta mantiene continuità con la Home evitando di rallentare pagine
 principalmente informative.
 
+## Applicazione su Servizi e Progetti
+
+- Servizi usa ingressi iniziali coordinati e spostamenti verticali discreti per
+  accompagnare la lettura delle tre aree.
+- Progetti aggiunge un ingrandimento lieve delle immagini al passaggio del
+  puntatore, senza nascondere informazioni su touch o tastiera.
+- Le immagini mantengono dimensioni dichiarate per evitare layout shift.
+- Con movimento ridotto, transizioni e ingrandimenti vengono disattivati.
+- Non vengono aggiunti parallax, cursori personalizzati o librerie.
+
 ## Sistema di motion
 
 | Tipo | Uso | Durata indicativa | Riduzione movimento |
