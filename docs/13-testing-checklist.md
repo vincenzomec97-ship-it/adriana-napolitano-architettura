@@ -47,12 +47,12 @@
 ## Pagine
 
 - [ ] Home.
-- [ ] Studio.
+- [x] Studio.
 - [ ] Servizi.
 - [ ] Progetti.
 - [ ] Tre case study completi.
 - [ ] Progetto complementare.
-- [ ] Metodo.
+- [x] Metodo.
 - [ ] Journal.
 - [ ] Dettaglio articolo.
 - [ ] FAQ.

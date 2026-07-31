@@ -35,6 +35,9 @@
 | ADR-029 | Home editoriale in nove sezioni con CTA finale affidata al footer globale | Landing breve, Home enciclopedica, CTA finale duplicata | Rispetta la gerarchia chiarezza, pertinenza, prova, riduzione del rischio e azione | Percorso leggibile verso servizi, progetti, metodo, guida, FAQ e contatto | Approvata tecnicamente |
 | ADR-030 | Motion iniziale della Home realizzato con CSS nativo | Installare subito Motion, pagina statica | Gli effetti richiesti sono semplici e CSS evita una dipendenza prematura | Hero, reveal e hover accessibili; Motion resta disponibile per il blocco avanzato | Approvata tecnicamente |
 | ADR-031 | Titolo Home breve “La storia da abitare.” con payoff completo nel footer | Payoff completo come H1, titolo puramente descrittivo | Il titolo breve resta entro due righe e lascia visibili CTA e immagine nella prima schermata | Migliore gerarchia visiva senza cambiare il payoff del brand | Approvata tecnicamente |
+| ADR-032 | Pagina Studio derivata dal CV con ruoli e periodi, senza indirizzi o nomi personali di terzi | Pubblicare il CV integrale, biografia generica | Costruisce fiducia con dati verificabili rispettando privacy e fase professionale | Collaborazioni dichiarate come tali; sorgente DOCX esclusa dal sito pubblico | Approvata tecnicamente |
+| ADR-033 | Metodo in sei passaggi raggruppati in Capire, Leggere e Progettare | Elenco numerato, processo generico in quattro fasi | Riduce il carico cognitivo e collega ogni attività a una domanda e a un risultato | Percorso utile anche a chi affronta il primo progetto | Approvata tecnicamente |
+| ADR-034 | Studio biografico e Metodo procedurale con composizioni differenti | Riutilizzare la stessa struttura della Home, pagine testuali uniformi | Le pagine hanno obiettivi diversi ma condividono lo stesso design system | Maggiore riconoscibilità senza ripetizione dei layout | Approvata tecnicamente |
 
 ## Decisioni da prendere durante lo sviluppo
 

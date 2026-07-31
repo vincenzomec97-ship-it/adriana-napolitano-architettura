@@ -40,6 +40,19 @@ Motion per React non viene ancora installato. Sarà valutato nel blocco dedicato
 alle animazioni avanzate, quando esisteranno interazioni che CSS non può
 risolvere in modo semplice e robusto.
 
+## Applicazione su Studio e Metodo
+
+Le pagine interne mantengono un livello di movimento più discreto della Home:
+
+- ingresso coordinato di testo e immagine nella hero;
+- lieve spostamento verticale delle sezioni quando entrano nel viewport;
+- nessuna opacità iniziale sui contenuti sotto la prima schermata;
+- feedback di hover e pressione sui collegamenti;
+- disattivazione completa con `prefers-reduced-motion`.
+
+La scelta mantiene continuità con la Home evitando di rallentare pagine
+principalmente informative.
+
 ## Sistema di motion
 
 | Tipo | Uso | Durata indicativa | Riduzione movimento |

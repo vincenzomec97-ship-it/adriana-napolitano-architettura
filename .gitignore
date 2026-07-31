@@ -22,6 +22,8 @@
 /.playwright-cli/
 /playwright-report/
 /test-results/
+/output/
+/.codex-cv-review/
 *.log
 *.tsbuildinfo
 

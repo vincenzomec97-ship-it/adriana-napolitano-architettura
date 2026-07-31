@@ -51,6 +51,44 @@ I contenuti della pagina sono versionati in `content/home/it.ts`. La separazione
 dal componente prepara una futura traduzione inglese senza pubblicare una
 versione incompleta.
 
+## Implementazione della pagina Studio
+
+La pagina Studio non replica integralmente il curriculum. Seleziona le
+informazioni che aiutano privati e interlocutori professionali a valutare:
+
+- formazione nel restauro architettonico;
+- sensibilità verso patrimonio, materiali e nuovi usi;
+- esperienza di collaborazione su beni vincolati, documentazione e gare;
+- capacità di rappresentazione e strumenti tecnici;
+- fase professionale emergente dichiarata con chiarezza.
+
+Le esperienze riportano ruolo, periodo e contesto, ma non indirizzi né nomi
+personali di terzi. La formulazione “collaborazione” evita di presentare come
+incarichi indipendenti attività svolte all’interno di studi o società.
+
+I contenuti sono versionati in `content/studio/it.ts`.
+
+## Implementazione della pagina Metodo
+
+Il Metodo risponde a quattro domande del potenziale cliente:
+
+1. cosa serve per iniziare;
+2. quali informazioni vengono comprese prima delle soluzioni;
+3. quale risultato produce ogni passaggio;
+4. cosa può accadere dopo il primo contatto.
+
+I sei passaggi sono raggruppati in tre momenti leggibili:
+
+- **Capire:** primo confronto e raccolta degli elementi;
+- **Leggere:** lettura dell’esistente, priorità e vincoli;
+- **Progettare:** concept, alternative, sviluppo e coordinamento.
+
+La pagina chiarisce che rilievi, verifiche, pratiche e contributi specialistici
+dipendono dall’incarico. Non promette tempi, costi o prestazioni prima della
+valutazione.
+
+I contenuti sono versionati in `content/metodo/it.ts`.
+
 ## Case study
 
 ### 1. Palazzo Ducale di Castelpoto
