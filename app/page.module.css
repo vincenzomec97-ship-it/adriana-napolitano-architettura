@@ -1,5 +1,72 @@
 .home {
+  position: relative;
   overflow: clip;
+}
+
+.introCurtain {
+  position: fixed;
+  z-index: calc(var(--layer-overlay) + 1);
+  display: grid;
+  inset: 0;
+  place-items: center;
+  background: var(--color-canvas);
+  pointer-events: none;
+}
+
+.introIdentity {
+  display: grid;
+  width: min(78vw, 28rem);
+  justify-items: center;
+  gap: var(--space-4);
+  text-align: center;
+}
+
+.introName {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.introLine {
+  width: min(42vw, 11rem);
+  height: 1px;
+  background: var(--color-accent-strong);
+  transform-origin: left;
+}
+
+.introDiscipline {
+  color: var(--color-muted);
+  font-size: var(--step--1);
+  font-weight: 750;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.architecturalBackdrop {
+  position: fixed;
+  z-index: 0;
+  inset: -10vh -8vw;
+  opacity: 0.055;
+  pointer-events: none;
+}
+
+.architecturalBackdrop::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    var(--color-canvas) 0%,
+    transparent 18%,
+    transparent 74%,
+    var(--color-canvas) 100%
+  );
+  content: "";
+}
+
+.architecturalBackdrop img {
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.12);
 }
 
 .hero,
@@ -11,6 +78,8 @@
 .profile,
 .guide,
 .faq {
+  position: relative;
+  z-index: 1;
   width: min(100%, var(--container-wide));
   margin-inline: auto;
   padding-inline: var(--gutter);
@@ -19,10 +88,10 @@
 .hero {
   display: grid;
   min-height: calc(100dvh - 4.5rem);
-  grid-template-columns: minmax(19rem, 4fr) minmax(30rem, 8fr);
-  gap: clamp(1.5rem, 4vw, 4rem);
+  grid-template-columns: minmax(0, 5fr) minmax(26rem, 7fr);
+  gap: clamp(2rem, 5vw, 6rem);
   align-items: center;
-  padding-block: clamp(1.5rem, 3vw, 3rem);
+  padding-block: clamp(2.5rem, 6vw, 5.5rem);
 }
 
 .heroCopy {
@@ -130,7 +199,7 @@
 
 .heroVisual {
   position: relative;
-  min-width: 0;
+  margin: 0;
 }
 
 .heroVisual::before {
@@ -138,12 +207,56 @@
   z-index: -1;
   top: clamp(-1.5rem, -2vw, -0.75rem);
   right: clamp(-1.5rem, -2vw, -0.75rem);
-  width: 42%;
-  height: 44%;
+  width: 68%;
+  height: 58%;
   background: var(--color-accent);
   content: "";
+  transition: transform 700ms var(--ease-out);
 }
 
+.heroImageFrame {
+  position: relative;
+  overflow: hidden;
+}
+
+.heroImageFrame::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 35%,
+    rgb(255 255 255 / 22%) 50%,
+    transparent 65%
+  );
+  content: "";
+  pointer-events: none;
+  transform: translateX(-130%);
+  transition: transform 900ms var(--ease-out);
+}
+
+.heroVisual img {
+  width: 100%;
+  height: clamp(26rem, 62vh, 43rem);
+  object-fit: cover;
+  transition:
+    transform 900ms var(--ease-out),
+    filter 500ms var(--ease-out);
+}
+
+.heroVisual:hover::before {
+  transform: translate(0.4rem, -0.4rem);
+}
+
+.heroVisual:hover .heroImageFrame::after {
+  transform: translateX(130%);
+}
+
+.heroVisual:hover img {
+  filter: saturate(0.88) contrast(1.04);
+  transform: scale(1.035);
+}
+
+.heroVisual figcaption,
 .servicesVisual figcaption {
   margin-top: var(--space-3);
   color: var(--color-muted);
@@ -353,6 +466,9 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition:
+    transform 900ms var(--ease-out),
+    filter 500ms var(--ease-out);
 }
 
 .featuredSupportingImage {
@@ -366,6 +482,15 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition:
+    transform 900ms var(--ease-out),
+    filter 500ms var(--ease-out);
+}
+
+.featuredMainImage:hover img,
+.featuredSupportingImage:hover img {
+  filter: saturate(0.86) contrast(1.05);
+  transform: scale(1.04);
 }
 
 .projects {
@@ -386,10 +511,31 @@
 }
 
 .projectCard figure {
+  position: relative;
   margin: 0;
   overflow: hidden;
   aspect-ratio: 4 / 5;
   background: var(--color-surface);
+}
+
+.projectCard figure::after {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgb(226 194 242 / 0%);
+  background: linear-gradient(
+    125deg,
+    transparent 55%,
+    rgb(226 194 242 / 20%) 76%,
+    transparent 92%
+  );
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-18%);
+  transition:
+    opacity 450ms var(--ease-out),
+    transform 750ms var(--ease-out),
+    border-color 450ms var(--ease-out);
 }
 
 .projectCard img {
@@ -402,8 +548,20 @@
 }
 
 .projectCard a:hover img {
-  opacity: 0.88;
-  transform: scale(1.025);
+  opacity: 0.9;
+  transform: scale(1.045);
+}
+
+.projectCard a:hover figure::after,
+.projectCard a:focus-visible figure::after {
+  border-color: rgb(226 194 242 / 72%);
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.projectCard a:focus-visible img {
+  opacity: 0.9;
+  transform: scale(1.045);
 }
 
 .projectCard1 {
@@ -513,6 +671,14 @@
   height: 100%;
   object-fit: cover;
   object-position: center 32%;
+  transition:
+    transform 900ms var(--ease-out),
+    filter 500ms var(--ease-out);
+}
+
+.profileVisual:hover img {
+  filter: saturate(0.86) contrast(1.04);
+  transform: scale(1.035);
 }
 
 .profileCopy {
@@ -617,51 +783,202 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .heroCopy {
-    animation: hero-enter 720ms var(--ease-out) both;
+  .introCurtain {
+    animation: intro-curtain 1650ms var(--ease-out) forwards;
+  }
+
+  .introIdentity {
+    animation: intro-identity 1100ms 280ms var(--ease-out) both;
+  }
+
+  .introLine {
+    animation: intro-line 650ms 420ms var(--ease-out) both;
+  }
+
+  .heroCopy > * {
+    animation: hero-copy-enter 760ms var(--ease-out) backwards;
+  }
+
+  .heroCopy > :nth-child(1) {
+    animation-delay: 930ms;
+  }
+
+  .heroCopy > :nth-child(2) {
+    animation-delay: 1010ms;
+  }
+
+  .heroCopy > :nth-child(3) {
+    animation-delay: 1110ms;
+  }
+
+  .heroCopy > :nth-child(4) {
+    animation-delay: 1210ms;
   }
 
   .heroVisual {
-    animation: hero-enter 820ms 100ms var(--ease-out) both;
+    animation: hero-frame-enter 1100ms 960ms var(--ease-out) backwards;
   }
 
-  @supports (animation-timeline: view()) {
-    .reveal {
-      animation: section-enter linear both;
-      animation-range: entry 5% cover 24%;
-      animation-timeline: view();
+  .heroVisual img {
+    animation: hero-image-settle 1500ms 960ms var(--ease-out) backwards;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    .architecturalBackdrop img {
+      animation: backdrop-drift linear both;
+      animation-timeline: scroll(root);
     }
   }
 
-  @keyframes hero-enter {
+  @keyframes intro-curtain {
+    0%,
+    52% {
+      transform: translateY(0);
+    }
+
+    100% {
+      transform: translateY(-100%);
+    }
+  }
+
+  @keyframes intro-identity {
+    0%,
+    12% {
+      opacity: 0;
+      transform: translateY(0.8rem);
+    }
+
+    38%,
+    72% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    100% {
+      opacity: 0;
+      transform: translateY(-0.5rem);
+    }
+  }
+
+  @keyframes intro-line {
+    from {
+      transform: scaleX(0);
+    }
+
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  @keyframes hero-copy-enter {
     from {
       opacity: 0;
+      transform: translateY(1.35rem);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes hero-frame-enter {
+    from {
+      clip-path: inset(100% 0 0 0);
       transform: translateY(1.5rem);
     }
 
     to {
-      opacity: 1;
+      clip-path: inset(0 0 0 0);
       transform: translateY(0);
     }
   }
 
-  @keyframes section-enter {
+  @keyframes hero-image-settle {
     from {
-      opacity: 0;
-      transform: translateY(2rem);
+      transform: scale(1.09);
     }
 
     to {
-      opacity: 1;
-      transform: translateY(0);
+      transform: scale(1);
     }
   }
+
+  @keyframes backdrop-drift {
+    from {
+      transform: translateY(-4%) scale(1.08);
+    }
+
+    to {
+      transform: translateY(8%) scale(1.16);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .introCurtain {
+    display: none;
+  }
+
+  .architecturalBackdrop img,
+  .heroVisual img,
+  .projectCard img,
+  .featuredImages img,
+  .profileVisual img {
+    transform: none !important;
+  }
+
+  .heroImageFrame::after,
+  .projectCard figure::after {
+    display: none;
+  }
+}
+
+:global(html[data-motion-ready="true"]) .home [data-reveal] {
+  opacity: 0;
+  transition:
+    opacity 760ms var(--ease-out),
+    transform 900ms var(--ease-out),
+    clip-path 1000ms var(--ease-out);
+}
+
+:global(html[data-motion-ready="true"]) .home [data-reveal="rise"] {
+  transform: translateY(2.5rem);
+}
+
+:global(html[data-motion-ready="true"]) .home [data-reveal="side"] {
+  transform: translateX(2.2rem);
+}
+
+:global(html[data-motion-ready="true"]) .home [data-reveal="mask"] {
+  clip-path: inset(0 0 24% 0);
+  transform: translateY(1.5rem);
+}
+
+:global(html[data-motion-ready="true"])
+  .home
+  [data-reveal][data-visible="true"] {
+  opacity: 1;
+  clip-path: inset(0 0 0 0);
+  transform: translate(0);
+}
+
+:global(html[data-motion-ready="true"])
+  .home
+  [data-reveal-delay="1"] {
+  transition-delay: 90ms;
+}
+
+:global(html[data-motion-ready="true"])
+  .home
+  [data-reveal-delay="2"] {
+  transition-delay: 180ms;
 }
 
 @media (max-width: 63.999rem) {
   .hero {
     min-height: auto;
-    grid-template-columns: minmax(17rem, 4fr) minmax(23rem, 6fr);
+    grid-template-columns: minmax(0, 5fr) minmax(21rem, 6fr);
   }
 
   .hero h1 {
@@ -705,6 +1022,10 @@
 
   .heroVisual::before {
     display: none;
+  }
+
+  .heroVisual img {
+    min-height: 24rem;
   }
 
   .manifesto,

@@ -10,8 +10,8 @@ come non realizzati, con ruoli e crediti.
 ## Stato
 
 Setup tecnico, pagine editoriali, modulo dimostrativo, pagine legali, guida PDF
-e scena Three.js della Home completati. Le fasi successive completeranno SEO
-tecnica, analytics, controlli finali e pubblicazione.
+e sistema di animazioni editoriali della Home completati. Le fasi successive
+completeranno SEO tecnica, analytics, controlli finali e pubblicazione.
 
 ## Stack
 
@@ -19,7 +19,6 @@ tecnica, analytics, controlli finali e pubblicazione.
 - React 19
 - TypeScript
 - CSS Modules e CSS custom
-- Three.js per la scena tridimensionale della Home
 - Generazione statica
 
 Tailwind, CMS, analytics e servizi esterni non sono presenti nella prima base.

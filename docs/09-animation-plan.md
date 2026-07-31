@@ -8,7 +8,7 @@ Rendere memorabile il rapporto tra disegno, materia e trasformazione, senza rall
 
 - L’animazione deve spiegare gerarchia, continuità o trasformazione.
 - Il contenuto resta leggibile anche senza JavaScript.
-- Una sola libreria JavaScript per il motion.
+- Nessuna libreria finché le API native coprono il risultato richiesto.
 - Durate, distanze e sovrapposizioni restano controllate.
 - Mobile e dispositivi meno potenti ricevono una versione semplificata.
 - `prefers-reduced-motion` viene rispettato in tutto il sito.
@@ -16,65 +16,61 @@ Rendere memorabile il rapporto tra disegno, materia e trasformazione, senza rall
 ## Tecnologia proposta
 
 - CSS per hover, focus, transizioni semplici e stati.
-- Three.js per un solo momento tridimensionale distintivo nella Home.
-- Nessun GSAP nella prima versione.
-- Nessuna seconda libreria JavaScript per il motion.
+- `IntersectionObserver` per attivare i reveal una sola volta nel viewport.
+- CSS scroll-driven, quando supportato, per il movimento dello sfondo.
+- Nessuna libreria di animazione nella prima versione.
 
-La scena Three.js è stata approvata dall’utente dopo il confronto con Oryzo.ai.
-Il riferimento viene interpretato, non copiato: l’oggetto-prodotto diventa un
-portale architettonico procedurale legato a rilievo, materia e restauro.
+La prima proposta Three.js è stata rimossa dopo la revisione visiva con
+l’utente. Il riferimento a Oryzo.ai riguardava il ritmo della presentazione,
+non la presenza di un oggetto 3D.
 
-## Scena Three.js della Home
+## Regia editoriale della Home
 
 ### Concetto
 
-“Portale in trasformazione” è una maquette composta da piedritti, arco,
-chiave, basamento, griglia e linea di quota. Tutte le geometrie sono generate
-nel codice: non vengono usati modelli esterni o asset del sito di riferimento.
+“Materia che si rivela” usa pieni, vuoti, fotografia e stratificazione. Il
+movimento accompagna l’utente dal nome dello studio alla prima immagine e poi
+alle sezioni, senza introdurre un caricamento artificiale.
 
 ### Sequenza
 
-- i componenti del portale convergono nella posizione finale all’ingresso;
-- il puntatore produce una rotazione contenuta, senza cambiare la funzione dei
-  controlli;
-- lo scroll modifica leggermente orientamento e altezza della maquette;
-- l’oggetto mantiene un movimento ambiente quasi impercettibile;
-- fuori dal viewport il ciclo di rendering viene sospeso.
+- la pagina si apre sul fondo del brand;
+- nome, linea e disciplina appaiono per primi;
+- il sipario sale e scopre testi e immagine in una sequenza breve;
+- un’immagine materica molto attenuata resta come sfondo della Home;
+- lo sfondo cambia lentamente con lo scroll nei browser compatibili;
+- titoli, testi e immagini entrano quando raggiungono il viewport;
+- le fotografie reagiscono al puntatore con scala, luce e bordo controllati.
 
 ### Versioni adattive
 
-- desktop: scena completa, densità massima limitata a 1,75 DPR;
-- schermi compatti: inquadratura più ampia e densità massima 1,25 DPR;
-- dispositivi con due core logici o meno: immagine statica;
-- movimento ridotto: nessuna inizializzazione Three.js e immagine statica;
-- WebGL assente o errore di inizializzazione: immagine statica;
-- JavaScript disattivato: immagine e contenuti HTML restano disponibili.
+- desktop: apertura completa, reveal differenziati e hover fotografici;
+- mobile: stessa gerarchia, distanze ridotte e nessun effetto dipendente dal mouse;
+- movimento ridotto: sipario rimosso, sfondo fermo e contenuti già visibili;
+- JavaScript assente: il sipario CSS termina comunque e i contenuti restano visibili;
+- `IntersectionObserver` assente: nessun contenuto viene nascosto.
 
 ### Scelta tecnica
 
-Viene usato direttamente `three`, caricato dinamicamente nel componente client.
-React Three Fiber, GSAP, post-processing, texture esterne e modelli GLTF non
-sono necessari per questa scena. La scelta limita dipendenze e richieste di
-rete, rende esplicita la gestione del renderer e facilita il controllo delle
-risorse.
+`components/motion/ScrollRevealController.tsx` aggiunge soltanto lo stato di
+visibilità. Tutto il movimento è realizzato con `transform`, `opacity` e
+`clip-path`. Three.js, React Three Fiber, GSAP e Motion non sono installati.
 
 ## Applicazione sulla Home
 
-La Home combina CSS per il movimento editoriale e Three.js soltanto nella
-scena tridimensionale principale:
+La Home combina CSS e `IntersectionObserver`:
 
 - ingresso coordinato di testo e immagine nella prima schermata, per chiarire la
   gerarchia iniziale;
-- reveal leggero delle sezioni tramite scroll-driven animation, solo nei browser
-  che la supportano;
+- reveal leggero delle sezioni tramite `IntersectionObserver`;
 - cambi di scala e linee in hover per indicare che servizi e progetti sono
   interattivi;
 - animazioni limitate a `transform` e `opacity`;
 - contenuto sempre visibile nei browser senza supporto;
 - disattivazione automatica con `prefers-reduced-motion`.
 
-Motion per React non viene installato: le interazioni approvate sono coperte da
-CSS e Three.js senza aggiungere una seconda libreria di animazione.
+Nessuna libreria motion viene installata: le interazioni approvate sono coperte
+da API native del browser.
 
 ## Applicazione su Studio e Metodo
 
@@ -175,16 +171,15 @@ Brevi dissolvenze o maschere coerenti. Non devono interferire con back/forward, 
 - Scroll hijacking.
 - Testi continuamente in movimento.
 - Caricamenti artificiali.
-- Altri effetti 3D puramente decorativi oltre alla scena approvata.
+- Effetti 3D decorativi.
 - Più animazioni concorrenti nella stessa schermata.
 - Parallax forte su mobile.
 
 ## Budget tecnico
 
 - Caricamento differito delle funzioni non essenziali.
-- Un solo canvas e nessun asset 3D scaricato.
-- Rendering sospeso quando la scena esce dal viewport.
-- DPR limitato per evitare di moltiplicare inutilmente i pixel su mobile.
+- Nessun canvas, modello 3D o asset video.
+- Observer disconnesso allo smontaggio e reveal eseguiti una sola volta.
 - SVG semplificati.
 - Nessun video pesante nella prima schermata.
 - Animazioni basate su transform e opacity quando possibile.

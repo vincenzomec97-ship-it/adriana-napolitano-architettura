@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
-import { ArchitecturalHeroScene } from "@/components/motion/ArchitecturalHeroScene";
+import { ScrollRevealController } from "@/components/motion/ScrollRevealController";
 import { homeContent } from "@/content/home";
 
 import styles from "./page.module.css";
@@ -28,6 +28,28 @@ export default function Home() {
 
   return (
     <main className={styles.home} id="main-content">
+      <ScrollRevealController />
+
+      <div className={styles.introCurtain} aria-hidden="true">
+        <div className={styles.introIdentity}>
+          <span className={styles.introName}>Adriana Napolitano</span>
+          <span className={styles.introLine} />
+          <span className={styles.introDiscipline}>
+            Architettura e restauro
+          </span>
+        </div>
+      </div>
+
+      <div className={styles.architecturalBackdrop} aria-hidden="true">
+        <Image
+          src="/images/brand/restoration-material-study-ai.webp"
+          alt=""
+          fill
+          loading="eager"
+          sizes="100vw"
+        />
+      </div>
+
       <section className={styles.hero} aria-labelledby="home-title">
         <div className={styles.heroCopy}>
           <p className={styles.eyebrow}>{hero.eyebrow}</p>
@@ -51,17 +73,29 @@ export default function Home() {
           </div>
         </div>
 
-        <div className={styles.heroVisual}>
-          <ArchitecturalHeroScene fallback={hero.image} />
-        </div>
+        <figure className={styles.heroVisual}>
+          <div className={styles.heroImageFrame}>
+            <Image
+              src={hero.image.src}
+              alt={hero.image.alt}
+              width={hero.image.width}
+              height={hero.image.height}
+              preload
+              sizes="(max-width: 767px) 100vw, 56vw"
+            />
+          </div>
+          <figcaption>Immagine atmosferica AI temporanea</figcaption>
+        </figure>
       </section>
 
       <section
-        className={`${styles.manifesto} ${styles.reveal}`}
+        className={styles.manifesto}
         aria-labelledby="manifesto-title"
       >
-        <h2 id="manifesto-title">{manifesto.title}</h2>
-        <div className={styles.manifestoCopy}>
+        <h2 id="manifesto-title" data-reveal="rise">
+          {manifesto.title}
+        </h2>
+        <div className={styles.manifestoCopy} data-reveal="side">
           {manifesto.body.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
           ))}
@@ -69,17 +103,17 @@ export default function Home() {
       </section>
 
       <section
-        className={`${styles.services} ${styles.reveal}`}
+        className={styles.services}
         id="servizi"
         aria-labelledby="services-title"
       >
-        <div className={styles.servicesIntro}>
+        <div className={styles.servicesIntro} data-reveal="rise">
           <h2 id="services-title">{services.title}</h2>
           <p>{services.introduction}</p>
         </div>
 
         <div className={styles.servicesLayout}>
-          <figure className={styles.servicesVisual}>
+          <figure className={styles.servicesVisual} data-reveal="mask">
             <Image
               src={services.image.src}
               alt={services.image.alt}
@@ -90,7 +124,7 @@ export default function Home() {
             <figcaption>{services.image.caption}</figcaption>
           </figure>
 
-          <div className={styles.serviceList}>
+          <div className={styles.serviceList} data-reveal="side">
             {services.items.map((service) => (
               <Link
                 className={styles.serviceItem}
@@ -112,11 +146,11 @@ export default function Home() {
       </section>
 
       <section
-        className={`${styles.featuredProject} ${styles.reveal}`}
+        className={styles.featuredProject}
         id="progetto-in-evidenza"
         aria-labelledby="featured-title"
       >
-        <div className={styles.featuredCopy}>
+        <div className={styles.featuredCopy} data-reveal="rise">
           <p className={styles.projectStatus}>{featuredProject.status}</p>
           <h2 id="featured-title">{featuredProject.title}</h2>
           <p className={styles.projectPlace}>{featuredProject.place}</p>
@@ -132,7 +166,7 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className={styles.featuredImages}>
+        <div className={styles.featuredImages} data-reveal="mask">
           <figure className={styles.featuredMainImage}>
             <Image
               src={featuredProject.image.src}
@@ -155,11 +189,11 @@ export default function Home() {
       </section>
 
       <section
-        className={`${styles.projects} ${styles.reveal}`}
+        className={styles.projects}
         id="progetti"
         aria-labelledby="projects-title"
       >
-        <div className={styles.projectsIntro}>
+        <div className={styles.projectsIntro} data-reveal="rise">
           <h2 id="projects-title">{projects.title}</h2>
           <p>{projects.introduction}</p>
         </div>
@@ -168,6 +202,8 @@ export default function Home() {
           {projects.items.map((project, index) => (
             <article
               className={`${styles.projectCard} ${styles[`projectCard${index + 1}`]}`}
+              data-reveal="mask"
+              data-reveal-delay={`${Math.min(index, 2)}`}
               key={project.title}
             >
               <Link href={project.href} prefetch={false}>
@@ -200,11 +236,11 @@ export default function Home() {
       </section>
 
       <section
-        className={`${styles.method} ${styles.reveal}`}
+        className={styles.method}
         id="metodo"
         aria-labelledby="method-title"
       >
-        <div className={styles.methodIntro}>
+        <div className={styles.methodIntro} data-reveal="rise">
           <h2 id="method-title">{method.title}</h2>
           <p>{method.introduction}</p>
           <Link
@@ -216,7 +252,7 @@ export default function Home() {
           </Link>
         </div>
 
-        <ol className={styles.methodSteps}>
+        <ol className={styles.methodSteps} data-reveal="side">
           {method.steps.map((step) => (
             <li key={step.title}>
               <h3>{step.title}</h3>
@@ -227,11 +263,11 @@ export default function Home() {
       </section>
 
       <section
-        className={`${styles.profile} ${styles.reveal}`}
+        className={styles.profile}
         id="studio"
         aria-labelledby="profile-title"
       >
-        <figure className={styles.profileVisual}>
+        <figure className={styles.profileVisual} data-reveal="mask">
           <Image
             src={profile.image.src}
             alt={profile.image.alt}
@@ -241,7 +277,7 @@ export default function Home() {
           />
         </figure>
 
-        <div className={styles.profileCopy}>
+        <div className={styles.profileCopy} data-reveal="side">
           <h2 id="profile-title">{profile.title}</h2>
           {profile.body.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
@@ -257,15 +293,15 @@ export default function Home() {
       </section>
 
       <section
-        className={`${styles.guide} ${styles.reveal}`}
+        className={styles.guide}
         id="guida"
         aria-labelledby="guide-title"
       >
-        <div className={styles.guideTitle}>
+        <div className={styles.guideTitle} data-reveal="rise">
           <p>Guida gratuita</p>
           <h2 id="guide-title">{guide.title}</h2>
         </div>
-        <div className={styles.guideCopy}>
+        <div className={styles.guideCopy} data-reveal="side">
           <p>{guide.description}</p>
           <p className={styles.guideNote}>{guide.note}</p>
           <Link
@@ -279,11 +315,11 @@ export default function Home() {
       </section>
 
       <section
-        className={`${styles.faq} ${styles.reveal}`}
+        className={styles.faq}
         id="faq-home"
         aria-labelledby="faq-title"
       >
-        <div className={styles.faqIntro}>
+        <div className={styles.faqIntro} data-reveal="rise">
           <h2 id="faq-title">{faq.title}</h2>
           <Link
             className={styles.textLink}
@@ -294,7 +330,7 @@ export default function Home() {
           </Link>
         </div>
 
-        <div className={styles.faqList}>
+        <div className={styles.faqList} data-reveal="side">
           {faq.items.map((item) => (
             <details key={item.question}>
               <summary>{item.question}</summary>

@@ -59,7 +59,8 @@
 | ADR-051 | Guida disponibile senza e-mail nella demo | Finto gate, newsletter immediata, solo articolo | Offre valore senza trattamento prematuro di dati | Pagina indicizzabile, PDF diretto ed evento anonimo di download | Approvata tecnicamente |
 | ADR-052 | PDF generato dalla stessa fonte JSON della pagina | Documento manuale separato, solo pagina web | Riduce divergenze e rende l’aggiornamento riproducibile | Script ReportLab, verifica Poppler, pagina web primaria per accessibilità | Approvata tecnicamente |
 | ADR-053 | 404 editoriale con tre percorsi di recupero | Pagina standard, redirect automatico | Mantiene tono del brand e aiuta l’utente a riprendere il percorso | Status 404 preservato e pagina esclusa dall’indice | Approvata tecnicamente |
-| ADR-054 | Una scena Three.js procedurale nella hero, ispirata all’impatto di Oryzo.ai ma originale | Immagine statica, video, React Three Fiber, copia del riferimento | Trasforma rilievo, portale e materia nel gesto memorabile del sito con una sola dipendenza | Canvas decorativo, fallback statico, DPR limitato e rendering sospeso fuori vista | Approvata dall’utente |
+| ADR-054 | Una scena Three.js procedurale nella hero | Immagine statica, movimento editoriale | Prima interpretazione del riferimento Oryzo.ai | Rimossa dopo la revisione visiva perché estranea al carattere dello studio | Superata |
+| ADR-055 | Apertura a sipario, fondo materico, reveal nel viewport e hover fotografici con API native | Three.js, GSAP, Motion, sito statico | Traduce il riferimento in ritmo e stratificazione, mantiene l’immagine preferita e riduce il JavaScript | Nessuna dipendenza motion; contenuti e percorsi invariati | Approvata dall’utente |
 
 ## Decisioni da prendere durante lo sviluppo
 
@@ -138,8 +139,7 @@ Pagina dei risultati di un motore di ricerca.
 Controllo anti-spam basato sul tempo anormalmente breve di compilazione.
 
 **Three.js**
-Libreria JavaScript usata per costruire e renderizzare la scena tridimensionale
-procedurale della Home tramite WebGL.
+Libreria JavaScript valutata per la hero e poi rimossa dopo la revisione visiva.
 
 **User flow**
 Percorso seguito dall’utente per raggiungere un obiettivo.
