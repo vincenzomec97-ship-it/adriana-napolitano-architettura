@@ -1,0 +1,157 @@
+.notFound {
+  position: relative;
+  display: grid;
+  width: min(100%, var(--container-wide));
+  min-height: calc(100dvh - 4.5rem);
+  grid-template-columns: minmax(0, 6fr) minmax(22rem, 5fr);
+  gap: clamp(3rem, 8vw, 10rem);
+  align-items: center;
+  margin-inline: auto;
+  padding: clamp(4rem, 8vw, 8rem) var(--gutter);
+  overflow: hidden;
+}
+
+.code {
+  color: var(--color-surface);
+  font-family: var(--font-display);
+  font-size: clamp(12rem, 27vw, 27rem);
+  font-weight: 400;
+  letter-spacing: -0.09em;
+  line-height: 0.7;
+  user-select: none;
+}
+
+.copy {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  margin: 0 0 var(--space-6);
+  color: var(--color-accent-strong);
+  font-size: var(--step--1);
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.copy h1 {
+  max-width: 12ch;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--step-4);
+  font-weight: 430;
+  letter-spacing: -0.05em;
+  line-height: 0.92;
+}
+
+.copy > p:not(.eyebrow) {
+  max-width: 39rem;
+  margin: var(--space-8) 0 0;
+  color: var(--color-muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  align-items: center;
+  margin-top: var(--space-8);
+}
+
+.primaryButton,
+.secondaryButton,
+.textLink {
+  display: inline-flex;
+  min-height: 3rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid var(--color-ink);
+  font-size: var(--step--1);
+  font-weight: 750;
+  line-height: 1;
+}
+
+.primaryButton,
+.secondaryButton {
+  text-decoration: none;
+}
+
+.primaryButton {
+  background: var(--color-ink);
+  color: var(--color-canvas);
+}
+
+.secondaryButton {
+  background: transparent;
+  color: var(--color-ink);
+}
+
+.textLink {
+  border-color: transparent;
+  color: var(--color-ink);
+  text-underline-offset: 0.3rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .code {
+    animation: code-enter 850ms var(--ease-out) both;
+  }
+
+  .copy {
+    animation: copy-enter 720ms 100ms var(--ease-out) both;
+  }
+
+  @keyframes code-enter {
+    from {
+      opacity: 0;
+      transform: translateX(-2rem);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes copy-enter {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@media (max-width: 47.999rem) {
+  .notFound {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+    padding-block: var(--space-16);
+  }
+
+  .code {
+    font-size: clamp(9rem, 45vw, 13rem);
+  }
+
+  .copy h1 {
+    font-size: clamp(3rem, 13vw, 4.6rem);
+  }
+
+  .actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .primaryButton,
+  .secondaryButton,
+  .textLink {
+    width: 100%;
+  }
+}

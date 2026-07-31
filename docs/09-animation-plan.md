@@ -85,6 +85,13 @@ accademici in una presentazione spettacolare priva di contesto.
 - Con `prefers-reduced-motion: reduce` non viene eseguita alcuna animazione.
 - Nessuna libreria aggiuntiva viene introdotta in questo blocco.
 
+## Applicazione su guida, pagine legali e 404
+
+- Guida e pagine legali privilegiano lettura lunga e contenuti sempre visibili.
+- La 404 usa un solo ingresso coordinato di codice e messaggio.
+- Nessuna animazione è inserita nel PDF.
+- Con movimento ridotto tutti gli ingressi vengono disattivati.
+
 ## Sistema di motion
 
 | Tipo | Uso | Durata indicativa | Riduzione movimento |

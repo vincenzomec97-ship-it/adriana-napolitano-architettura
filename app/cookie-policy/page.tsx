@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 
-import { RoutePreview } from "@/components/layout/RoutePreview";
-import { routePreviews } from "@/content/route-previews";
+import { LegalPage } from "@/components/legal/LegalPage";
+import { legalContent } from "@/content/legal";
 
 export const metadata: Metadata = {
   title: "Cookie policy",
-  description: routePreviews.cookiePolicy.description,
+  description:
+    "Configurazione dimostrativa di cookie e strumenti di tracciamento, da verificare dopo il deploy e ogni nuova integrazione.",
   robots: {
     index: false,
     follow: true,
@@ -13,5 +14,5 @@ export const metadata: Metadata = {
 };
 
 export default function CookiePolicyPage() {
-  return <RoutePreview {...routePreviews.cookiePolicy} />;
+  return <LegalPage content={legalContent.cookie} />;
 }

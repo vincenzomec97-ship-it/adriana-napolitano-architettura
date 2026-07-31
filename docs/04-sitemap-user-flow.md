@@ -17,6 +17,7 @@ Home
 ├── Metodo
 ├── Journal
 │   └── Dettaglio articolo
+├── Guida alla ristrutturazione
 ├── FAQ
 ├── Contatti e consulenza
 ├── Privacy Policy
@@ -57,11 +58,12 @@ Le tre pagine servizio potranno essere sezioni della pagina Servizi nella prima 
 | Metodo | Ridurre incertezza | Valutazione, ascolto, analisi, concept, sviluppo, accompagnamento | Inizia dalla prima valutazione | metodo progettazione architettonica | fasi ristrutturazione, consulenza architetto | Servizi, FAQ, Contatti | Apertura modulo |
 | Journal | Intercettare domande informative | Guide su verifiche, budget, materiali, pratiche e scelte | Leggi l’approfondimento | consigli ristrutturazione immobile storico | pratiche, budget, materiali, errori | Articoli, Servizi, Guida | Lettura o download |
 | Articolo | Rispondere a un intento preciso | Contenuto originale, sommario, fonti, CTA contestuale | Scarica la checklist | variabile per articolo | keyword informative correlate | Servizio, Progetto, FAQ | Download o contatto |
+| Guida | Preparare il primo confronto | Dieci verifiche, domande, materiali e PDF scaricabile | Racconta il tuo immobile | checklist ristrutturazione immobile storico | documenti ristrutturazione, casa storica | Journal, Metodo, Contatti | Download PDF o contatto |
 | FAQ | Rimuovere obiezioni | Territorio, primo contatto, progetti accademici, tempi, costi, vincoli | Hai un caso specifico? | domande architetto ristrutturazione | consulenza, sopralluogo, vincoli | Servizi, Metodo, Contatti | Contatto |
 | Contatti e consulenza | Raccogliere richieste | Aspettative, form, contatti diretti, privacy | Invia la richiesta | consulenza architetto Milano | consulenza restauro, architetto immobili storici | Privacy, FAQ, Metodo | Invio form |
 | Privacy | Informare sul trattamento | Testo dimostrativo da validare | Torna ai contatti | privacy Adriana Napolitano | trattamento dati | Contatti, Cookie | Comprensione e consenso |
 | Cookie | Informare su cookie e strumenti | Configurazione reale da validare | Gestisci preferenze | cookie policy | consenso analytics | Privacy, Contatti | Gestione consenso |
-| 404 | Recuperare la navigazione | Messaggio utile e link principali | Torna ai progetti | non prioritaria | — | Home, Progetti, Contatti | Recupero sessione |
+| 404 | Recuperare la navigazione | Messaggio utile e link principali | Torna ai progetti | non prioritaria | non applicabile | Home, Progetti, Contatti | Recupero sessione |
 
 ## Navigazione
 

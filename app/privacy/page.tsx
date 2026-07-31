@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 
-import { RoutePreview } from "@/components/layout/RoutePreview";
-import { routePreviews } from "@/content/route-previews";
+import { LegalPage } from "@/components/legal/LegalPage";
+import { legalContent } from "@/content/legal";
 
 export const metadata: Metadata = {
   title: "Privacy",
-  description: routePreviews.privacy.description,
+  description:
+    "Bozza dimostrativa sulla gestione dei dati del sito, da completare e verificare prima della pubblicazione reale.",
   robots: {
     index: false,
     follow: true,
@@ -13,5 +14,5 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPage() {
-  return <RoutePreview {...routePreviews.privacy} />;
+  return <LegalPage content={legalContent.privacy} />;
 }

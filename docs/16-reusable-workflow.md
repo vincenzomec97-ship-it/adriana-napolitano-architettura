@@ -310,6 +310,23 @@ Per ogni blocco:
 - Prossimo passaggio esplicito.
 - Conversioni tecniche distinte da risultati commerciali.
 
+### Lead magnet riutilizzabile
+
+- Mantenere una sola fonte per pagina e file scaricabile.
+- Dichiarare se il download è libero o richiede dati.
+- Non iscrivere automaticamente a comunicazioni marketing.
+- Tracciare il download senza dati personali.
+- Verificare leggibilità del PDF tramite rendering di ogni pagina.
+- Conservare uno script di generazione riproducibile.
+- Personalizzare problema, checklist, CTA e fonti per ogni cliente.
+
+### Pagine legali riutilizzabili
+
+- Fotografare gli strumenti realmente attivi, non una configurazione ideale.
+- Elencare sempre dati mancanti e decisioni da completare.
+- Ripetere l’audit dopo deploy, cambio hosting o nuova integrazione.
+- Richiedere revisione professionale prima della pubblicazione reale.
+
 ## 10. Test e approvazione
 
 ### Test

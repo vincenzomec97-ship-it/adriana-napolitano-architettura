@@ -122,6 +122,20 @@ obbligatorie quando viene scelto l’endpoint reale.
 - Validazione e sanitizzazione lato servizio.
 - Policy di sicurezza da valutare in base all’hosting.
 
+## Generazione della guida PDF
+
+Il PDF pubblico viene prodotto con ReportLab dalla stessa fonte JSON usata
+dalla pagina web. Il comando riproducibile è:
+
+```bash
+python scripts/generate-guide-pdf.py
+```
+
+Il file finale viene scritto in `public/downloads/`. La verifica usa Poppler
+per renderizzare tutte le pagine e `pdfplumber` per controllare il testo. La
+pagina web resta la versione accessibile primaria perché il PDF generato non è
+un documento PDF/UA taggato.
+
 ## Hosting
 
 ### Raccomandato — Netlify Free

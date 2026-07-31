@@ -1,0 +1,138 @@
+{
+  "eyebrow": "Guida gratuita",
+  "title": "10 cose da verificare prima di ristrutturare un immobile storico",
+  "description": "Una checklist pratica per ordinare documenti, domande e priorità prima del primo confronto con un professionista.",
+  "disclaimer": "Contenuto informativo generale. Vincoli, pratiche, costi, tempi e condizioni devono essere verificati sul singolo immobile da professionisti e uffici competenti.",
+  "pdf": {
+    "href": "/downloads/checklist-ristrutturazione-immobile-storico.pdf",
+    "label": "Scarica la checklist in PDF",
+    "note": "Download diretto nella versione dimostrativa: non richiede e-mail e non attiva una newsletter."
+  },
+  "introduction": {
+    "title": "Una buona partenza non richiede tutte le risposte.",
+    "paragraphs": [
+      "Prima di immaginare soluzioni definitive è utile capire quali informazioni esistono, quali mancano e quali decisioni non possono ancora essere prese.",
+      "Usa questa guida come traccia. Non è necessario completare ogni punto da soli: ciò che manca può diventare parte del primo confronto."
+    ]
+  },
+  "items": [
+    {
+      "number": "01",
+      "title": "Chiarire obiettivi e necessità",
+      "introduction": "Il progetto diventa più leggibile quando desideri, problemi e priorità vengono separati.",
+      "questions": [
+        "Chi userà gli spazi e con quali abitudini?",
+        "Quali problemi devono essere risolti?",
+        "Cosa vorresti conservare e cosa vorresti cambiare?"
+      ],
+      "materials": ["elenco delle necessità", "fotografie degli ambienti", "riferimenti utili, senza copiarli"]
+    },
+    {
+      "number": "02",
+      "title": "Raccogliere i documenti disponibili",
+      "introduction": "Anche documenti incompleti aiutano a capire il punto di partenza e le verifiche successive.",
+      "questions": [
+        "Esistono planimetrie o pratiche precedenti?",
+        "Sono documentati lavori già eseguiti?",
+        "Sono disponibili atti, relazioni o fotografie storiche?"
+      ],
+      "materials": ["planimetrie", "atti e pratiche disponibili", "relazioni e fotografie"]
+    },
+    {
+      "number": "03",
+      "title": "Confrontare documenti e stato reale",
+      "introduction": "Una planimetria esistente non garantisce che misure, distribuzione e condizioni siano aggiornate.",
+      "questions": [
+        "Gli spazi corrispondono ai documenti?",
+        "Sono visibili deformazioni, umidità o lesioni?",
+        "Impianti e finiture sono riconoscibili?"
+      ],
+      "materials": ["rilievo da programmare", "sequenza fotografica ordinata", "prima lista delle criticità"]
+    },
+    {
+      "number": "04",
+      "title": "Verificare eventuali forme di tutela",
+      "introduction": "La presenza di tutela può influenzare autorizzazioni, competenze e tempi del progetto.",
+      "questions": [
+        "L’immobile o il contesto risultano tutelati?",
+        "Esistono prescrizioni negli atti disponibili?",
+        "Quali uffici possono essere competenti?"
+      ],
+      "materials": ["atti di provenienza", "informazioni catastali disponibili", "eventuali comunicazioni degli uffici"]
+    },
+    {
+      "number": "05",
+      "title": "Conoscere struttura, materiali e trasformazioni",
+      "introduction": "Capire come è costruito l’immobile aiuta a distinguere elementi da conservare, approfondire o modificare.",
+      "questions": [
+        "Quali materiali e tecniche sono riconoscibili?",
+        "Quali parti sembrano originali o trasformate?",
+        "Servono indagini o consulenze specialistiche?"
+      ],
+      "materials": ["mappa preliminare dei materiali", "fotografie di dettagli e degradi", "elenco degli approfondimenti"]
+    },
+    {
+      "number": "06",
+      "title": "Definire priorità di conservazione e trasformazione",
+      "introduction": "Non tutto ha lo stesso valore e non tutto può essere deciso nello stesso momento.",
+      "questions": [
+        "Quali elementi rendono riconoscibile il luogo?",
+        "Quali trasformazioni sono necessarie per il nuovo uso?",
+        "Dove possono nascere conflitti tra comfort e conservazione?"
+      ],
+      "materials": ["lista degli elementi importanti", "priorità ordinate", "dubbi da discutere"]
+    },
+    {
+      "number": "07",
+      "title": "Individuare le competenze necessarie",
+      "introduction": "Immobili complessi possono richiedere un gruppo coordinato, non una sola figura.",
+      "questions": [
+        "Servono strutturista, impiantista o restauratore?",
+        "Sono necessarie indagini geologiche o diagnostiche?",
+        "Chi coordinerà informazioni e responsabilità?"
+      ],
+      "materials": ["prima mappa delle competenze", "contatti già disponibili", "attività da affidare"]
+    },
+    {
+      "number": "08",
+      "title": "Costruire un quadro economico",
+      "introduction": "Il budget non coincide soltanto con il costo dei lavori e deve evolvere insieme al progetto.",
+      "questions": [
+        "Quale ordine di grandezza è sostenibile?",
+        "Sono considerate consulenze, indagini e pratiche?",
+        "Esiste un margine per imprevisti e priorità future?"
+      ],
+      "materials": ["budget orientativo", "voci principali da stimare", "priorità in caso di fasi"]
+    },
+    {
+      "number": "09",
+      "title": "Ragionare su tempi e passaggi",
+      "introduction": "Progetto, verifiche, autorizzazioni, lavori e forniture hanno tempi diversi.",
+      "questions": [
+        "Esiste una data realmente vincolante?",
+        "Quali autorizzazioni possono essere necessarie?",
+        "Il progetto può essere organizzato in fasi?"
+      ],
+      "materials": ["tempistica desiderata", "scadenze conosciute", "vincoli organizzativi"]
+    },
+    {
+      "number": "10",
+      "title": "Preparare il primo confronto",
+      "introduction": "Un messaggio sintetico e concreto permette al professionista di capire pertinenza e prossimo passaggio.",
+      "questions": [
+        "Dove si trova e che tipo di immobile è?",
+        "Qual è il problema principale?",
+        "Quali documenti esistono e quali informazioni mancano?"
+      ],
+      "materials": ["breve descrizione del contesto", "selezione di fotografie", "tre domande prioritarie"]
+    }
+  ],
+  "closing": {
+    "title": "Hai raccolto il primo quadro?",
+    "description": "Non deve essere perfetto. Puoi usare ciò che hai per raccontare il contesto e capire quale approfondimento viene dopo.",
+    "cta": {
+      "label": "Racconta il tuo immobile",
+      "href": "/contatti"
+    }
+  }
+}

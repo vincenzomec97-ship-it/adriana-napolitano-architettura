@@ -61,6 +61,10 @@ Non inviare:
 - budget;
 - altri dati personali del modulo.
 
+`guide_download` è predisposto nella pagina della checklist con i soli
+parametri `page` e `asset`. Il download diretto non raccoglie e-mail e non
+costituisce da solo una richiesta commerciale.
+
 ## Conversioni
 
 ### Primarie

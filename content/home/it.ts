@@ -178,10 +178,10 @@ export const homeContentIt = {
     title: "10 cose da verificare prima di ristrutturare un immobile storico",
     description:
       "Una checklist per raccogliere documenti, domande e priorità utili prima del primo confronto con un professionista.",
-    note: "La guida sarà disponibile gratuitamente nella prima versione completa del sito.",
+    note: "Disponibile gratuitamente come pagina accessibile e PDF scaricabile.",
     cta: {
-      label: "Richiedi la checklist",
-      href: "/contatti",
+      label: "Apri la checklist",
+      href: "/guida-ristrutturazione-immobile-storico",
     },
   },
   faq: {

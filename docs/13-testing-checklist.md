@@ -57,9 +57,10 @@
 - [x] Dettaglio articolo.
 - [x] FAQ.
 - [x] Contatti.
-- [ ] Privacy.
-- [ ] Cookie.
-- [ ] 404.
+- [x] Guida e download PDF.
+- [x] Privacy.
+- [x] Cookie.
+- [x] 404.
 
 ## Contenuti
 
@@ -130,7 +131,7 @@
 - [ ] Dati strutturati validi.
 - [ ] Sitemap.
 - [ ] Robots.
-- [ ] 404 con stato corretto.
+- [x] 404 con stato corretto.
 - [ ] Collegamenti interni.
 - [ ] Alt text.
 - [ ] Nessuna pagina inglese incompleta indicizzata.

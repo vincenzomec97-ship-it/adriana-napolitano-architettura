@@ -61,6 +61,19 @@ npm run check
 
 La build statica viene generata nella cartella `out/`.
 
+## Rigenerare la checklist PDF
+
+Il PDF pubblico deriva da `content/guide/it.json`, la stessa fonte usata dalla
+pagina web:
+
+```bash
+python scripts/generate-guide-pdf.py
+```
+
+Lo script richiede Python, ReportLab e i font Arial e Georgia disponibili su
+Windows. Dopo ogni modifica il PDF deve essere renderizzato e controllato
+pagina per pagina. La versione web resta il riferimento accessibile primario.
+
 ## Variabili di ambiente
 
 Copiare `.env.example` in `.env.local` e compilare soltanto le variabili

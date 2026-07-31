@@ -99,6 +99,14 @@ Adatta a distribuzione statica e funzioni leggere, ma introduce una piattaforma 
 - Controllo dati strutturati.
 - Monitoraggio errori.
 
+## Stato delle pagine legali
+
+Privacy e Cookie sono bozze dimostrative con `noindex`. Prima del lancio reale
+occorre completare indirizzo del titolare, hosting, servizio form, destinatari,
+trasferimenti, tempi di conservazione e strumenti effettivamente caricati. Un
+banner di consenso verrà implementato soltanto se l’audit rileverà strumenti
+non essenziali che lo richiedono.
+
 ## Piano di rollback
 
 - Ogni release viene identificata da commit e tag.

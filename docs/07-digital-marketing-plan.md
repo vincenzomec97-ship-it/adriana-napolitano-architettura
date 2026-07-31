@@ -54,6 +54,15 @@ Funzioni:
 
 La prima versione non iscrive automaticamente a una newsletter. Un eventuale consenso marketing sarà separato dal consenso necessario alla consegna della guida.
 
+### Implementazione dimostrativa
+
+La guida è disponibile come pagina e PDF senza barriera e-mail. Il download
+genera `guide_download`, ma non identifica l’utente. Questa è la soluzione più
+trasparente finché non esistono servizio form, informativa definitiva e
+processo di consegna e-mail. Il futuro test di una versione con richiesta
+e-mail dovrà misurare utilità e completamento senza presumere che più contatti
+equivalgano a contatti migliori.
+
 ## Nurturing
 
 Fino all’attivazione di una piattaforma dedicata:

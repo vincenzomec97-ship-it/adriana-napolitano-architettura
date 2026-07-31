@@ -86,6 +86,7 @@ Ogni pagina avrà:
 | Journal | Journal \| Restauro, ristrutturazione e materiali | Guide e approfondimenti per affrontare con maggiore consapevolezza il recupero di un immobile. |
 | Primo articolo | Ristrutturare una casa storica: da dove iniziare | Sette verifiche preliminari su documenti, tutela, stato dell’immobile, priorità, competenze, budget e primo confronto. |
 | FAQ | FAQ \| Restauro, ristrutturazione e primo contatto | Risposte su servizi, territorio, primo contatto, costi, tempi e natura accademica dei progetti pubblicati. |
+| Guida | Checklist per ristrutturare un immobile storico | Dieci verifiche per ordinare documenti, domande e priorità prima di ristrutturare un immobile storico. |
 | Contatti | Richiedi una prima consulenza \| Adriana Napolitano | Racconta il tuo immobile, la località, le esigenze e le tempistiche per ricevere una prima valutazione. |
 
 I title verranno verificati per lunghezza e corrispondenza con la pagina durante la fase contenuti.
@@ -149,6 +150,13 @@ Da valutare e validare:
 - `BreadcrumbList`;
 - `Article` per il Journal;
 - `FAQPage` soltanto quando contenuto e linee guida dei motori lo rendono appropriato.
+
+### Pagine di servizio legale e 404
+
+Privacy e Cookie usano `noindex, follow` finché restano bozze dimostrative. La
+404 restituisce status HTTP 404, offre collegamenti a Home, Progetti e Contatti
+e viene esclusa dall’indice. La guida resta indicizzabile e collega Journal,
+Home e Contatti.
 
 Non saranno aggiunti rating, recensioni, premi o sedi inventati.
 

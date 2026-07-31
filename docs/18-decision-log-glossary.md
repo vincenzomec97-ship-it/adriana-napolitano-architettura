@@ -54,6 +54,11 @@
 | ADR-046 | Modalità demo senza trasmissione quando manca l’endpoint | Modulo disabilitato, finto invio indistinguibile, servizio esterno immediato | Permette di verificare UX e stati senza credenziali o trattamento reale di dati | Messaggio esplicito, dati rimossi dallo stato e evento separato dalla conversione | Approvata tecnicamente |
 | ADR-047 | Endpoint futuro via variabile pubblica e contratto JSON documentato | Server Action incompatibile con export statico, servizio fissato nel codice | Mantiene l’export statico e consente di scegliere il servizio più avanti | Validazione e sicurezza lato servizio obbligatorie prima del lancio | Approvata tecnicamente |
 | ADR-048 | Honeypot e time trap senza CAPTCHA nella prima versione | Nessuna protezione, CAPTCHA di terze parti | Protezione di base accessibile senza cookie o dipendenze esterne | Rate limiting e antispam lato servizio restano necessari per l’invio reale | Approvata tecnicamente |
+| ADR-049 | Privacy e Cookie complete ma dichiarate bozze e mantenute `noindex` | Testi generici presentati come definitivi, pagine vuote | Informa sullo stato reale senza simulare conformità legale | Revisione professionale e dati dei fornitori obbligatori prima del lancio | Approvata tecnicamente |
+| ADR-050 | Nessun banner cookie nella configurazione senza tracciamento non essenziale | Banner fittizio, analytics immediato | Il consenso deve corrispondere a strumenti reali, non a un elemento decorativo | Audit da ripetere al deploy e a ogni integrazione | Approvata tecnicamente |
+| ADR-051 | Guida disponibile senza e-mail nella demo | Finto gate, newsletter immediata, solo articolo | Offre valore senza trattamento prematuro di dati | Pagina indicizzabile, PDF diretto ed evento anonimo di download | Approvata tecnicamente |
+| ADR-052 | PDF generato dalla stessa fonte JSON della pagina | Documento manuale separato, solo pagina web | Riduce divergenze e rende l’aggiornamento riproducibile | Script ReportLab, verifica Poppler, pagina web primaria per accessibilità | Approvata tecnicamente |
+| ADR-053 | 404 editoriale con tre percorsi di recupero | Pagina standard, redirect automatico | Mantiene tono del brand e aiuta l’utente a riprendere il percorso | Status 404 preservato e pagina esclusa dall’indice | Approvata tecnicamente |
 
 ## Decisioni da prendere durante lo sviluppo
 

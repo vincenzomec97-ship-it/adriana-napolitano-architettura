@@ -236,10 +236,18 @@ trasmette dati. I contenuti sono versionati in `content/contact/`.
 ## Lead magnet
 
 **Titolo:** 10 cose da verificare prima di ristrutturare un immobile storico
-**Formato previsto:** pagina o PDF accessibile e leggero.
+**Formato realizzato:** pagina web accessibile e PDF A4 di sette pagine.
 **Scopo:** aiutare l’utente e raccogliere un contatto consapevole.
-**Campi:** nome, e-mail, consenso privacy.
 **Contenuto:** documenti disponibili, stato dell’immobile, vincoli, rilievo, obiettivi, priorità, budget, tempi, figure coinvolte e domande per il professionista.
+
+Nella versione dimostrativa il download è diretto e non richiede dati. La scelta
+evita di creare un finto flusso e-mail o di trattare dati senza endpoint e
+informativa definitivi. Un eventuale accesso tramite e-mail sarà valutato dopo
+l’attivazione del servizio reale e non comporterà iscrizione automatica a una
+newsletter.
+
+Il PDF viene generato da `content/guide/it.json` tramite
+`scripts/generate-guide-pdf.py`, così pagina e file partono dalla stessa fonte.
 
 ## Piano editoriale iniziale
 
