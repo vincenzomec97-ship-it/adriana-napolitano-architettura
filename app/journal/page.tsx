@@ -3,14 +3,16 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { journalContent } from "@/content/journal";
+import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Journal | Restauro, ristrutturazione e materiali",
   description:
     "Guide e approfondimenti per preparare documenti, domande e decisioni prima di recuperare o ristrutturare un immobile.",
-};
+  path: "/journal/",
+});
 
 export default function JournalPage() {
   const { hero, featured, purpose, upcoming, finalCta } = journalContent;

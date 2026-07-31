@@ -3,14 +3,16 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { methodContent } from "@/content/metodo";
+import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Metodo di progettazione",
   description:
     "Le fasi per comprendere un immobile, definire priorità e costruire un percorso progettuale chiaro.",
-};
+  path: "/metodo/",
+});
 
 export default function MetodoPage() {
   const { hero, principle, process, preparation, firstContact, boundaries } =

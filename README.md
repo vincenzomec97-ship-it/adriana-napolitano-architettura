@@ -9,9 +9,9 @@ come non realizzati, con ruoli e crediti.
 
 ## Stato
 
-Setup tecnico, pagine editoriali, modulo dimostrativo, pagine legali, guida PDF
-e sistema di animazioni editoriali della Home completati. Le fasi successive
-completeranno SEO tecnica, analytics, controlli finali e pubblicazione.
+Setup tecnico, pagine editoriali, modulo dimostrativo, pagine legali, guida PDF,
+animazioni editoriali della Home e SEO tecnica completati. Le fasi successive
+completeranno analytics, controlli finali e pubblicazione.
 
 ## Stack
 
@@ -88,6 +88,20 @@ Per l’invio reale occorre configurare un endpoint HTTPS compatibile con JSON,
 validazione e sanitizzazione lato servizio. Prima del lancio devono essere
 verificati informativa privacy, conservazione dei dati, antispam e risposta
 reale dell’endpoint.
+
+### URL pubblico e indicizzazione
+
+`NEXT_PUBLIC_SITE_URL` deve contenere l’origine pubblica completa, per esempio
+`https://nome-sito.netlify.app`. Durante la build genera canonical, URL Open
+Graph, sitemap e dati strutturati assoluti.
+
+Se la variabile manca o contiene `localhost`, il progetto applica `noindex`,
+blocca i crawler in `robots.txt`, lascia vuota la sitemap e non pubblica JSON-LD
+con URL incompleti. È una protezione intenzionale: prima del lancio impostare
+l’URL reale e ricostruire il sito.
+
+`GOOGLE_SITE_VERIFICATION` è facoltativa e serve soltanto se si sceglie la
+verifica HTML di Google Search Console. Non contiene una chiave privata.
 
 ## Materiali privati
 

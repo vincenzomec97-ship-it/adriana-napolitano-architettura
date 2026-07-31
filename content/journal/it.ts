@@ -6,6 +6,7 @@ export const firstArticleIt = {
     title: "Ristrutturare una casa storica: da dove iniziare",
     description:
       "Sette verifiche iniziali per raccogliere documenti, comprendere vincoli e definire priorità prima di ristrutturare una casa storica.",
+    modifiedDate: "2026-07-31",
   },
   category: "Guida alla ristrutturazione",
   title: "Da dove iniziare prima di ristrutturare una casa storica",

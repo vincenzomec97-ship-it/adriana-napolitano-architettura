@@ -3,14 +3,16 @@ import Link from "next/link";
 
 import { GuideDownloadLink } from "@/components/guide/GuideDownloadLink";
 import { guideContent } from "@/content/guide";
+import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Checklist per ristrutturare un immobile storico",
   description:
     "Dieci verifiche per ordinare documenti, domande e priorità prima di ristrutturare un immobile storico.",
-};
+  path: "/guida-ristrutturazione-immobile-storico/",
+});
 
 export default function GuidePage() {
   const {

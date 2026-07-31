@@ -3,14 +3,16 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { progettiContent } from "@/content/progetti";
+import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Progetti di architettura e restauro",
   description:
     "Progetti accademici di restauro, riuso e trasformazione dell’esistente, presentati con stato, contributo e crediti trasparenti.",
-};
+  path: "/progetti/",
+});
 
 export default function ProgettiPage() {
   const { hero, transparency, featured, archive, reading, finalCta } =

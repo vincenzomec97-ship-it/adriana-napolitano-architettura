@@ -4,6 +4,11 @@ import type { ReactNode } from "react";
 
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { siteContent } from "@/content/site";
+import {
+  createPageMetadata,
+  publicSiteUrl,
+} from "@/lib/seo";
 
 import "./globals.css";
 
@@ -22,13 +27,31 @@ const newsreader = Newsreader({
   variable: "--font-newsreader",
 });
 
+const rootMetadata = createPageMetadata({
+  title: "Adriana Napolitano | Architettura e restauro",
+  description:
+    "Architettura, restauro e progettazione per immobili che hanno già una storia.",
+  path: "/",
+});
+
+const googleSiteVerification =
+  process.env.GOOGLE_SITE_VERIFICATION?.trim();
+
 export const metadata: Metadata = {
+  ...rootMetadata,
+  metadataBase: publicSiteUrl ?? undefined,
   title: {
     default: "Adriana Napolitano | Architettura e restauro",
     template: "%s | Adriana Napolitano",
   },
-  description:
-    "Architettura, restauro e progettazione per immobili che hanno già una storia.",
+  applicationName: `${siteContent.brand.name} — ${siteContent.brand.descriptor}`,
+  authors: [{ name: siteContent.brand.name }],
+  creator: siteContent.brand.name,
+  publisher: siteContent.brand.name,
+  category: "architecture",
+  verification: googleSiteVerification
+    ? { google: googleSiteVerification }
+    : undefined,
 };
 
 type RootLayoutProps = Readonly<{

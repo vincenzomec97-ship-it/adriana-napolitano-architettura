@@ -65,6 +65,19 @@ Adatta a distribuzione statica e funzioni leggere, ma introduce una piattaforma 
 - Strategia form.
 - Deploy di anteprima.
 
+Variabili predisposte:
+
+- `NEXT_PUBLIC_SITE_URL`: obbligatoria per generare canonical, URL social,
+  sitemap e dati strutturati con il dominio effettivo;
+- `GOOGLE_SITE_VERIFICATION`: facoltativa, soltanto se si sceglie la verifica
+  HTML di Search Console;
+- `NEXT_PUBLIC_CONTACT_FORM_ENDPOINT`: necessaria solo quando verrà collegato
+  il servizio reale del modulo.
+
+Senza un URL pubblico valido la build resta volontariamente `noindex`, il file
+`robots.txt` blocca i crawler e la sitemap non elenca URL. Questo impedisce che
+un’anteprima o una configurazione incompleta vengano indicizzate per errore.
+
 ### 3. Controllo pre-produzione
 
 - Checklist completa.

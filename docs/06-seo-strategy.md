@@ -121,35 +121,55 @@ L’URL è descrittivo e stabile:
 `/journal/da-dove-iniziare-ristrutturare-casa-storica/`.
 
 La FAQ copre obiezioni ad alta rilevanza per la conversione e collega le pagine
-commerciali. I dati strutturati `Article` e `FAQPage` restano rinviati al blocco
-SEO tecnico, quando saranno verificati contenuto finale e linee guida vigenti.
+commerciali. Il dato strutturato `Article` è stato implementato sul contenuto
+editoriale completo. `FAQPage` non viene usato: le linee guida attuali di Google
+riservano la relativa visualizzazione avanzata a casi limitati e il markup non
+aggiungerebbe un vantaggio affidabile a questo progetto.
 - Home distribuisce autorevolezza alle pagine principali.
 - Breadcrumb aiuta orientamento e struttura.
 
 ## SEO tecnica
 
-- Rendering statico delle pagine pubbliche.
+- Rendering statico delle 19 pagine pubbliche e tecniche.
 - HTML semantico e contenuto disponibile senza attendere animazioni.
-- Canonical coerenti con il dominio definitivo.
-- `sitemap.xml` generata.
-- `robots.txt` controllato.
+- Title e description unici per ogni URL indicizzabile.
+- Canonical assoluti generati da `NEXT_PUBLIC_SITE_URL`.
+- `sitemap.xml` generata da pagine, progetti e articoli reali; Privacy e Cookie
+  ne restano escluse perché `noindex`.
+- `robots.txt` consente la scansione soltanto quando esiste un URL pubblico
+  valido e collega la sitemap.
+- Protezione pre-lancio: senza dominio o con `localhost`, tutte le pagine sono
+  `noindex`, `robots.txt` usa `Disallow: /` e la sitemap resta vuota.
 - Pagina 404 utile.
-- Redirect documentati se cambiano URL.
-- Open Graph e Twitter Card.
-- Immagine social dedicata.
+- Redirect da documentare se cambiano URL.
+- Open Graph e Twitter Card con URL e immagini assoluti.
+- Immagine social dedicata 1200 × 630, derivata temporaneamente dall’immagine
+  atmosferica AI e registrata tra gli asset.
 - Gestione lingua italiana e futura inglese con `hreflang` quando la traduzione esisterà realmente.
 - Nessun URL inglese vuoto o duplicato nella prima release.
 
 ## Dati strutturati
 
-Da valutare e validare:
+Implementati:
 
-- `Person` per Adriana;
-- `ProfessionalService` o tipologia compatibile, solo con dati reali;
-- `WebSite`;
-- `BreadcrumbList`;
-- `Article` per il Journal;
-- `FAQPage` soltanto quando contenuto e linee guida dei motori lo rendono appropriato.
+- `Person` per Adriana, con soli dati professionali pubblici e verificati;
+- `WebSite` sulla Home;
+- `ProfilePage` sulla pagina Studio;
+- `BreadcrumbList` sui quattro case study e sull’articolo;
+- `Article` per il contenuto completo del Journal, con data di modifica
+  esplicita e senza inventare una data di pubblicazione.
+
+Non implementati:
+
+- `ProfessionalService`: il tipo generico risulta deprecato in Schema.org e
+  inoltre non è disponibile un indirizzo professionale verificato;
+- `LocalBusiness`: verrebbe aggiunto solo in presenza di sede pubblica e dati
+  reali coerenti;
+- `FAQPage`: non appropriato alla funzione attuale della pagina;
+- recensioni, rating, premi, incarichi o risultati non documentati.
+
+I blocchi JSON-LD vengono emessi soltanto quando `NEXT_PUBLIC_SITE_URL` contiene
+un dominio pubblico. In locale non vengono prodotti URL fittizi.
 
 ### Pagine di servizio legale e 404
 
@@ -187,3 +207,36 @@ Prima del lancio:
 - Query, pagine, CTR e conversioni assistite.
 - Aggiornamento dei contenuti.
 - Verifica annuale di metadata, dati strutturati e link.
+
+## Verifica tecnica eseguita
+
+Il 31 luglio 2026 sono state provate due build statiche:
+
+1. senza URL pubblico: `noindex`, `Disallow: /`, sitemap vuota e nessun JSON-LD;
+2. con dominio pubblico simulato: canonical, immagine social assoluta, 14 URL in
+   sitemap, `Person`, `WebSite`, `ProfilePage`, `BreadcrumbList` e `Article`.
+
+Lint, TypeScript e build di produzione sono stati completati senza errori dopo
+l’aggiunta della modalità statica richiesta da Next.js per `robots.txt` e
+`sitemap.xml`.
+
+Prima del lancio reale:
+
+- impostare `NEXT_PUBLIC_SITE_URL` nel provider di hosting;
+- eseguire nuovamente la build;
+- provare un URL nel Rich Results Test;
+- controllare la pagina con URL Inspection;
+- inviare `/sitemap.xml` in Search Console;
+- sostituire l’immagine social AI quando sarà disponibile una fotografia
+  autentica autorizzata.
+
+## Riferimenti ufficiali consultati
+
+- [Next.js — generateMetadata](https://nextjs.org/docs/app/api-reference/functions/generate-metadata)
+- [Next.js — sitemap.xml](https://nextjs.org/docs/app/api-reference/file-conventions/metadata/sitemap)
+- [Google Search — title link](https://developers.google.com/search/docs/appearance/title-link)
+- [Google Search — snippet e meta description](https://developers.google.com/search/docs/appearance/snippet)
+- [Google Search — dati strutturati](https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data)
+- [Google Search — Breadcrumb](https://developers.google.com/search/docs/appearance/structured-data/breadcrumb)
+- [Google Search — ProfilePage](https://developers.google.com/search/docs/appearance/structured-data/profile-page)
+- [Schema.org — ProfessionalService](https://schema.org/ProfessionalService)

@@ -3,10 +3,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { JsonLd } from "@/components/seo/JsonLd";
 import {
   getJournalArticle,
   journalArticles,
 } from "@/content/journal";
+import { createPageMetadata } from "@/lib/seo";
+import {
+  createArticleStructuredData,
+  createBreadcrumbStructuredData,
+} from "@/lib/structured-data";
 
 import styles from "./page.module.css";
 
@@ -28,10 +34,19 @@ export async function generateMetadata({
     return {};
   }
 
-  return {
+  return createPageMetadata({
     title: article.metadata.title,
     description: article.metadata.description,
-  };
+    path: `/journal/${article.slug}/`,
+    type: "article",
+    modifiedTime: article.metadata.modifiedDate,
+    image: {
+      path: article.image.src,
+      width: article.image.width,
+      height: article.image.height,
+      alt: article.image.alt,
+    },
+  });
 }
 
 export const dynamicParams = false;
@@ -44,8 +59,24 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     notFound();
   }
 
+  const articlePath = `/journal/${article.slug}/`;
+  const breadcrumbData = createBreadcrumbStructuredData([
+    { name: "Home", path: "/" },
+    { name: "Journal", path: "/journal/" },
+    { name: article.title, path: articlePath },
+  ]);
+  const articleData = createArticleStructuredData({
+    path: articlePath,
+    headline: article.title,
+    description: article.description,
+    imagePath: article.image.src,
+    dateModified: article.metadata.modifiedDate,
+  });
+
   return (
     <main className={styles.articlePage} id="main-content">
+      <JsonLd data={breadcrumbData} />
+      <JsonLd data={articleData} />
       <nav className={styles.breadcrumb} aria-label="Percorso">
         <Link href="/journal" prefetch={false}>
           Journal

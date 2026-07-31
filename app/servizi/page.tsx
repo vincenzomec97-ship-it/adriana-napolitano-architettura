@@ -3,14 +3,16 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { serviziContent } from "@/content/servizi";
+import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Restauro e ristrutturazione | Servizi di architettura",
   description:
     "Restauro, valorizzazione, ristrutturazione e consulenza preliminare per immobili esistenti, dimore importanti e luoghi storici.",
-};
+  path: "/servizi/",
+});
 
 export default function ServiziPage() {
   const { hero, orientation, services, scope, consultation } = serviziContent;

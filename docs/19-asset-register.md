@@ -1,6 +1,6 @@
 # Registro degli asset
 
-**Data:** 30 luglio 2026
+**Data:** 31 luglio 2026
 **Stato:** asset integrati nei quattro dettagli progetto, crediti da confermare prima della pubblicazione
 
 ## Obiettivo
@@ -20,6 +20,7 @@ Il registro tecnico completo è disponibile in `content/assets.json`.
 |---|---:|---|---|---|
 | Ritratto | 2 | WebP | Curriculum fornito da Adriana; una variante con inquadratura modificata tramite AI | La variante centrata viene usata nel sito; l’originale resta conservato |
 | Immagini atmosferiche | 2 | WebP | Generazione AI del 29 luglio 2026 | Hero e sezioni materiche temporanee |
+| Anteprima social | 1 | WebP | Ritaglio 1200 × 630 dell’immagine AI atmosferica | Open Graph e Twitter Card temporanee |
 | Castelpoto | 3 | WebP | Portfolio PDF, pagine 9, 11 e 15 | Case study principale |
 | Chiesa del Carmine | 3 | WebP | Portfolio PDF, pagine 17, 18 e 20 | Case study |
 | Leonardo Bianchi | 3 | WebP | Portfolio PDF, pagine 23, 24 e 27 | Case study |
@@ -53,7 +54,8 @@ Il registro tecnico completo è disponibile in `content/assets.json`.
 - Il ritratto originale misura 1200 x 1220 px.
 - La variante centrata misura 1023 x 1537 px e non mostra le braccia.
 - Le due immagini AI mantengono la risoluzione utile originale.
-- Peso complessivo attuale: circa 3,3 MB per 17 immagini.
+- L’anteprima social misura 1200 × 630 px e pesa circa 69 KB.
+- Peso complessivo attuale: circa 3,4 MB per 18 immagini.
 
 ## Crediti da confermare
 

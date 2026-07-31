@@ -17,6 +17,7 @@ export type JournalArticle = Readonly<{
   metadata: {
     title: string;
     description: string;
+    modifiedDate: `${number}-${number}-${number}`;
   };
   category: string;
   title: string;

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastUpdated": "2026-07-30",
+  "lastUpdated": "2026-07-31",
   "assets": [
     {
       "id": "profile-adriana",
@@ -46,6 +46,21 @@
       "alt": "Tavolo di lavoro con campioni materici e disegno architettonico",
       "width": 1717,
       "height": 916,
+      "status": "temporary"
+    },
+    {
+      "id": "brand-social-preview",
+      "path": "/images/brand/adriana-napolitano-social-preview.webp",
+      "kind": "social-preview",
+      "source": {
+        "type": "derived-from-ai-generated",
+        "file": "architectural-materials-hero-ai.webp",
+        "date": "2026-07-31"
+      },
+      "credit": "Ritaglio social derivato da immagine generata con AI per uso dimostrativo",
+      "alt": "Tavolo di progetto con disegno architettonico, materiali e spazio storico",
+      "width": 1200,
+      "height": 630,
       "status": "temporary"
     },
     {

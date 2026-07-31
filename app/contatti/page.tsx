@@ -4,14 +4,16 @@ import Link from "next/link";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { contactContent } from "@/content/contact";
 import { siteContent } from "@/content/site";
+import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Richiedi una prima consulenza",
   description:
     "Racconta il tuo immobile, la località, le esigenze e la fase del progetto per richiedere una prima valutazione.",
-};
+  path: "/contatti/",
+});
 
 export default function ContattiPage() {
   const { hero, preparation, form, nextSteps, directContact } = contactContent;

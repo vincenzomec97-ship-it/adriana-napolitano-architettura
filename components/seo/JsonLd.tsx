@@ -1,0 +1,18 @@
+type JsonLdProps = Readonly<{
+  data: Record<string, unknown> | readonly Record<string, unknown>[] | null;
+}>;
+
+export function JsonLd({ data }: JsonLdProps) {
+  if (!data) {
+    return null;
+  }
+
+  const serialized = JSON.stringify(data).replace(/</g, "\\u003c");
+
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: serialized }}
+    />
+  );
+}

@@ -3,10 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
+import { JsonLd } from "@/components/seo/JsonLd";
 import {
   caseStudySlugs,
   getCaseStudy,
 } from "@/content/case-studies";
+import { createPageMetadata } from "@/lib/seo";
+import { createBreadcrumbStructuredData } from "@/lib/structured-data";
 
 import styles from "./page.module.css";
 
@@ -28,10 +31,17 @@ export async function generateMetadata({
     return {};
   }
 
-  return {
+  return createPageMetadata({
     title: project.metadata.title,
     description: project.metadata.description,
-  };
+    path: `/progetti/${project.slug}/`,
+    image: {
+      path: project.hero.image.src,
+      width: project.hero.image.width,
+      height: project.hero.image.height,
+      alt: project.hero.image.alt,
+    },
+  });
 }
 
 export const dynamicParams = false;
@@ -44,6 +54,15 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
     notFound();
   }
 
+  const breadcrumbData = createBreadcrumbStructuredData([
+    { name: "Home", path: "/" },
+    { name: "Progetti", path: "/progetti/" },
+    {
+      name: project.hero.title,
+      path: `/progetti/${project.slug}/`,
+    },
+  ]);
+
   return (
     <main
       className={`${styles.caseStudy} ${
@@ -51,6 +70,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       }`}
       id="main-content"
     >
+      <JsonLd data={breadcrumbData} />
       <nav className={styles.breadcrumb} aria-label="Percorso">
         <Link href="/progetti" prefetch={false}>
           Progetti

@@ -61,6 +61,7 @@
 | ADR-053 | 404 editoriale con tre percorsi di recupero | Pagina standard, redirect automatico | Mantiene tono del brand e aiuta l’utente a riprendere il percorso | Status 404 preservato e pagina esclusa dall’indice | Approvata tecnicamente |
 | ADR-054 | Una scena Three.js procedurale nella hero | Immagine statica, movimento editoriale | Prima interpretazione del riferimento Oryzo.ai | Rimossa dopo la revisione visiva perché estranea al carattere dello studio | Superata |
 | ADR-055 | Apertura a sipario, fondo materico, reveal nel viewport e hover fotografici con API native | Three.js, GSAP, Motion, sito statico | Traduce il riferimento in ritmo e stratificazione, mantiene l’immagine preferita e riduce il JavaScript | Nessuna dipendenza motion; contenuti e percorsi invariati | Approvata dall’utente |
+| ADR-056 | SEO attivata soltanto con URL pubblico valido; identità descritta come `Person`, non come attività locale | Canonical verso localhost, dominio inventato, `ProfessionalService` | Evita indicizzazione accidentale e dati strutturati non verificabili; il tipo generico `ProfessionalService` è deprecato | Variabile di ambiente obbligatoria al deploy; sitemap, robots, social metadata e JSON-LD diventano coerenti con il dominio reale | Approvata tecnicamente |
 
 ## Decisioni da prendere durante lo sviluppo
 

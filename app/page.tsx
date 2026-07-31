@@ -3,15 +3,19 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { ScrollRevealController } from "@/components/motion/ScrollRevealController";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { homeContent } from "@/content/home";
+import { createPageMetadata } from "@/lib/seo";
+import { createHomeStructuredData } from "@/lib/structured-data";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
-  title: "Architettura e restauro a Milano",
+export const metadata: Metadata = createPageMetadata({
+  title: "Architettura e restauro a Milano | Adriana Napolitano",
   description:
     "Architettura, restauro e ristrutturazione di immobili con una storia. Scopri progetti, metodo e come richiedere una prima valutazione.",
-};
+  path: "/",
+});
 
 export default function Home() {
   const {
@@ -28,6 +32,7 @@ export default function Home() {
 
   return (
     <main className={styles.home} id="main-content">
+      <JsonLd data={createHomeStructuredData()} />
       <ScrollRevealController />
 
       <div className={styles.introCurtain} aria-hidden="true">

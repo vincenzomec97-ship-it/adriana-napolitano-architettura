@@ -2,15 +2,19 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
+import { JsonLd } from "@/components/seo/JsonLd";
 import { studioContent } from "@/content/studio";
+import { createPageMetadata } from "@/lib/seo";
+import { createProfileStructuredData } from "@/lib/structured-data";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "Profilo, formazione e collaborazioni",
   description:
     "Conosci formazione, sensibilità progettuale ed esperienze di Adriana Napolitano, architetta con base a Milano.",
-};
+  path: "/studio/",
+});
 
 export default function StudioPage() {
   const {
@@ -25,6 +29,7 @@ export default function StudioPage() {
 
   return (
     <main className={styles.studio} id="main-content">
+      <JsonLd data={createProfileStructuredData()} />
       <section className={styles.hero} aria-labelledby="studio-title">
         <div className={styles.heroCopy}>
           <p className={styles.eyebrow}>{hero.eyebrow}</p>

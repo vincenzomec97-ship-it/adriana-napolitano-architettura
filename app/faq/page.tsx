@@ -2,14 +2,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { faqContent } from "@/content/faq";
+import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = createPageMetadata({
   title: "FAQ | Restauro, ristrutturazione e primo contatto",
   description:
     "Risposte su servizi, territorio, primo contatto, costi, tempi e progetti accademici di Adriana Napolitano.",
-};
+  path: "/faq/",
+});
 
 export default function FaqPage() {
   const { hero, groups, finalCta } = faqContent;
