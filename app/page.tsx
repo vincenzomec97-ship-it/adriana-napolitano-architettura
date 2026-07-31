@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
+import { ArchitecturalHeroScene } from "@/components/motion/ArchitecturalHeroScene";
 import { homeContent } from "@/content/home";
 
 import styles from "./page.module.css";
@@ -50,17 +51,9 @@ export default function Home() {
           </div>
         </div>
 
-        <figure className={styles.heroVisual}>
-          <Image
-            src={hero.image.src}
-            alt={hero.image.alt}
-            width={hero.image.width}
-            height={hero.image.height}
-            preload
-            sizes="(max-width: 767px) 100vw, 56vw"
-          />
-          <figcaption>Immagine atmosferica AI temporanea</figcaption>
-        </figure>
+        <div className={styles.heroVisual}>
+          <ArchitecturalHeroScene fallback={hero.image} />
+        </div>
       </section>
 
       <section

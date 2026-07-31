@@ -59,6 +59,7 @@
 | ADR-051 | Guida disponibile senza e-mail nella demo | Finto gate, newsletter immediata, solo articolo | Offre valore senza trattamento prematuro di dati | Pagina indicizzabile, PDF diretto ed evento anonimo di download | Approvata tecnicamente |
 | ADR-052 | PDF generato dalla stessa fonte JSON della pagina | Documento manuale separato, solo pagina web | Riduce divergenze e rende l’aggiornamento riproducibile | Script ReportLab, verifica Poppler, pagina web primaria per accessibilità | Approvata tecnicamente |
 | ADR-053 | 404 editoriale con tre percorsi di recupero | Pagina standard, redirect automatico | Mantiene tono del brand e aiuta l’utente a riprendere il percorso | Status 404 preservato e pagina esclusa dall’indice | Approvata tecnicamente |
+| ADR-054 | Una scena Three.js procedurale nella hero, ispirata all’impatto di Oryzo.ai ma originale | Immagine statica, video, React Three Fiber, copia del riferimento | Trasforma rilievo, portale e materia nel gesto memorabile del sito con una sola dipendenza | Canvas decorativo, fallback statico, DPR limitato e rendering sospeso fuori vista | Approvata dall’utente |
 
 ## Decisioni da prendere durante lo sviluppo
 
@@ -135,6 +136,10 @@ Pagina dei risultati di un motore di ricerca.
 
 **Time trap**
 Controllo anti-spam basato sul tempo anormalmente breve di compilazione.
+
+**Three.js**
+Libreria JavaScript usata per costruire e renderizzare la scena tridimensionale
+procedurale della Home tramite WebGL.
 
 **User flow**
 Percorso seguito dall’utente per raggiungere un obiettivo.

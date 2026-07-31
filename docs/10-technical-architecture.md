@@ -136,6 +136,26 @@ per renderizzare tutte le pagine e `pdfplumber` per controllare il testo. La
 pagina web resta la versione accessibile primaria perché il PDF generato non è
 un documento PDF/UA taggato.
 
+## Scena tridimensionale della Home
+
+`components/motion/ArchitecturalHeroScene.tsx` è l’unica isola client dedicata
+al 3D. Il componente importa Three.js dinamicamente dopo l’hydration e costruisce
+un portale con geometrie procedurali, senza GLTF, texture o chiamate esterne.
+
+Il renderer:
+
+- usa un solo canvas trasparente;
+- limita il pixel ratio a 1,75 su desktop e 1,25 sugli schermi compatti;
+- aggiorna dimensioni e camera tramite `ResizeObserver`;
+- sospende il ciclo con `IntersectionObserver` quando è fuori vista;
+- rilascia geometrie, materiali, renderer e listener allo smontaggio;
+- evita l’inizializzazione sui dispositivi con due core logici o meno;
+- non viene inizializzato con `prefers-reduced-motion: reduce`;
+- lascia visibile l’immagine statica se WebGL o JavaScript non sono disponibili.
+
+Three.js è l’unica dipendenza di produzione introdotta per le animazioni. I
+tipi `@types/three` sono presenti soltanto nello sviluppo.
+
 ## Hosting
 
 ### Raccomandato — Netlify Free
@@ -168,7 +188,7 @@ Vercel Hobby non è raccomandato per il sito professionale reale se le condizion
 
 ## Controlli prima del setup
 
-- Versioni correnti di Node, Next.js, React, Motion e strumenti.
+- Versioni correnti di Node, Next.js, React, Three.js e strumenti.
 - Compatibilità Netlify/Next.
 - Strategia immagini.
 - Strategia form.

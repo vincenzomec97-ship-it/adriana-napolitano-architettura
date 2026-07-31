@@ -111,13 +111,15 @@
 
 ## Animazioni
 
-- [ ] Nessun contenuto bloccato.
-- [ ] Nessun layout shift.
-- [ ] Nessun effetto eccessivo su mobile.
+- [x] Nessun contenuto bloccato nella hero Three.js.
+- [x] Spazio del canvas riservato senza layout shift osservato.
+- [x] Inquadratura Three.js adattata a 390 x 844 px.
 - [ ] Modalità reduced motion.
-- [ ] Hover equivalente a focus/touch.
+- [x] Interazione al puntatore non contiene informazioni esclusive.
 - [ ] Transizioni pagina con back/forward.
 - [ ] Performance su dispositivo medio.
+- [x] Rendering sospeso fuori viewport nel componente.
+- [x] Fallback statico presente senza WebGL o JavaScript.
 
 ## SEO
 
@@ -144,7 +146,7 @@
 - [ ] Lazy loading.
 - [ ] Font ottimizzati.
 - [ ] JavaScript non necessario rimosso.
-- [ ] Nessun errore console.
+- [x] Nessun errore console sulla Home con scena Three.js.
 - [ ] Nessuna richiesta fallita.
 - [ ] Lighthouse registrato per pagine campione.
 - [ ] Core Web Vitals documentati in ambiente reale quando disponibile.

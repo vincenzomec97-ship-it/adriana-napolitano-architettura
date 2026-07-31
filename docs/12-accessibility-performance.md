@@ -76,6 +76,10 @@ L’accessibilità completa non può essere garantita da un singolo punteggio au
 - Autoplay evitato.
 - Parallax e movimenti ampi disattivati in modalità ridotta.
 - Transizioni brevi e non lampeggianti.
+- Il canvas Three.js è decorativo e nascosto alle tecnologie assistive.
+- Titolo, descrizione, CTA e didascalia della hero restano contenuti HTML.
+- La scena non intercetta tastiera, focus o scorrimento verticale.
+- Con movimento ridotto Three.js non viene inizializzato e resta l’immagine.
 
 ## Budget di performance iniziale
 
@@ -89,6 +93,17 @@ I valori sono obiettivi da verificare sul sito reale:
 | Layout shift | Nessuna immagine o font senza spazio riservato |
 | Third-party | Nessuno strumento non indispensabile al lancio |
 | Animazioni | Transform/opacity, SVG semplificati |
+
+### Budget specifico Three.js
+
+- una sola scena e un solo canvas;
+- nessun modello, texture, video o post-processing esterno;
+- geometrie procedurali semplici;
+- densità massima 1,75 DPR desktop e 1,25 DPR compatto;
+- fallback statico sui dispositivi con due core logici o meno;
+- rendering sospeso fuori viewport;
+- eliminazione delle risorse WebGL allo smontaggio;
+- immagine statica come fallback resiliente.
 
 ## Core Web Vitals
 

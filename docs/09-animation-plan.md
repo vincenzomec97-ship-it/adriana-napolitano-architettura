@@ -16,15 +16,52 @@ Rendere memorabile il rapporto tra disegno, materia e trasformazione, senza rall
 ## Tecnologia proposta
 
 - CSS per hover, focus, transizioni semplici e stati.
-- Motion per React per scroll, SVG, layout e transizioni più articolate.
+- Three.js per un solo momento tridimensionale distintivo nella Home.
 - Nessun GSAP nella prima versione.
-- Nessun Three.js.
+- Nessuna seconda libreria JavaScript per il motion.
 
-Questa soluzione riduce dipendenze e copre il linguaggio visivo richiesto.
+La scena Three.js è stata approvata dall’utente dopo il confronto con Oryzo.ai.
+Il riferimento viene interpretato, non copiato: l’oggetto-prodotto diventa un
+portale architettonico procedurale legato a rilievo, materia e restauro.
 
-## Prima applicazione sulla Home
+## Scena Three.js della Home
 
-La Home usa soltanto CSS per il primo livello di motion:
+### Concetto
+
+“Portale in trasformazione” è una maquette composta da piedritti, arco,
+chiave, basamento, griglia e linea di quota. Tutte le geometrie sono generate
+nel codice: non vengono usati modelli esterni o asset del sito di riferimento.
+
+### Sequenza
+
+- i componenti del portale convergono nella posizione finale all’ingresso;
+- il puntatore produce una rotazione contenuta, senza cambiare la funzione dei
+  controlli;
+- lo scroll modifica leggermente orientamento e altezza della maquette;
+- l’oggetto mantiene un movimento ambiente quasi impercettibile;
+- fuori dal viewport il ciclo di rendering viene sospeso.
+
+### Versioni adattive
+
+- desktop: scena completa, densità massima limitata a 1,75 DPR;
+- schermi compatti: inquadratura più ampia e densità massima 1,25 DPR;
+- dispositivi con due core logici o meno: immagine statica;
+- movimento ridotto: nessuna inizializzazione Three.js e immagine statica;
+- WebGL assente o errore di inizializzazione: immagine statica;
+- JavaScript disattivato: immagine e contenuti HTML restano disponibili.
+
+### Scelta tecnica
+
+Viene usato direttamente `three`, caricato dinamicamente nel componente client.
+React Three Fiber, GSAP, post-processing, texture esterne e modelli GLTF non
+sono necessari per questa scena. La scelta limita dipendenze e richieste di
+rete, rende esplicita la gestione del renderer e facilita il controllo delle
+risorse.
+
+## Applicazione sulla Home
+
+La Home combina CSS per il movimento editoriale e Three.js soltanto nella
+scena tridimensionale principale:
 
 - ingresso coordinato di testo e immagine nella prima schermata, per chiarire la
   gerarchia iniziale;
@@ -36,9 +73,8 @@ La Home usa soltanto CSS per il primo livello di motion:
 - contenuto sempre visibile nei browser senza supporto;
 - disattivazione automatica con `prefers-reduced-motion`.
 
-Motion per React non viene ancora installato. Sarà valutato nel blocco dedicato
-alle animazioni avanzate, quando esisteranno interazioni che CSS non può
-risolvere in modo semplice e robusto.
+Motion per React non viene installato: le interazioni approvate sono coperte da
+CSS e Three.js senza aggiungere una seconda libreria di animazione.
 
 ## Applicazione su Studio e Metodo
 
@@ -139,13 +175,16 @@ Brevi dissolvenze o maschere coerenti. Non devono interferire con back/forward, 
 - Scroll hijacking.
 - Testi continuamente in movimento.
 - Caricamenti artificiali.
-- Effetti 3D decorativi.
+- Altri effetti 3D puramente decorativi oltre alla scena approvata.
 - Più animazioni concorrenti nella stessa schermata.
 - Parallax forte su mobile.
 
 ## Budget tecnico
 
 - Caricamento differito delle funzioni non essenziali.
+- Un solo canvas e nessun asset 3D scaricato.
+- Rendering sospeso quando la scena esce dal viewport.
+- DPR limitato per evitare di moltiplicare inutilmente i pixel su mobile.
 - SVG semplificati.
 - Nessun video pesante nella prima schermata.
 - Animazioni basate su transform e opacity quando possibile.

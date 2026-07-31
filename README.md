@@ -9,10 +9,9 @@ come non realizzati, con ruoli e crediti.
 
 ## Stato
 
-Setup tecnico, fondamenta visive, struttura globale e principali pagine
-editoriali completati. Il modulo di contatto è disponibile in modalità
-dimostrativa; le fasi successive completeranno pagine legali, SEO tecnica,
-animazioni avanzate e controlli finali.
+Setup tecnico, pagine editoriali, modulo dimostrativo, pagine legali, guida PDF
+e scena Three.js della Home completati. Le fasi successive completeranno SEO
+tecnica, analytics, controlli finali e pubblicazione.
 
 ## Stack
 
@@ -20,6 +19,7 @@ animazioni avanzate e controlli finali.
 - React 19
 - TypeScript
 - CSS Modules e CSS custom
+- Three.js per la scena tridimensionale della Home
 - Generazione statica
 
 Tailwind, CMS, analytics e servizi esterni non sono presenti nella prima base.
@@ -111,7 +111,7 @@ documentazione della piattaforma.
 
 ## Stato sicurezza dipendenze
 
-Verifica del 30 luglio 2026:
+Verifica aggiornata al 31 luglio 2026:
 
 - `npm audit --omit=dev`: 0 vulnerabilità nelle dipendenze di produzione;
 - PostCSS e Sharp sono fissati tramite `overrides` alle release correttive;
