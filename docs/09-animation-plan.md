@@ -22,6 +22,24 @@ Rendere memorabile il rapporto tra disegno, materia e trasformazione, senza rall
 
 Questa soluzione riduce dipendenze e copre il linguaggio visivo richiesto.
 
+## Prima applicazione sulla Home
+
+La Home usa soltanto CSS per il primo livello di motion:
+
+- ingresso coordinato di testo e immagine nella prima schermata, per chiarire la
+  gerarchia iniziale;
+- reveal leggero delle sezioni tramite scroll-driven animation, solo nei browser
+  che la supportano;
+- cambi di scala e linee in hover per indicare che servizi e progetti sono
+  interattivi;
+- animazioni limitate a `transform` e `opacity`;
+- contenuto sempre visibile nei browser senza supporto;
+- disattivazione automatica con `prefers-reduced-motion`.
+
+Motion per React non viene ancora installato. Sarà valutato nel blocco dedicato
+alle animazioni avanzate, quando esisteranno interazioni che CSS non può
+risolvere in modo semplice e robusto.
+
 ## Sistema di motion
 
 | Tipo | Uso | Durata indicativa | Riduzione movimento |

@@ -78,7 +78,7 @@ Ogni pagina avrà:
 
 | Pagina | Title indicativo | Meta description indicativa |
 |---|---|---|
-| Home | Adriana Napolitano — Architettura e restauro a Milano | Architettura, restauro e ristrutturazione di immobili con una storia. Scopri progetti, metodo e come richiedere una prima valutazione. |
+| Home | Architettura e restauro a Milano \| Adriana Napolitano | Architettura, restauro e ristrutturazione di immobili con una storia. Scopri progetti, metodo e come richiedere una prima valutazione. |
 | Studio | Adriana Napolitano, architetta — Profilo e metodo | Conosci formazione, sensibilità progettuale ed esperienze di Adriana Napolitano, architetta con base a Milano. |
 | Servizi | Restauro e ristrutturazione — Servizi di architettura | Restauro, valorizzazione, ristrutturazione e consulenza preliminare per immobili esistenti e residenze importanti. |
 | Progetti | Progetti di architettura e restauro — Adriana Napolitano | Una selezione trasparente di progetti accademici su restauro, riqualificazione e trasformazione dell’esistente. |

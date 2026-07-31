@@ -31,6 +31,26 @@ Il sito non deve limitarsi a parlare di Adriana. Ogni pagina deve aiutare il pot
 9. FAQ essenziali.
 10. Invito finale alla consulenza.
 
+## Implementazione della Home
+
+La Home traduce la struttura approvata in un percorso progressivo:
+
+1. chiarisce immediatamente specializzazione, territorio e azione primaria;
+2. spiega l’approccio con un manifesto breve;
+3. presenta i tre servizi come possibili punti di ingresso;
+4. usa Castelpoto come progetto principale per il target degli immobili storici;
+5. mostra gli altri progetti con stato accademico sempre visibile;
+6. riduce l’incertezza attraverso metodo, profilo, guida e FAQ;
+7. affida al footer globale l’invito finale “Parliamone”.
+
+Il titolo principale “La storia da abitare.” è più breve del payoff e
+mantiene la prima schermata leggibile anche con una fotografia ampia. Il payoff
+completo resta un elemento stabile del brand e compare nel footer.
+
+I contenuti della pagina sono versionati in `content/home/it.ts`. La separazione
+dal componente prepara una futura traduzione inglese senza pubblicare una
+versione incompleta.
+
 ## Case study
 
 ### 1. Palazzo Ducale di Castelpoto

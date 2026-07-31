@@ -1,158 +1,315 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
+
+import { homeContent } from "@/content/home";
 
 import styles from "./page.module.css";
 
+export const metadata: Metadata = {
+  title: "Architettura e restauro a Milano",
+  description:
+    "Architettura, restauro e ristrutturazione di immobili con una storia. Scopri progetti, metodo e come richiedere una prima valutazione.",
+};
+
 export default function Home() {
+  const {
+    hero,
+    manifesto,
+    services,
+    featuredProject,
+    projects,
+    method,
+    profile,
+    guide,
+    faq,
+  } = homeContent;
+
   return (
-    <main className={styles.foundation} id="main-content">
-      <section className={styles.intro} aria-labelledby="foundation-title">
-        <div className={styles.introCopy}>
-          <p className={styles.kicker}>Fondazioni visive</p>
-          <p className={styles.wordmark}>Adriana Napolitano</p>
-          <h1 id="foundation-title">Memoria e nuovi usi.</h1>
-          <p className={styles.lead}>
-            Una direzione editoriale e materica per raccontare immobili che
-            hanno già una storia.
-          </p>
+    <main className={styles.home} id="main-content">
+      <section className={styles.hero} aria-labelledby="home-title">
+        <div className={styles.heroCopy}>
+          <p className={styles.eyebrow}>{hero.eyebrow}</p>
+          <h1 id="home-title">{hero.title}</h1>
+          <p className={styles.heroDescription}>{hero.description}</p>
+          <div className={styles.heroActions}>
+            <Link
+              className={styles.primaryButton}
+              href={hero.primaryCta.href}
+              prefetch={false}
+            >
+              {hero.primaryCta.label}
+            </Link>
+            <Link
+              className={styles.textLink}
+              href={hero.secondaryCta.href}
+              prefetch={false}
+            >
+              {hero.secondaryCta.label}
+            </Link>
+          </div>
         </div>
 
         <figure className={styles.heroVisual}>
           <Image
-            src="/images/brand/architectural-materials-hero-ai.webp"
-            alt="Tavolo di lavoro con campioni materici e disegno architettonico"
-            width={1717}
-            height={916}
-            priority
+            src={hero.image.src}
+            alt={hero.image.alt}
+            width={hero.image.width}
+            height={hero.image.height}
+            preload
             sizes="(max-width: 767px) 100vw, 56vw"
           />
-          <figcaption>
-            Immagine atmosferica generata con AI, prevista come contenuto
-            temporaneo.
-          </figcaption>
+          <figcaption>Immagine atmosferica AI temporanea</figcaption>
         </figure>
       </section>
 
-      <section className={styles.paletteSection} aria-labelledby="palette-title">
-        <div className={styles.sectionIntro}>
-          <h2 id="palette-title">Palette</h2>
-          <p>
-            Il lilla nasce dal curriculum. Il blu notte dà struttura, mentre il
-            fondo freddo evita il beige prevedibile del settore.
-          </p>
-        </div>
-        <div className={styles.swatches} aria-label="Colori del brand">
-          <div className={`${styles.swatch} ${styles.navy}`}>
-            <span>Blu notte</span>
-            <code>#0F1923</code>
-          </div>
-          <div className={`${styles.swatch} ${styles.lilac}`}>
-            <span>Lilla</span>
-            <code>#E2C2F2</code>
-          </div>
-          <div className={`${styles.swatch} ${styles.mist}`}>
-            <span>Nebbia</span>
-            <code>#F4F3F6</code>
-          </div>
-          <div className={`${styles.swatch} ${styles.graphite}`}>
-            <span>Grafite</span>
-            <code>#4D5259</code>
-          </div>
+      <section
+        className={`${styles.manifesto} ${styles.reveal}`}
+        aria-labelledby="manifesto-title"
+      >
+        <h2 id="manifesto-title">{manifesto.title}</h2>
+        <div className={styles.manifestoCopy}>
+          {manifesto.body.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
         </div>
       </section>
 
-      <section className={styles.typeSection} aria-labelledby="type-title">
-        <div>
-          <h2 id="type-title">Tipografia</h2>
-          <p className={styles.typeNote}>
-            Newsreader porta il ritmo editoriale. Figtree mantiene chiari menu,
-            testi, dati e moduli.
-          </p>
+      <section
+        className={`${styles.services} ${styles.reveal}`}
+        id="servizi"
+        aria-labelledby="services-title"
+      >
+        <div className={styles.servicesIntro}>
+          <h2 id="services-title">{services.title}</h2>
+          <p>{services.introduction}</p>
         </div>
-        <blockquote>
-          Nuovi usi per luoghi che hanno già una storia.
-        </blockquote>
-        <div className={styles.typeSample}>
-          <p className={styles.sampleLabel}>Figtree</p>
-          <p>
-            Ogni edificio porta con sé vincoli, possibilità e tracce da
-            comprendere. Il progetto parte dall’ascolto del luogo e delle
-            persone.
-          </p>
-        </div>
-      </section>
 
-      <section className={styles.imagerySection} aria-labelledby="imagery-title">
-        <div className={styles.sectionIntro}>
-          <h2 id="imagery-title">Materia, persona, progetto</h2>
-          <p>
-            Tre registri visivi distinti aiutano il sito a essere professionale
-            senza perdere vicinanza.
-          </p>
-        </div>
-        <div className={styles.imageComposition}>
-          <figure className={styles.materialImage}>
+        <div className={styles.servicesLayout}>
+          <figure className={styles.servicesVisual}>
             <Image
-              src="/images/brand/restoration-material-study-ai.webp"
-              alt="Stratigrafia muraria accostata a un disegno di dettaglio"
-              width={1536}
-              height={1024}
-              sizes="(max-width: 767px) 100vw, 46vw"
+              src={services.image.src}
+              alt={services.image.alt}
+              width={services.image.width}
+              height={services.image.height}
+              sizes="(max-width: 767px) 100vw, 42vw"
             />
-            <figcaption>Materia, immagine AI temporanea</figcaption>
+            <figcaption>{services.image.caption}</figcaption>
           </figure>
-          <figure className={styles.portraitImage}>
+
+          <div className={styles.serviceList}>
+            {services.items.map((service) => (
+              <Link
+                className={styles.serviceItem}
+                href={service.href}
+                key={service.title}
+                prefetch={false}
+              >
+                <span className={styles.serviceTitle}>{service.title}</span>
+                <span className={styles.serviceDescription}>
+                  {service.description}
+                </span>
+                <span className={styles.serviceAction} aria-hidden="true">
+                  Approfondisci
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section
+        className={`${styles.featuredProject} ${styles.reveal}`}
+        id="progetto-in-evidenza"
+        aria-labelledby="featured-title"
+      >
+        <div className={styles.featuredCopy}>
+          <p className={styles.projectStatus}>{featuredProject.status}</p>
+          <h2 id="featured-title">{featuredProject.title}</h2>
+          <p className={styles.projectPlace}>{featuredProject.place}</p>
+          <p className={styles.featuredDescription}>
+            {featuredProject.description}
+          </p>
+          <Link
+            className={styles.textLink}
+            href={featuredProject.href}
+            prefetch={false}
+          >
+            Esplora il progetto
+          </Link>
+        </div>
+
+        <div className={styles.featuredImages}>
+          <figure className={styles.featuredMainImage}>
             <Image
-              src="/images/profile/adriana-napolitano-portrait-centered.webp"
-              alt="Ritratto professionale di Adriana Napolitano"
-              width={1023}
-              height={1537}
-              sizes="(max-width: 767px) 78vw, 25vw"
+              src={featuredProject.image.src}
+              alt={featuredProject.image.alt}
+              width={featuredProject.image.width}
+              height={featuredProject.image.height}
+              sizes="(max-width: 767px) 100vw, 58vw"
             />
-            <figcaption>Adriana Napolitano</figcaption>
           </figure>
-          <figure className={styles.projectImage}>
+          <figure className={styles.featuredSupportingImage}>
             <Image
-              src="/images/projects/castelpoto/castelpoto-overview.webp"
-              alt="Vista del progetto accademico per il Palazzo Ducale di Castelpoto"
-              width={1800}
-              height={1800}
-              sizes="(max-width: 767px) 100vw, 40vw"
+              src={featuredProject.supportingImage.src}
+              alt={featuredProject.supportingImage.alt}
+              width={featuredProject.supportingImage.width}
+              height={featuredProject.supportingImage.height}
+              sizes="(max-width: 767px) 72vw, 24vw"
             />
-            <figcaption>
-              Palazzo Ducale di Castelpoto, progetto accademico non realizzato
-            </figcaption>
           </figure>
         </div>
       </section>
 
-      <section className={styles.rules} aria-labelledby="rules-title">
-        <h2 id="rules-title">Regole di composizione</h2>
-        <div className={styles.ruleGrid}>
-          <article>
-            <h3>Griglia</h3>
-            <p>4 colonne su mobile, 8 su tablet e 12 su desktop.</p>
-          </article>
-          <article>
-            <h3>Forma</h3>
-            <p>Spigoli netti e gerarchie costruite con spazio, non con card.</p>
-          </article>
-          <article>
-            <h3>Movimento</h3>
-            <p>Reveal, linee e maschere solo quando aiutano la narrazione.</p>
-          </article>
-          <article>
-            <h3>Accessibilità</h3>
-            <p>Contrasto AA, focus visibile e movimento ridotto.</p>
-          </article>
+      <section
+        className={`${styles.projects} ${styles.reveal}`}
+        id="progetti"
+        aria-labelledby="projects-title"
+      >
+        <div className={styles.projectsIntro}>
+          <h2 id="projects-title">{projects.title}</h2>
+          <p>{projects.introduction}</p>
+        </div>
+
+        <div className={styles.projectGrid}>
+          {projects.items.map((project, index) => (
+            <article
+              className={`${styles.projectCard} ${styles[`projectCard${index + 1}`]}`}
+              key={project.title}
+            >
+              <Link href={project.href} prefetch={false}>
+                <figure>
+                  <Image
+                    src={project.image.src}
+                    alt={project.image.alt}
+                    width={project.image.width}
+                    height={project.image.height}
+                    sizes="(max-width: 767px) 100vw, 50vw"
+                  />
+                </figure>
+                <div className={styles.projectCardCopy}>
+                  <h3>{project.title}</h3>
+                  <p>{project.place}</p>
+                  <p>{project.status}</p>
+                </div>
+              </Link>
+            </article>
+          ))}
+        </div>
+
+        <Link
+          className={`${styles.textLink} ${styles.projectsCta}`}
+          href={projects.cta.href}
+          prefetch={false}
+        >
+          {projects.cta.label}
+        </Link>
+      </section>
+
+      <section
+        className={`${styles.method} ${styles.reveal}`}
+        id="metodo"
+        aria-labelledby="method-title"
+      >
+        <div className={styles.methodIntro}>
+          <h2 id="method-title">{method.title}</h2>
+          <p>{method.introduction}</p>
+          <Link
+            className={styles.textLink}
+            href={method.cta.href}
+            prefetch={false}
+          >
+            {method.cta.label}
+          </Link>
+        </div>
+
+        <ol className={styles.methodSteps}>
+          {method.steps.map((step) => (
+            <li key={step.title}>
+              <h3>{step.title}</h3>
+              <p>{step.description}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section
+        className={`${styles.profile} ${styles.reveal}`}
+        id="studio"
+        aria-labelledby="profile-title"
+      >
+        <figure className={styles.profileVisual}>
+          <Image
+            src={profile.image.src}
+            alt={profile.image.alt}
+            width={profile.image.width}
+            height={profile.image.height}
+            sizes="(max-width: 767px) 84vw, 34vw"
+          />
+        </figure>
+
+        <div className={styles.profileCopy}>
+          <h2 id="profile-title">{profile.title}</h2>
+          {profile.body.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+          <Link
+            className={styles.textLink}
+            href={profile.cta.href}
+            prefetch={false}
+          >
+            {profile.cta.label}
+          </Link>
         </div>
       </section>
 
-      <aside className={styles.previewNote}>
-        <p>
-          Questa tavola serve a verificare la direzione visiva. Non è ancora la
-          Home definitiva.
-        </p>
-      </aside>
+      <section
+        className={`${styles.guide} ${styles.reveal}`}
+        id="guida"
+        aria-labelledby="guide-title"
+      >
+        <div className={styles.guideTitle}>
+          <p>Guida gratuita</p>
+          <h2 id="guide-title">{guide.title}</h2>
+        </div>
+        <div className={styles.guideCopy}>
+          <p>{guide.description}</p>
+          <p className={styles.guideNote}>{guide.note}</p>
+          <Link
+            className={styles.secondaryButton}
+            href={guide.cta.href}
+            prefetch={false}
+          >
+            {guide.cta.label}
+          </Link>
+        </div>
+      </section>
+
+      <section
+        className={`${styles.faq} ${styles.reveal}`}
+        id="faq-home"
+        aria-labelledby="faq-title"
+      >
+        <div className={styles.faqIntro}>
+          <h2 id="faq-title">{faq.title}</h2>
+          <Link
+            className={styles.textLink}
+            href={faq.cta.href}
+            prefetch={false}
+          >
+            {faq.cta.label}
+          </Link>
+        </div>
+
+        <div className={styles.faqList}>
+          {faq.items.map((item) => (
+            <details key={item.question}>
+              <summary>{item.question}</summary>
+              <p>{item.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
     </main>
   );
 }

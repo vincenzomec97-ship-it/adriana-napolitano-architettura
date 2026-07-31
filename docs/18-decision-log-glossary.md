@@ -32,6 +32,9 @@
 | ADR-026 | Navigazione breve con cinque voci e CTA unica “Parliamone” | Mega menu, FAQ nel menu principale, più CTA di contatto | Riduce il carico cognitivo e mantiene chiaro il percorso di conversione | FAQ e pagine legali restano nel footer; menu mobile a pannello | Approvata tecnicamente |
 | ADR-027 | Ritratto centrato modificato con AI, originale conservato | Solo ritaglio CSS, sostituzione completa del ritratto | Elimina le braccia dall’inquadratura e migliora la centralità mantenendo la fonte disponibile | Nuovo WebP da 1023 x 1537 px e provenienza registrata | Approvata dall’utente |
 | ADR-028 | Prefetch disattivato nei link globali dell’export statico | Prefetch automatico, navigazione HTML tradizionale | Il browser test ha rilevato richieste RSC 404 su un server statico generico; le pagine sono leggere e la navigazione resta client-side | Console pulita e meno richieste speculative; possibile latenza minima al primo click | Approvata tecnicamente |
+| ADR-029 | Home editoriale in nove sezioni con CTA finale affidata al footer globale | Landing breve, Home enciclopedica, CTA finale duplicata | Rispetta la gerarchia chiarezza, pertinenza, prova, riduzione del rischio e azione | Percorso leggibile verso servizi, progetti, metodo, guida, FAQ e contatto | Approvata tecnicamente |
+| ADR-030 | Motion iniziale della Home realizzato con CSS nativo | Installare subito Motion, pagina statica | Gli effetti richiesti sono semplici e CSS evita una dipendenza prematura | Hero, reveal e hover accessibili; Motion resta disponibile per il blocco avanzato | Approvata tecnicamente |
+| ADR-031 | Titolo Home breve “La storia da abitare.” con payoff completo nel footer | Payoff completo come H1, titolo puramente descrittivo | Il titolo breve resta entro due righe e lascia visibili CTA e immagine nella prima schermata | Migliore gerarchia visiva senza cambiare il payoff del brand | Approvata tecnicamente |
 
 ## Decisioni da prendere durante lo sviluppo
 
