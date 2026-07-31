@@ -71,6 +71,8 @@ export default function MetodoPage() {
       <section
         className={`${styles.process} ${styles.reveal}`}
         aria-labelledby="process-title"
+        data-analytics-view="method_view"
+        data-analytics-id="method-process"
       >
         <div className={styles.processIntro}>
           <h2 id="process-title">{process.title}</h2>

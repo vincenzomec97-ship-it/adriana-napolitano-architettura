@@ -46,8 +46,12 @@ export default function FaqPage() {
               {group.title}
             </h2>
             <div className={styles.questions}>
-              {group.items.map((item) => (
-                <details key={item.question}>
+              {group.items.map((item, itemIndex) => (
+                <details
+                  data-analytics-event="faq_open"
+                  data-analytics-id={`faq-${groupIndex + 1}-${itemIndex + 1}`}
+                  key={item.question}
+                >
                   <summary>{item.question}</summary>
                   <div className={styles.answer}>
                     <p>{item.answer}</p>

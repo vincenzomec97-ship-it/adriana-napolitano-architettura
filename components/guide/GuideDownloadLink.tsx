@@ -1,5 +1,7 @@
 "use client";
 
+import { emitAnalyticsEvent } from "@/lib/analytics";
+
 import styles from "./GuideDownloadLink.module.css";
 
 type GuideDownloadLinkProps = Readonly<{
@@ -12,15 +14,11 @@ export function GuideDownloadLink({
   label,
 }: GuideDownloadLinkProps) {
   function registerDownload() {
-    window.dispatchEvent(
-      new CustomEvent("site:analytics", {
-        detail: {
-          event: "guide_download",
-          page: "guida-ristrutturazione-immobile-storico",
-          asset: "checklist-pdf",
-        },
-      }),
-    );
+    emitAnalyticsEvent("guide_download", {
+      page: "guida-ristrutturazione-immobile-storico",
+      asset: "checklist-pdf",
+      location: "guide-hero",
+    });
   }
 
   return (

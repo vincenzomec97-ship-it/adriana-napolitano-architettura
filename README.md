@@ -103,6 +103,21 @@ l’URL reale e ricostruire il sito.
 `GOOGLE_SITE_VERIFICATION` è facoltativa e serve soltanto se si sceglie la
 verifica HTML di Google Search Console. Non contiene una chiave privata.
 
+### Analytics e conversioni
+
+Il sito prepara eventi anonimi in una coda temporanea, ma non carica strumenti
+analytics e non invia dati a servizi esterni. Gli eventi possono essere
+ispezionati durante lo sviluppo impostando:
+
+```text
+NEXT_PUBLIC_ANALYTICS_DEBUG=true
+```
+
+La variabile deve restare vuota nella pubblicazione. Prima di collegare GA4,
+Plausible o un altro fornitore occorre verificare configurazione, privacy,
+cookie e consenso applicabile. Nome, e-mail, telefono, località, budget e
+messaggio del modulo non possono essere inviati agli analytics.
+
 ## Materiali privati
 
 CV, portfolio PDF, file InDesign, firma legale e sorgenti originali del cliente

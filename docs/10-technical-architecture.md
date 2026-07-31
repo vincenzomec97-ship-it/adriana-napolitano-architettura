@@ -122,6 +122,17 @@ obbligatorie quando viene scelto l’endpoint reale.
 - Validazione e sanitizzazione lato servizio.
 - Policy di sicurezza da valutare in base all’hosting.
 
+## Livello eventi analytics
+
+- Registro tipizzato e indipendente dal fornitore in `lib/analytics.ts`.
+- Coda esclusivamente in memoria, limitata a 100 eventi.
+- Nessun cookie, storage, endpoint o script esterno nella configurazione
+  corrente.
+- Eventi DOM `site:analytics` pronti per un adattatore futuro subordinato alle
+  verifiche su privacy e consenso.
+- Whitelist di parametri che esclude i dati personali del modulo.
+- Debug locale facoltativo tramite `NEXT_PUBLIC_ANALYTICS_DEBUG=true`.
+
 ## Generazione della guida PDF
 
 Il PDF pubblico viene prodotto con ReportLab dalla stessa fonte JSON usata

@@ -92,6 +92,19 @@
 - [x] Navigazione e compilazione da tastiera.
 - [x] Nessun dato personale negli eventi analytics.
 
+## Analytics locale
+
+- [x] Un solo `page_view` al caricamento.
+- [x] Apertura menu mobile.
+- [x] Apertura FAQ.
+- [x] Click telefono.
+- [x] Visualizzazione progetto con slug.
+- [x] Avvio modulo.
+- [x] Errore di validazione del modulo.
+- [x] Nessun cookie, storage o invio di rete.
+- [x] Modalità debug disattivata dopo il test.
+- [ ] Collegamento e consenso dello strumento reale, rinviati al lancio.
+
 ## Accessibilità
 
 - [ ] Skip link.

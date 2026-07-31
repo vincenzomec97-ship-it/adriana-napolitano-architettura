@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
 import { siteContent } from "@/content/site";
+import { emitAnalyticsEvent } from "@/lib/analytics";
 
 import styles from "./SiteHeader.module.css";
 
@@ -17,6 +18,16 @@ export function SiteHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+
+  function toggleMenu() {
+    setIsMenuOpen((open) => {
+      if (!open) {
+        emitAnalyticsEvent("menu_open", { location: "header" });
+      }
+
+      return !open;
+    });
+  }
 
   useEffect(() => {
     if (!isMenuOpen) {
@@ -141,7 +152,7 @@ export function SiteHeader() {
           ref={toggleRef}
           aria-controls="mobile-navigation"
           aria-expanded={isMenuOpen}
-          onClick={() => setIsMenuOpen((open) => !open)}
+          onClick={toggleMenu}
         >
           {isMenuOpen ? "Chiudi" : "Menu"}
         </button>

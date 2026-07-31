@@ -62,6 +62,7 @@
 | ADR-054 | Una scena Three.js procedurale nella hero | Immagine statica, movimento editoriale | Prima interpretazione del riferimento Oryzo.ai | Rimossa dopo la revisione visiva perché estranea al carattere dello studio | Superata |
 | ADR-055 | Apertura a sipario, fondo materico, reveal nel viewport e hover fotografici con API native | Three.js, GSAP, Motion, sito statico | Traduce il riferimento in ritmo e stratificazione, mantiene l’immagine preferita e riduce il JavaScript | Nessuna dipendenza motion; contenuti e percorsi invariati | Approvata dall’utente |
 | ADR-056 | SEO attivata soltanto con URL pubblico valido; identità descritta come `Person`, non come attività locale | Canonical verso localhost, dominio inventato, `ProfessionalService` | Evita indicizzazione accidentale e dati strutturati non verificabili; il tipo generico `ProfessionalService` è deprecato | Variabile di ambiente obbligatoria al deploy; sitemap, robots, social metadata e JSON-LD diventano coerenti con il dominio reale | Approvata tecnicamente |
+| ADR-057 | Livello eventi tipizzato, locale e indipendente dal fornitore | GA4 immediato, `dataLayer` globale, nessun evento | Consente di verificare funnel e conversioni senza cookie, credenziali o trasmissione di dati prematura | 17 eventi, whitelist parametri, coda volatile e adattatore futuro soggetto a consenso | Approvata tecnicamente |
 
 ## Decisioni da prendere durante lo sviluppo
 
@@ -120,6 +121,10 @@ Contenuto utile offerto in cambio di dati e consenso appropriato.
 
 **Metadata**
 Informazioni per motori e condivisioni social, come title e descrizione.
+
+**Event layer**
+Strato che assegna nomi e parametri stabili alle azioni utili prima di collegare
+uno specifico strumento analytics.
 
 **Motion**
 Sistema di animazioni e transizioni dell’interfaccia.

@@ -1,8 +1,12 @@
 # Piano analytics e conversioni
 
-## Stato iniziale
+## Stato attuale
 
-Il sito sarà predisposto per il tracciamento, ma nessun sistema analytics verrà attivato automaticamente. L’attivazione richiederà:
+Il sito dispone di un livello eventi locale e indipendente dal fornitore. Nessun
+sistema analytics esterno è attivo e nessun evento viene trasmesso, salvato in
+cookie o scritto nello storage del browser.
+
+L’attivazione di uno strumento reale richiederà:
 
 - scelta dello strumento;
 - configurazione della proprietà;
@@ -23,8 +27,9 @@ Il sito sarà predisposto per il tracciamento, ma nessun sistema analytics verr�
 
 | Evento | Azione utente | Pagina | Valore | Obiettivo | Strumento futuro | Verifica |
 |---|---|---|---|---|---|---|
+| `page_view` | Raggiunge una pagina | Tutte | Navigazione | Comprendere i percorsi | Analytics scelto | URL normalizzato senza query |
 | `menu_open` | Apre il menu mobile | Tutte | UX | Comprendere uso navigazione | Analytics scelto | Debug e dispositivo reale |
-| `project_view` | Apre un progetto | Progetti/Home | Interesse | Misurare prove più utili | Analytics scelto | URL e slug corretti |
+| `project_view` | Raggiunge il dettaglio di un progetto | Dettaglio progetto | Interesse | Misurare prove più utili | Analytics scelto | Evento dopo `page_view`, slug corretto |
 | `service_click` | Seleziona un servizio | Home/Progetti/Journal | Intento | Capire il bisogno | Analytics scelto | Nome servizio |
 | `method_view` | Raggiunge la parte chiave del metodo | Home/Metodo | Fiducia | Misurare approfondimento | Analytics scelto | Trigger una volta |
 | `phone_click` | Seleziona il telefono | Contatti/Footer | Lead | Facilitare contatto | Analytics scelto | Test mobile |
@@ -34,7 +39,6 @@ Il sito sarà predisposto per il tracciamento, ma nessun sistema analytics verr�
 | `form_demo_complete` | Completa la simulazione locale | Contatti | Test | Verificare il flusso senza generare una conversione | Debug locale | Mai configurare come conversione |
 | `form_submit_success` | Invio confermato dal servizio | Contatti | Conversione | Contare lead tecnici | Analytics scelto | Risposta reale del servizio |
 | `form_submit_error` | Invio fallito | Contatti | Attrito | Individuare problemi | Analytics scelto | Tipo generico di errore |
-| `guide_request` | Richiede la checklist | Journal/Home | Lead | Interesse informativo | Analytics scelto | Consenso e risposta |
 | `guide_download` | Accede al file | Conferma/Journal | Valore | Misurare utilizzo | Analytics scelto | URL e stato download |
 | `consultation_click` | Seleziona CTA consulenza | Pagine strategiche | Intento alto | Valutare efficacia CTA | Analytics scelto | Posizione CTA |
 | `collaboration_click` | Apre contatto professionale | Studio/Progetti | B2B | Misurare collaborazioni | Analytics scelto | Tipo CTA |
@@ -49,6 +53,7 @@ Il sito sarà predisposto per il tracciamento, ma nessun sistema analytics verr�
 - posizione della CTA;
 - tipo generico di richiesta;
 - tipo generico di errore;
+- modalità `demo` o `live` del modulo;
 - categoria dispositivo fornita dallo strumento nel rispetto delle impostazioni.
 
 Non inviare:
@@ -77,10 +82,58 @@ commerciali.
 
 ### Secondarie
 
-- `guide_request`;
+- `guide_download`;
 - `phone_click`;
 - `email_click`;
 - visita di un case study seguita da `consultation_click`.
+
+## Implementazione tecnica corrente
+
+Il modulo `lib/analytics.ts` contiene:
+
+- i 17 nomi evento consentiti;
+- il tipo dei parametri ammessi;
+- una whitelist runtime che scarta chiavi non previste;
+- un limite di 120 caratteri per parametro;
+- una coda temporanea massima di 100 eventi;
+- l’evento browser `site:analytics` per un adattatore futuro.
+
+`AnalyticsController` gestisce:
+
+- `page_view` a ogni cambio pagina, senza query string;
+- `project_view` anche per accessi diretti ai case study;
+- click su telefono, e-mail, collegamenti esterni e CTA di contatto;
+- click sulle tre categorie di servizio della Home;
+- apertura delle FAQ;
+- raggiungimento del Metodo mediante `IntersectionObserver`, una sola volta;
+- riconoscimento di eventi espliciti tramite attributi `data-analytics-*`.
+
+Modulo e download usano lo stesso emettitore tipizzato. Gli eventi del modulo
+trasmettono soltanto stato generico, modalità ed errore tecnico: non includono
+valori dei campi.
+
+La coda `window.__siteAnalyticsQueue` esiste soltanto in memoria e si azzera al
+ricaricamento completo. Serve per test e integrazione, non è un sistema di
+misurazione persistente.
+
+### Modalità debug
+
+Impostando temporaneamente:
+
+```text
+NEXT_PUBLIC_ANALYTICS_DEBUG=true
+```
+
+ogni evento viene mostrato nella console e il documento espone soltanto nome e
+numero progressivo dell’ultimo evento. La variabile deve restare vuota nel
+deploy pubblico.
+
+### Contratto per l’adattatore futuro
+
+Un’integrazione futura dovrà ascoltare `site:analytics`, verificare il consenso
+quando richiesto e inoltrare esclusivamente `detail.event` e
+`detail.parameters`. Il componente attuale non crea `dataLayer`, non carica
+script e non contatta endpoint.
 
 ## Strumenti da confrontare prima del lancio
 
@@ -98,6 +151,18 @@ La scelta dipenderà da costo, necessità di cookie, proprietà dei dati e sempl
 - Verifica consenso accettato, rifiutato e revocato.
 - Test di successo e fallimento del form.
 - Documentazione della versione attiva.
+
+### Verifica eseguita il 31 luglio 2026
+
+- `page_view`: un evento al caricamento della Home;
+- `menu_open`: verificato a 390 × 844 px;
+- `faq_open`: verificato sulla prima domanda della pagina FAQ;
+- `phone_click`: verificato senza cambiare pagina;
+- `project_view`: due eventi ordinati, `page_view` e `project_view`;
+- `form_open`: emesso al primo utilizzo del modulo;
+- `form_validation_error`: emesso su invio incompleto;
+- nessun endpoint analytics, cookie o storage attivato;
+- viewport di test ripristinato al termine.
 
 ## Report iniziale
 

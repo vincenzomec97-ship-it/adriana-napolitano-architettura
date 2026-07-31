@@ -10,6 +10,11 @@ import {
 } from "react";
 
 import type { ContactContent } from "@/content/contact";
+import {
+  type AnalyticsEventName,
+  type AnalyticsParameters,
+  emitAnalyticsEvent,
+} from "@/lib/analytics";
 
 import styles from "./ContactForm.module.css";
 
@@ -93,12 +98,11 @@ function validate(values: FormValues): FormErrors {
   return errors;
 }
 
-function emitFormEvent(event: string) {
-  window.dispatchEvent(
-    new CustomEvent("site:analytics", {
-      detail: { event, page: "contatti" },
-    }),
-  );
+function emitFormEvent(
+  event: AnalyticsEventName,
+  parameters: AnalyticsParameters = {},
+) {
+  emitAnalyticsEvent(event, { ...parameters, page: "contatti" });
 }
 
 export function ContactForm({ content }: ContactFormProps) {
@@ -181,7 +185,9 @@ export function ContactForm({ content }: ContactFormProps) {
     if (Object.keys(nextErrors).length > 0) {
       setErrors(nextErrors);
       setSubmissionState("error");
-      emitFormEvent("form_validation_error");
+      emitFormEvent("form_validation_error", {
+        error_type: "validation",
+      });
       window.requestAnimationFrame(() => {
         formRef.current
           ?.querySelector<HTMLElement>('[aria-invalid="true"]')
@@ -196,7 +202,9 @@ export function ContactForm({ content }: ContactFormProps) {
         message:
           "Attendi qualche secondo e controlla i dati prima di inviare la richiesta.",
       });
-      emitFormEvent("form_submit_error");
+      emitFormEvent("form_submit_error", {
+        error_type: "completion_time",
+      });
       window.requestAnimationFrame(() => {
         formRef.current?.querySelector<HTMLElement>("#message")?.focus();
       });
@@ -211,7 +219,7 @@ export function ContactForm({ content }: ContactFormProps) {
       setValues(initialValues);
       setIsDemoSubmission(true);
       setSubmissionState("success");
-      emitFormEvent("form_demo_complete");
+      emitFormEvent("form_demo_complete", { mode: "demo" });
       return;
     }
 
@@ -244,10 +252,12 @@ export function ContactForm({ content }: ContactFormProps) {
       setValues(initialValues);
       setIsDemoSubmission(false);
       setSubmissionState("success");
-      emitFormEvent("form_submit_success");
+      emitFormEvent("form_submit_success", { mode: "live" });
     } catch {
       setSubmissionState("error");
-      emitFormEvent("form_submit_error");
+      emitFormEvent("form_submit_error", {
+        error_type: "network_or_service",
+      });
     }
   }
 

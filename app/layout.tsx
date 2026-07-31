@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Figtree, Newsreader } from "next/font/google";
 import type { ReactNode } from "react";
 
+import { AnalyticsController } from "@/components/analytics/AnalyticsController";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { siteContent } from "@/content/site";
@@ -62,6 +63,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="it" className={`${figtree.variable} ${newsreader.variable}`}>
       <body>
+        <AnalyticsController />
         <a className="skip-link" href="#main-content">
           Vai al contenuto
         </a>

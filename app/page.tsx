@@ -10,6 +10,12 @@ import { createHomeStructuredData } from "@/lib/structured-data";
 
 import styles from "./page.module.css";
 
+const serviceAnalyticsIds = [
+  "restauro-valorizzazione",
+  "ristrutturazione-progettazione",
+  "consulenza-preliminare",
+] as const;
+
 export const metadata: Metadata = createPageMetadata({
   title: "Architettura e restauro a Milano | Adriana Napolitano",
   description:
@@ -130,12 +136,14 @@ export default function Home() {
           </figure>
 
           <div className={styles.serviceList} data-reveal="side">
-            {services.items.map((service) => (
+            {services.items.map((service, index) => (
               <Link
                 className={styles.serviceItem}
                 href={service.href}
                 key={service.title}
                 prefetch={false}
+                data-analytics-event="service_click"
+                data-analytics-service={serviceAnalyticsIds[index]}
               >
                 <span className={styles.serviceTitle}>{service.title}</span>
                 <span className={styles.serviceDescription}>
@@ -244,6 +252,8 @@ export default function Home() {
         className={styles.method}
         id="metodo"
         aria-labelledby="method-title"
+        data-analytics-view="method_view"
+        data-analytics-id="home-method"
       >
         <div className={styles.methodIntro} data-reveal="rise">
           <h2 id="method-title">{method.title}</h2>
@@ -336,8 +346,12 @@ export default function Home() {
         </div>
 
         <div className={styles.faqList} data-reveal="side">
-          {faq.items.map((item) => (
-            <details key={item.question}>
+          {faq.items.map((item, index) => (
+            <details
+              data-analytics-event="faq_open"
+              data-analytics-id={`home-faq-${index + 1}`}
+              key={item.question}
+            >
               <summary>{item.question}</summary>
               <p>{item.answer}</p>
             </details>

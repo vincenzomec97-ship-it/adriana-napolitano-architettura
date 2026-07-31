@@ -177,6 +177,8 @@ export default function StudioPage() {
             className={styles.secondaryButton}
             href={collaboration.cta.href}
             prefetch={false}
+            data-analytics-event="collaboration_click"
+            data-analytics-location="studio-collaboration"
           >
             {collaboration.cta.label}
           </Link>
