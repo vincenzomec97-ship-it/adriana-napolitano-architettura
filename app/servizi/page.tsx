@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { serviziContent } from "@/content/servizi";
+import { publicAssetPath } from "@/lib/public-path";
 import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
@@ -44,7 +45,7 @@ export default function ServiziPage() {
 
         <figure className={styles.heroVisual}>
           <Image
-            src={hero.image.src}
+            src={publicAssetPath(hero.image.src)}
             alt={hero.image.alt}
             width={hero.image.width}
             height={hero.image.height}
@@ -93,7 +94,7 @@ export default function ServiziPage() {
 
               <figure className={styles.serviceVisual}>
                 <Image
-                  src={service.image.src}
+                  src={publicAssetPath(service.image.src)}
                   alt={service.image.alt}
                   width={service.image.width}
                   height={service.image.height}

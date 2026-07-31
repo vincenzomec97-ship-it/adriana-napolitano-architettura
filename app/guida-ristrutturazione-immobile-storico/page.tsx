@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import { GuideDownloadLink } from "@/components/guide/GuideDownloadLink";
 import { guideContent } from "@/content/guide";
+import { publicAssetPath } from "@/lib/public-path";
 import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
@@ -35,7 +36,7 @@ export default function GuidePage() {
         </div>
         <div className={styles.heroContext}>
           <p>{description}</p>
-          <GuideDownloadLink href={pdf.href} label={pdf.label} />
+          <GuideDownloadLink href={publicAssetPath(pdf.href)} label={pdf.label} />
           <p className={styles.downloadNote}>{pdf.note}</p>
         </div>
       </header>

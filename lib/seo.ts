@@ -46,7 +46,8 @@ export function absoluteUrl(pathname: string) {
     ? pathname
     : `/${pathname}`;
 
-  return new URL(normalizedPath, `${publicSiteUrl.toString()}/`).toString();
+  const basePath = publicSiteUrl.pathname.replace(/\/$/, "");
+  return new URL(`${basePath}${normalizedPath}`, publicSiteUrl.origin).toString();
 }
 
 type PageMetadataOptions = Readonly<{

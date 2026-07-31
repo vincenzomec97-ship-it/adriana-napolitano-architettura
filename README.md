@@ -3,6 +3,15 @@
 Sito professionale di Adriana Napolitano e progetto portfolio di Vincenzo
 Meccariello.
 
+[Demo online](https://vincenzomec97-ship-it.github.io/adriana-napolitano-architettura/) ·
+[Portfolio di Vincenzo](https://vincenzomec97-ship-it.github.io/VinMec-portfolio/)
+
+![Home desktop](./docs/assets/screenshots/home-desktop.png)
+
+> **Progetto dimostrativo per portfolio.** La professionista è reale, mentre i
+> lavori iniziali sono accademici e dichiarati come non realizzati. Il modulo è
+> una simulazione: non trasmette né conserva dati.
+
 Il sito è destinato a diventare una presenza professionale reale. I case study
 iniziali derivano da progetti accademici e saranno identificati chiaramente
 come non realizzati, con ruoli e crediti.
@@ -10,8 +19,20 @@ come non realizzati, con ruoli e crediti.
 ## Stato
 
 Setup tecnico, pagine editoriali, modulo dimostrativo, pagine legali, guida PDF,
-animazioni editoriali, SEO tecnica, analytics locale e primo audit di
-accessibilità e prestazioni completati. Restano test finali e pubblicazione.
+animazioni editoriali, SEO tecnica, analytics locale, audit finale e workflow
+di pubblicazione completati.
+
+## Risultato
+
+- 21 route statiche e responsive;
+- quattro pagine progetto, con tre case study completi;
+- identità editoriale e design system personalizzato;
+- animazioni CSS e API native con `prefers-reduced-motion`;
+- modulo accessibile in modalità dimostrativa, predisposto per un endpoint reale;
+- SEO tecnica, sitemap, robots, Open Graph e dati strutturati;
+- 17 eventi analytics anonimi predisposti senza fornitore esterno;
+- checklist PDF e versione web accessibile;
+- documentazione completa di strategia, UX, SEO, marketing, test e handover.
 
 ## Stack
 
@@ -99,6 +120,10 @@ reale dell’endpoint.
 `https://nome-sito.netlify.app`. Durante la build genera canonical, URL Open
 Graph, sitemap e dati strutturati assoluti.
 
+`NEXT_PUBLIC_BASE_PATH` serve soltanto quando il sito è pubblicato in una
+sottocartella. Per GitHub Pages vale `/adriana-napolitano-architettura`; su un
+dominio proprio deve restare vuota.
+
 Se la variabile manca o contiene `localhost`, il progetto applica `noindex`,
 blocca i crawler in `robots.txt`, lascia vuota la sitemap e non pubblica JSON-LD
 con URL incompleti. È una protezione intenzionale: prima del lancio impostare
@@ -132,14 +157,25 @@ selezionati, autorizzati e ottimizzati.
 
 La strategia completa è disponibile nella cartella [`docs`](./docs).
 
-## Hosting previsto
+## Pubblicazione
 
-Prima scelta: Netlify. La prima versione è configurata per produrre un export
-statico pubblicabile dalla cartella `out/`.
+La demo gratuita usa GitHub Pages e viene ricostruita automaticamente a ogni
+push su `main` tramite [workflow dedicato](./.github/workflows/deploy-pages.yml).
+La build usa Node 22, verifica lint e TypeScript e pubblica la cartella `out/`.
 
-L’eventuale variabile Netlify necessaria a disabilitare il runtime Next per un
-export statico verrà impostata nella dashboard e non nel repository, secondo la
-documentazione della piattaforma.
+GitHub Pages ospita questa versione come dimostrazione tecnica senza raccolta
+dati. Per il sito professionale definitivo sono consigliati Netlify o un hosting
+equivalente, dominio controllato da Adriana e modulo reale configurato dopo la
+revisione privacy.
+
+## Struttura essenziale
+
+- `app/`: pagine e metadata;
+- `components/`: componenti riutilizzabili;
+- `content/`: contenuti italiani e registro degli asset;
+- `lib/`: SEO, analytics e gestione dei percorsi pubblici;
+- `public/`: immagini ottimizzate e checklist PDF;
+- `docs/`: brief, strategia, architettura, test, lancio e handover.
 
 ## Stato sicurezza dipendenze
 

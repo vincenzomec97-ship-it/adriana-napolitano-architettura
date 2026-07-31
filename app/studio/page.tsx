@@ -4,6 +4,7 @@ import Link from "next/link";
 
 import { JsonLd } from "@/components/seo/JsonLd";
 import { studioContent } from "@/content/studio";
+import { publicAssetPath } from "@/lib/public-path";
 import { createPageMetadata } from "@/lib/seo";
 import { createProfileStructuredData } from "@/lib/structured-data";
 
@@ -55,7 +56,7 @@ export default function StudioPage() {
 
         <figure className={styles.heroVisual}>
           <Image
-            src={hero.image.src}
+            src={publicAssetPath(hero.image.src)}
             alt={hero.image.alt}
             width={hero.image.width}
             height={hero.image.height}

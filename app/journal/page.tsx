@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { journalContent } from "@/content/journal";
+import { publicAssetPath } from "@/lib/public-path";
 import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
@@ -31,7 +32,7 @@ export default function JournalPage() {
       >
         <figure>
           <Image
-            src={featured.article.image.src}
+            src={publicAssetPath(featured.article.image.src)}
             alt={featured.article.image.alt}
             width={featured.article.image.width}
             height={featured.article.image.height}

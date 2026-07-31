@@ -8,6 +8,7 @@ import {
   caseStudySlugs,
   getCaseStudy,
 } from "@/content/case-studies";
+import { publicAssetPath } from "@/lib/public-path";
 import { createPageMetadata } from "@/lib/seo";
 import { createBreadcrumbStructuredData } from "@/lib/structured-data";
 
@@ -98,7 +99,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           </div>
           <figure className={styles.heroVisual}>
             <Image
-              src={project.hero.image.src}
+              src={publicAssetPath(project.hero.image.src)}
               alt={project.hero.image.alt}
               width={project.hero.image.width}
               height={project.hero.image.height}
@@ -187,7 +188,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           {project.gallery.map((image, index) => (
             <figure className={styles[`galleryItem${index + 1}`]} key={image.src}>
               <Image
-                src={image.src}
+                src={publicAssetPath(image.src)}
                 alt={image.alt}
                 width={image.width}
                 height={image.height}

@@ -4,6 +4,15 @@
 
 Consegnare ad Adriana un sito utilizzabile e comprensibile, evitando che hosting, dominio, contenuti o accessi dipendano soltanto da chi lo ha sviluppato.
 
+## Stato della prima consegna
+
+- demo pubblica predisposta su GitHub Pages;
+- repository amministrato da Vincenzo nella fase portfolio;
+- form, analytics e testi legali ancora dimostrativi;
+- dominio professionale, hosting definitivo e account di produzione da intestare
+  ad Adriana prima dell'uso commerciale;
+- report test disponibile in `docs/20-final-test-report.md`.
+
 ## Elementi da consegnare
 
 - URL di produzione.

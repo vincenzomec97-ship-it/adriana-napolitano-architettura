@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { methodContent } from "@/content/metodo";
+import { publicAssetPath } from "@/lib/public-path";
 import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
@@ -45,7 +46,7 @@ export default function MetodoPage() {
 
         <figure className={styles.heroVisual}>
           <Image
-            src={hero.image.src}
+            src={publicAssetPath(hero.image.src)}
             alt={hero.image.alt}
             width={hero.image.width}
             height={hero.image.height}

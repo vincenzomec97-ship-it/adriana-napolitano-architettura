@@ -125,6 +125,6 @@ Il case study mantiene la struttura del portfolio di Vincenzo. Palette e compone
 
 ## Collegamenti
 
-- Live site: da aggiungere.
-- Repository pubblico: da aggiungere.
+- Live site: `https://vincenzomec97-ship-it.github.io/adriana-napolitano-architettura/`.
+- Repository pubblico: `https://github.com/vincenzomec97-ship-it/adriana-napolitano-architettura`.
 - Portfolio di Vincenzo: `https://vincenzomec97-ship-it.github.io/VinMec-portfolio/`

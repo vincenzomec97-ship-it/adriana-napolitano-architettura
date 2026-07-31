@@ -1,7 +1,9 @@
 # Report finale dei test
 
-Data: 31 luglio 2026  
-Versione verificata: build statica Next.js 16.2.12  
+Data: 31 luglio 2026
+
+Versione verificata: build statica Next.js 16.2.12
+
 Ambienti: Chromium integrato, Lighthouse 13.4.1 e anteprima locale dell'export GitHub Pages.
 
 ## Esito

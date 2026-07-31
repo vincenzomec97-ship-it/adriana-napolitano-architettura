@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ScrollRevealController } from "@/components/motion/ScrollRevealController";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { homeContent } from "@/content/home";
+import { publicAssetPath } from "@/lib/public-path";
 import { createPageMetadata } from "@/lib/seo";
 import { createHomeStructuredData } from "@/lib/structured-data";
 
@@ -53,7 +54,7 @@ export default function Home() {
 
       <div className={styles.architecturalBackdrop} aria-hidden="true">
         <Image
-          src="/images/brand/restoration-material-study-ai.webp"
+          src={publicAssetPath("/images/brand/restoration-material-study-ai.webp")}
           alt=""
           fill
           loading="eager"
@@ -87,7 +88,7 @@ export default function Home() {
         <figure className={styles.heroVisual}>
           <div className={styles.heroImageFrame}>
             <Image
-              src={hero.image.src}
+              src={publicAssetPath(hero.image.src)}
               alt={hero.image.alt}
               width={hero.image.width}
               height={hero.image.height}
@@ -126,7 +127,7 @@ export default function Home() {
         <div className={styles.servicesLayout}>
           <figure className={styles.servicesVisual} data-reveal="mask">
             <Image
-              src={services.image.src}
+              src={publicAssetPath(services.image.src)}
               alt={services.image.alt}
               width={services.image.width}
               height={services.image.height}
@@ -182,7 +183,7 @@ export default function Home() {
         <div className={styles.featuredImages} data-reveal="mask">
           <figure className={styles.featuredMainImage}>
             <Image
-              src={featuredProject.image.src}
+              src={publicAssetPath(featuredProject.image.src)}
               alt={featuredProject.image.alt}
               width={featuredProject.image.width}
               height={featuredProject.image.height}
@@ -191,7 +192,7 @@ export default function Home() {
           </figure>
           <figure className={styles.featuredSupportingImage}>
             <Image
-              src={featuredProject.supportingImage.src}
+              src={publicAssetPath(featuredProject.supportingImage.src)}
               alt={featuredProject.supportingImage.alt}
               width={featuredProject.supportingImage.width}
               height={featuredProject.supportingImage.height}
@@ -222,7 +223,7 @@ export default function Home() {
               <Link href={project.href} prefetch={false}>
                 <figure>
                   <Image
-                    src={project.image.src}
+                    src={publicAssetPath(project.image.src)}
                     alt={project.image.alt}
                     width={project.image.width}
                     height={project.image.height}
@@ -284,7 +285,7 @@ export default function Home() {
       >
         <figure className={styles.profileVisual} data-reveal="mask">
           <Image
-            src={profile.image.src}
+            src={publicAssetPath(profile.image.src)}
             alt={profile.image.alt}
             width={profile.image.width}
             height={profile.image.height}

@@ -1,6 +1,19 @@
 # Piano di pubblicazione
 
-## Modalità raccomandata — Netlify Free
+## Pubblicazione dimostrativa attuale — GitHub Pages
+
+- URL: `https://vincenzomec97-ship-it.github.io/adriana-napolitano-architettura/`;
+- repository pubblico: `vincenzomec97-ship-it/adriana-napolitano-architettura`;
+- deploy automatico da `main` tramite GitHub Actions;
+- export statico nella cartella `out/`;
+- `NEXT_PUBLIC_BASE_PATH=/adriana-napolitano-architettura`;
+- modulo dimostrativo senza trasmissione o conservazione di dati;
+- rollback tramite precedente deployment Pages o `git revert`.
+
+Questa pubblicazione serve come demo portfolio gratuita. Per l'uso commerciale
+definitivo restano consigliati dominio e account hosting controllati da Adriana.
+
+## Modalità raccomandata per il sito definitivo — Netlify Free
 
 ### Vantaggi
 

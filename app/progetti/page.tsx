@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import { progettiContent } from "@/content/progetti";
+import { publicAssetPath } from "@/lib/public-path";
 import { createPageMetadata } from "@/lib/seo";
 
 import styles from "./page.module.css";
@@ -67,7 +68,7 @@ export default function ProgettiPage() {
         <div className={styles.featuredGallery}>
           <figure className={styles.featuredPrimary}>
             <Image
-              src={featured.image.src}
+              src={publicAssetPath(featured.image.src)}
               alt={featured.image.alt}
               width={featured.image.width}
               height={featured.image.height}
@@ -77,7 +78,7 @@ export default function ProgettiPage() {
           </figure>
           <figure className={styles.featuredSupporting}>
             <Image
-              src={featured.supportingImage.src}
+              src={publicAssetPath(featured.supportingImage.src)}
               alt={featured.supportingImage.alt}
               width={featured.supportingImage.width}
               height={featured.supportingImage.height}
@@ -122,7 +123,7 @@ export default function ProgettiPage() {
             >
               <figure>
                 <Image
-                  src={project.image.src}
+                  src={publicAssetPath(project.image.src)}
                   alt={project.image.alt}
                   width={project.image.width}
                   height={project.image.height}

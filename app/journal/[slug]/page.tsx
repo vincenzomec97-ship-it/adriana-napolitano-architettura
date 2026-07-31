@@ -8,6 +8,7 @@ import {
   getJournalArticle,
   journalArticles,
 } from "@/content/journal";
+import { publicAssetPath } from "@/lib/public-path";
 import { createPageMetadata } from "@/lib/seo";
 import {
   createArticleStructuredData,
@@ -98,7 +99,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           </div>
           <figure className={styles.heroVisual}>
             <Image
-              src={article.image.src}
+              src={publicAssetPath(article.image.src)}
               alt={article.image.alt}
               width={article.image.width}
               height={article.image.height}
