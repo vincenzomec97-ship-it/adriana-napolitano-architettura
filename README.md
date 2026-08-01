@@ -4,7 +4,9 @@ Sito professionale di Adriana Napolitano e progetto portfolio di Vincenzo
 Meccariello.
 
 [Demo online](https://vincenzomec97-ship-it.github.io/adriana-napolitano-architettura/) ·
-[Portfolio di Vincenzo](https://vincenzomec97-ship-it.github.io/VinMec-portfolio/)
+[Case study](https://vincenzomec97-ship-it.github.io/VinMec-portfolio/projects/adriana-architettura/) ·
+[Portfolio](https://vincenzomec97-ship-it.github.io/VinMec-portfolio/) ·
+[Repository](https://github.com/vincenzomec97-ship-it/adriana-napolitano-architettura)
 
 ![Home desktop](./docs/assets/screenshots/home-desktop.png)
 
@@ -15,6 +17,30 @@ Meccariello.
 Il sito è destinato a diventare una presenza professionale reale. I case study
 iniziali derivano da progetti accademici e saranno identificati chiaramente
 come non realizzati, con ruoli e crediti.
+
+## Panoramica
+
+Progetto multidisciplinare che unisce strategia, architettura dell'informazione,
+UI/UX, sviluppo frontend, SEO tecnica, accessibilità, documentazione e handover.
+L'obiettivo è trasformare materiali iniziali eterogenei in una presenza digitale
+editoriale, credibile e pronta a evolvere con lavori professionali reali.
+
+## Problema e soluzione
+
+**Problema.** Organizzare biografia, servizi, progetti e contenuti di approfondimento
+senza presentare i lavori accademici come opere costruite o attribuire al sito
+funzioni esterne non ancora attive.
+
+**Soluzione.** Una struttura statica di 21 route, con quattro pagine progetto,
+tre case study completi, design system editoriale e note di trasparenza. Metadata,
+sitemap, robots, Open Graph e dati strutturati sono generati insieme alle pagine;
+form e analytics restano predisposti ma non collegati a servizi esterni.
+
+## Ruolo personale
+
+Vincenzo Meccariello ha curato strategia, user flow, architettura informativa,
+UI/UX, design system, sviluppo Next.js/React/TypeScript, SEO tecnica, controlli
+di accessibilità, workflow GitHub Actions e documentazione per la consegna.
 
 ## Stato
 
@@ -157,6 +183,28 @@ selezionati, autorizzati e ottimizzati.
 
 La strategia completa è disponibile nella cartella [`docs`](./docs).
 
+Include brief, personas, sitemap e user flow, design system, piano SEO,
+architettura tecnica, tracking plan, checklist di test, lancio e handover.
+
+## Accessibilità
+
+- struttura semantica e gerarchia dei titoli verificate;
+- navigazione da tastiera e focus visibile;
+- testi alternativi e componenti con nomi accessibili;
+- contrasto e layout responsive controllati;
+- animazioni ridotte o disattivate con `prefers-reduced-motion`;
+- guida disponibile anche come pagina HTML accessibile.
+
+## Limitazioni e sviluppi futuri
+
+**Limitazioni attuali:** modulo dimostrativo senza trasmissione o salvataggio,
+analytics anonimi soltanto predisposti, progetto ospitato su sottocartella GitHub
+Pages e portfolio iniziale composto principalmente da lavori accademici.
+
+**Sviluppi futuri:** dominio professionale, endpoint form con informativa privacy,
+provider analytics privacy-first dopo valutazione del consenso, CMS leggero e
+progressiva sostituzione dei materiali accademici con incarichi professionali.
+
 ## Pubblicazione
 
 La demo gratuita usa GitHub Pages e viene ricostruita automaticamente a ogni
@@ -179,13 +227,10 @@ revisione privacy.
 
 ## Stato sicurezza dipendenze
 
-Verifica aggiornata al 31 luglio 2026:
+Verifica aggiornata al 1 agosto 2026:
 
-- `npm audit --omit=dev`: 0 vulnerabilità nelle dipendenze di produzione;
-- PostCSS e Sharp sono fissati tramite `overrides` alle release correttive;
-- l’audit completo segnala vulnerabilità nella catena di sviluppo di ESLint 9.
-
-ESLint 10 non viene forzato perché alcuni plugin ufficiali usati dalla
-configurazione Next.js non lo dichiarano ancora compatibile. Il rischio resta
-limitato agli strumenti locali di sviluppo e dovrà essere ricontrollato prima
-del lancio.
+- `npm audit`: 0 vulnerabilità note dopo l'aggiornamento della dipendenza
+  transitiva `brace-expansion`;
+- `.env` e varianti locali sono escluse, mentre `.env.example` resta tracciata;
+- CV, sorgenti InDesign e materiali privati sono esclusi esplicitamente;
+- il workflow usa permessi minimi per contenuti, Pages e token di deploy.
